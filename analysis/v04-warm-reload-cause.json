@@ -1,0 +1,38 @@
+{
+  "scope": "Declared native snapshot replay diagnostic, followed by fresh image regression",
+  "status": "pass",
+  "failing_image_sha256": "31f5cef68c796bda327f5d71ae782a445e927aaa0490b0b1a281e7efc9915c96",
+  "trace": "analysis/v04-warm-trace-02/report.json",
+  "trace_sha256": "71932b2258883696aa3152ebb0c88f71f7215be56cc767c71062abf889d7ec1c",
+  "observed_sequence": [
+    "WarmBootstrapLoaded",
+    "SFX080D",
+    "WarmEntryC006",
+    "IOINITFF84",
+    "CINTFF81",
+    "IRQFF48",
+    "staleIRQ7E7E",
+    "BRK",
+    "BASICReadyA474"
+  ],
+  "cause": "Warm IOINIT/CINT re-enabled IRQ after SFX replaced the original ending handler at7E7E with zero; old0314 vector still targeted7E7E",
+  "fix": "Omit warm IOINIT/CINT; preserve masked interrupt sources and restore text registers through existing MenuScreen",
+  "fixed_frontend_source_sha256": "80c7072656bbd9a31d8c045af72949a89f57e083c9e914299a754f7521ef7275",
+  "fixed_image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36",
+  "fixed_native_regressions": [
+    {
+      "path": "tests/streamline-v04-03-critical-history8/result.json",
+      "sha256": "456c64cba2f57138a589f1e319b0777275b09a49f4e45bf68f54c2cc1987ef9b",
+      "device": 8,
+      "scenario": "kernal-to-auto",
+      "checks": 12
+    },
+    {
+      "path": "tests/streamline-v04-03-critical-auto-kernal9/result.json",
+      "sha256": "044f918fcbc035fb362afece2b209841237dff9cd33c25fd617f11ac03523b33",
+      "device": 9,
+      "scenario": "auto-to-kernal",
+      "checks": 12
+    }
+  ]
+}

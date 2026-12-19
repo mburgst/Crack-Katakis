@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "scope": "Independent directory rebuild after adding archive-byte provenance guard; runtime is byte-identical to final component initializer and production v03",
+  "verified_pristine_archive_entries": 571,
+  "init_sha256": "d57c482fcdbe8df470715697ec3347ca4c2cc8836c75bbe0bdef73b84d1399c1",
+  "resident_segments": [
+    {
+      "name": "native",
+      "sha256": "f9b4beab5c34414dd82686282c124ff1220836b570c8f148394fb3dd79943595",
+      "bytes": 255
+    },
+    {
+      "name": "memory",
+      "sha256": "327e9c23d2569f7760face592153470ae4757a2062ea7a377324f1a4e5eddd3e",
+      "bytes": 18
+    },
+    {
+      "name": "tail",
+      "sha256": "dd44ee95042612fc61c2a6285f68cc6350e3d17ca5c2abbc4432ec9ff224b287",
+      "bytes": 37
+    },
+    {
+      "name": "font",
+      "sha256": "fea705ee3df2ae29ab140fb776ebc4c4870bc1f8954ca3ec47bc6b31bb3a0b3d",
+      "bytes": 231
+    },
+    {
+      "name": "adapter",
+      "sha256": "afe1d98596be84f268ca89bc9688da2db62f860f739bb5b88c37d4d169ef7536",
+      "bytes": 178
+    },
+    {
+      "name": "metadata",
+      "sha256": "753dec96944224ecc0c70ea858e81ed0fdc357a99173ab328ded4d4d763e2cd8",
+      "bytes": 23
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "status": "pass",
+  "image": "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+  "image_sha256": "759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea",
+  "manifest_sha256": "01cabdd9974e895232cc53b498d6329045a3b865b56237976b7ebe6d48c2f9e1",
+  "device": 8,
+  "pal_cpu_hz": 985248,
+  "emulated_cpu_cycles": true,
+  "host_warp_time_used": false,
+  "game_ram_writes": false,
+  "game_register_writes": false,
+  "script_sha256": "2ab7f7adcb23e9e4f3e80260e7b9843812c67b1506e954014bfc650a0d7471c1",
+  "events": [
+    {
+      "label": "basic-ready",
+      "pc": 42100,
+      "clock": 2137873,
+      "cpu_port": 55,
+      "registers": {
+        "PC": 42100,
+        "A": 128,
+        "X": 128,
+        "Y": 156,
+        "SP": 251,
+        "00": 47,
+        "01": 55,
+        "FL": 177,
+        "LIN": 238,
+        "CYC": 31
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 151
+      },
+      "ram_sha256": "8ba023897f28a25b0b4cdfac092790df619405abeb3c23c5a0caec8161cbe97c"
+    },
+    {
+      "label": "basic-load-entry",
+      "pc": 65493,
+      "clock": 2188458,
+      "cpu_port": 55,
+      "registers": {
+        "PC": 65493,
+        "A": 0,
+        "X": 1,
+        "Y": 8,
+        "SP": 247,
+        "00": 47,
+        "01": 55,
+        "FL": 49,
+        "LIN": 105,
+        "CYC": 27
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 151
+      },
+      "cycles_since_previous": 50585,
+      "pal_seconds_since_previous": 0.05134240313098834,
+      "ram_sha256": "fea958cd904742c81c05a7f70c751b6c49e53c6dbba91513cf9ac28a369ce9a1"
+    },
+    {
+      "label": "basic-load-return",
+      "pc": 57720,
+      "clock": 27824687,
+      "cpu_port": 55,
+      "registers": {
+        "PC": 57720,
+        "A": 199,
+        "X": 240,
+        "Y": 44,
+        "SP": 249,
+        "00": 47,
+        "01": 55,
+        "FL": 96,
+        "LIN": 181,
+        "CYC": 44
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 71
+      },
+      "cycles_since_previous": 25636229,
+      "pal_seconds_since_previous": 26.02007717853779,
+      "ram_sha256": "fe1566e8edd4ebdcc7397db17a40c2856c210a8be7eec66e6cbad43af52a63fe"
+    },
+    {
+      "label": "sfx-entry",
+      "pc": 2061,
+      "clock": 27844262,
+      "cpu_port": 55,
+      "registers": {
+        "PC": 2061,
+        "A": 0,
+        "X": 0,
+        "Y": 0,
+        "SP": 246,
+        "00": 47,
+        "01": 55,
+        "FL": 0,
+        "LIN": 180,
+        "CYC": 26
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 199
+      },
+      "cycles_since_previous": 19575,
+      "pal_seconds_since_previous": 0.019868094124524994,
+      "ram_sha256": "6e2ebf6d00042ae776f530cb9e1acbf0096df45b2b318171bfce40d14bf54a98"
+    },
+    {
+      "label": "frontend-entry",
+      "pc": 49152,
+      "clock": 29315771,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49152,
+        "A": 133,
+        "X": 0,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 7,
+        "LIN": 137,
+        "CYC": 44
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 199
+      },
+      "cycles_since_previous": 1471509,
+      "pal_seconds_since_previous": 1.4935417275650396,
+      "ram_sha256": "6b79130535ebe0bcbe09229ef73502be6ddd25899e261d9906970f9fbaa185fd"
+    },
+    {
+      "label": "frontend-cold",
+      "pc": 49161,
+      "clock": 29315774,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49161,
+        "A": 133,
+        "X": 0,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 7,
+        "LIN": 137,
+        "CYC": 47
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 199
+      },
+      "cycles_since_previous": 3,
+      "pal_seconds_since_previous": 3.0449186397739452e-06,
+      "ram_sha256": "6b79130535ebe0bcbe09229ef73502be6ddd25899e261d9906970f9fbaa185fd"
+    },
+    {
+      "label": "trainer-screen-init",
+      "pc": 49305,
+      "clock": 29362770,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49305,
+        "A": 1,
+        "X": 255,
+        "Y": 132,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 5,
+        "LIN": 259,
+        "CYC": 45
+      },
+      "display": {
+        "d011": 155,
+        "d016": 200,
+        "d018": 21,
+        "d020": 254,
+        "d021": 246,
+        "dd00": 151
+      },
+      "cycles_since_previous": 46996,
+      "pal_seconds_since_previous": 0.04769966546493878,
+      "ram_sha256": "883b40376e9a41664f5d5afb7d26a9a51f7616e56a680595795df4862a940d03"
+    },
+    {
+      "label": "trainer-input-ready",
+      "pc": 49319,
+      "clock": 29591525,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49319,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 39,
+        "LIN": 146,
+        "CYC": 47
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 195
+      },
+      "cycles_since_previous": 228755,
+      "pal_seconds_since_previous": 0.23218012114716294,
+      "ram_sha256": "4e8ae4cd874fe9ba3a68520ffd4cf75cd1831c114edd3de4926ee143de6dc493"
+    },
+    {
+      "label": "trainer-complete-scanout",
+      "pc": 49319,
+      "clock": 29621654,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49319,
+        "A": 0,
+        "X": 0,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 38,
+        "LIN": 0,
+        "CYC": 62
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 195
+      },
+      "cycles_since_previous": 30129,
+      "pal_seconds_since_previous": 0.03058011789924973,
+      "ram_sha256": "1c121f91d1913481d566260985fa535595be013f6226d30e557b4a76b0fc369a"
+    },
+    {
+      "label": "ending-preview-accepted",
+      "pc": 50239,
+      "clock": 29624920,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 50239,
+        "A": 69,
+        "X": 69,
+        "Y": 69,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 35,
+        "LIN": 52,
+        "CYC": 52
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 195
+      },
+      "cycles_since_previous": 3266,
+      "pal_seconds_since_previous": 0.003314901425833902,
+      "ram_sha256": "55aeb55d05c756109b0f1511e796282ef8b029030572cac15e3ad19e5f32efe9"
+    },
+    {
+      "label": "ending-load-1-entry",
+      "pc": 26086,
+      "clock": 30975264,
+      "cpu_port": 53,
+      "registers": {
+        "PC": 26086,
+        "A": 27,
+        "X": 53,
+        "Y": 27,
+        "SP": 248,
+        "00": 47,
+        "01": 53,
+        "FL": 52,
+        "LIN": 270,
+        "CYC": 54
+      },
+      "display": {
+        "d011": 155,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 63
+      },
+      "cycles_since_previous": 1350344,
+      "pal_seconds_since_previous": 1.3705625385689695,
+      "ram_sha256": "e9529214a1a2c59be475107dadfd873ebcf9a12a1c9db547caeabe74ca311ae7"
+    },
+    {
+      "label": "ending-load-1-return",
+      "pc": 25753,
+      "clock": 34360912,
+      "cpu_port": 53,
+      "registers": {
+        "PC": 25753,
+        "A": 0,
+        "X": 3,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 52,
+        "LIN": 35,
+        "CYC": 19
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 63
+      },
+      "cycles_since_previous": 3385648,
+      "pal_seconds_since_previous": 3.436340900971126,
+      "ram_sha256": "583966f6bf4f5bfd60c0c07f743324cecae58b59fd32cacba8b24befcca5bd3a"
+    },
+    {
+      "label": "original-ending-entry",
+      "pc": 29689,
+      "clock": 34360943,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 29689,
+        "A": 54,
+        "X": 3,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 52,
+        "LIN": 35,
+        "CYC": 50
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 63
+      },
+      "cycles_since_previous": 31,
+      "pal_seconds_since_previous": 3.14641592776641e-05,
+      "ram_sha256": "583966f6bf4f5bfd60c0c07f743324cecae58b59fd32cacba8b24befcca5bd3a"
+    },
+    {
+      "label": "original-ending-final-fire",
+      "pc": 33707,
+      "clock": 84280333,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 33707,
+        "A": 93,
+        "X": 0,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 39,
+        "LIN": 239,
+        "CYC": 4
+      },
+      "display": {
+        "d011": 23,
+        "d016": 200,
+        "d018": 49,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 60
+      },
+      "cycles_since_previous": 49919390,
+      "pal_seconds_since_previous": 50.6668270323817,
+      "ram_sha256": "b513b071f7ce4eff2a1b811cc1155cecb3803ec43da17c7d89d38c43c84350f5"
+    },
+    {
+      "label": "ending-return-bridge",
+      "pc": 33717,
+      "clock": 84280407,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 33717,
+        "A": 0,
+        "X": 0,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 39,
+        "LIN": 240,
+        "CYC": 15
+      },
+      "display": {
+        "d011": 23,
+        "d016": 200,
+        "d018": 49,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 60
+      },
+      "cycles_since_previous": 74,
+      "pal_seconds_since_previous": 7.510799311442399e-05,
+      "ram_sha256": "cc577f92b2a09d6fd5a9078617373fe3a9a1fde84e0c85db960df1293dbdb601"
+    },
+    {
+      "label": "ending-return-menu-overlay",
+      "pc": 49155,
+      "clock": 84509290,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49155,
+        "A": 54,
+        "X": 128,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 52,
+        "LIN": 129,
+        "CYC": 19
+      },
+      "display": {
+        "d011": 0,
+        "d016": 200,
+        "d018": 49,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 60
+      },
+      "cycles_since_previous": 228883,
+      "pal_seconds_since_previous": 0.2323100376757933,
+      "ram_sha256": "a5e5d628619c5a6ed8a176bbba53a8608dee5817bb2612b8d5fa2a3917537927"
+    },
+    {
+      "label": "ending-return-menu-ready",
+      "pc": 49319,
+      "clock": 84734907,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49319,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 55,
+        "LIN": 278,
+        "CYC": 33
+      },
+      "display": {
+        "d011": 155,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 63
+      },
+      "cycles_since_previous": 225617,
+      "pal_seconds_since_previous": 0.2289951362499594,
+      "ram_sha256": "6428ef14a942b199e8ada7cf01941476d634018addf33b2ff5335f02227004f1"
+    },
+    {
+      "label": "ending-return-menu-visible",
+      "pc": 49319,
+      "clock": 84756677,
+      "cpu_port": 54,
+      "registers": {
+        "PC": 49319,
+        "A": 0,
+        "X": 0,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 54,
+        "LIN": 0,
+        "CYC": 5
+      },
+      "display": {
+        "d011": 27,
+        "d016": 200,
+        "d018": 21,
+        "d020": 240,
+        "d021": 240,
+        "dd00": 63
+      },
+      "cycles_since_previous": 21770,
+      "pal_seconds_since_previous": 0.022095959595959596,
+      "ram_sha256": "1d6a5116b4d993faf94703c8bae878656b23766b3e9ad34d56217f7ee6547915"
+    }
+  ],
+  "loads": [
+    {
+      "name": "*",
+      "api": "kernal",
+      "device": 8,
+      "secondary": 1,
+      "entry_clock": 2188458,
+      "return_pc": 57720,
+      "return_clock": 27824687,
+      "cycles": 25636229,
+      "pal_seconds": 26.02007717853779
+    },
+    {
+      "name": "1B",
+      "api": "backend-packed",
+      "device": 8,
+      "secondary": null,
+      "entry_clock": 30975264,
+      "return_pc": 25753,
+      "return_clock": 34360912,
+      "cycles": 3385648,
+      "pal_seconds": 3.436340900971126
+    }
+  ],
+  "inputs": [
+    {
+      "keys": [
+        "E"
+      ],
+      "module": "KEYBOARD1.1",
+      "only_keyboard_module_changed": true,
+      "before_sha256": "48b3e0624e1e8e09c6c27042447788f9dc05d6007cb317ebe74e57a2c536bee0",
+      "input_snapshot_sha256": "8de95ed32c8c9dce81100515a145fc780349c0d40e421a7607e509c63b1ae68a"
+    },
+    {
+      "keys": [],
+      "module": "KEYBOARD1.1",
+      "only_keyboard_module_changed": true,
+      "before_sha256": "93f327863d620d0fe4971df5a05d08b4990b36b2464524729b408d78b7deccb3",
+      "input_snapshot_sha256": "d285d05533e733bbea9e6a4c992756af3bd8124d7d8ad077a7a5e16210056218"
+    },
+    {
+      "port": 2,
+      "action": "fresh fire",
+      "value": 239
+    }
+  ],
+  "menu_visible_observation": {
+    "method": "Two observed raster wraps in the native input loop; full post-draw scanout",
+    "clock": 29621654,
+    "native_polls": 190,
+    "raster_wraps": 2,
+    "display_enabled": true,
+    "visible_upper_bound_not_first_pixel": true
+  },
+  "run_to_menu_cycles": 1747263,
+  "run_to_menu_pal_seconds": 1.773424559095781,
+  "run_to_menu_visible_upper_bound_pal_seconds": 1.8040046769950306,
+  "initial_load_to_menu_pal_seconds": 27.813369831758095,
+  "initial_load_to_menu_visible_upper_bound_pal_seconds": 27.843949949657347,
+  "cold_loads": [
+    {
+      "name": "*",
+      "api": "kernal",
+      "device": 8,
+      "secondary": 1,
+      "entry_clock": 2188458,
+      "return_pc": 57720,
+      "return_clock": 27824687,
+      "cycles": 25636229,
+      "pal_seconds": 26.02007717853779
+    }
+  ],
+  "cold_load_count": 1,
+  "ending_cache_cpu_access_proof": {
+    "start": 26624,
+    "end": 29688,
+    "hits": {
+      "read": 0,
+      "write": 0,
+      "execute": 0
+    },
+    "all_zero": true,
+    "bytes_unchanged": true,
+    "scope": "CPU accesses after actual ending entry through original final-fire wait; VIC DMA needs separate bank/layout proof"
+  },
+  "ending_score_cpu_access_proof": {
+    "start": 26381,
+    "end": 26623,
+    "hits": {
+      "read": 0,
+      "write": 0,
+      "execute": 0
+    },
+    "all_zero": true,
+    "bytes_unchanged": true,
+    "scope": "Score RAM accesses during actual ending; excludes loader and return helper"
+  },
+  "ending_preview_to_entry_pal_seconds": 4.806934903699373,
+  "ending_preview_loads": [
+    {
+      "name": "1B",
+      "api": "backend-packed",
+      "device": 8,
+      "secondary": null,
+      "entry_clock": 30975264,
+      "return_pc": 25753,
+      "return_clock": 34360912,
+      "cycles": 3385648,
+      "pal_seconds": 3.436340900971126
+    }
+  ],
+  "ending_return": {
+    "disk_call_hits": {
+      "kernal": 0,
+      "backend-raw": 0,
+      "backend-packed": 0
+    },
+    "disk_requests": [],
+    "menu_ready": true,
+    "menu_visible": true,
+    "options_exact": true,
+    "scores_exact": true,
+    "same_pixels_as_cold_menu": true,
+    "cold_menu_png_sha256": "1e3247bd6d40c6d6ef72d782fcbc5099ab47f49447c6ce2b8c79e52d9e119da2",
+    "returned_menu_png_sha256": "1e3247bd6d40c6d6ef72d782fcbc5099ab47f49447c6ce2b8c79e52d9e119da2",
+    "pal_seconds_to_ready": 0.46138028191886715,
+    "pal_seconds_to_visible_upper_bound": 0.4834762415148267,
+    "start_clock": 84280333,
+    "ready_clock": 84734907,
+    "visible_clock": 84756677,
+    "boot_device_exact": true
+  },
+  "closure": {
+    "owned_pid": 39176,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "source_image_unchanged": true
+}

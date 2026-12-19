@@ -1,0 +1,60 @@
+{
+  "status": "CPU fixtures passed; native pending",
+  "cases": {
+    "own_death_retention_cases": 570,
+    "new_game_stale_state_cases": 15,
+    "same_player_level_pod_cases": 15,
+    "two_player_two_death_roundtrips": 75
+  },
+  "total_cases": 675,
+  "qualified_original_loss_cases": 566,
+  "failures": 0,
+  "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "source_unchanged": true,
+  "extra_resident_bytes": 0,
+  "patches": [
+    {
+      "role": "game-core-low",
+      "address": 13475,
+      "original_hex": "ad7742",
+      "before_hex": "ad7742",
+      "current_expected_variants": [
+        "ad7742"
+      ],
+      "after_hex": "4c0235",
+      "bytes": 3,
+      "reason": "Retain collected weapon/shield/missile progress while original death and transition continue."
+    },
+    {
+      "role": "game-core-low",
+      "address": 5412,
+      "original_hex": "a532f03eadd540d005ad1003f034",
+      "before_hex": "a532f03eadd540d005ad1003f034",
+      "current_expected_variants": [
+        "a532f03eadd540d005ad1003f034"
+      ],
+      "after_hex": "add5400d1003f03aa533f036eaea",
+      "bytes": 14,
+      "reason": "Restore a collected pod after death or level transition; clear stale pod state on a new game."
+    },
+    {
+      "role": "game-core-low",
+      "address": 25785,
+      "original_hex": "cea213a9009d9acdca10",
+      "before_hex": "2cd5403004a902852460",
+      "current_expected_variants": [
+        "2cd5403004a902852460",
+        "cea213a9009d9acdca10"
+      ],
+      "after_hex": "add540d004a902852460",
+      "bytes": 10,
+      "reason": "Retain speed on any death/swap while initial setup keeps the normal default."
+    }
+  ],
+  "death_commit_full_memory_and_registers_match_original_retained_gear_oracle": true,
+  "scope": "Retain collected gear across deaths and pod across level setup; active timed shield still ends on death.",
+  "caveats": [
+    "Speed on a same-player level setup with zero $40d5 still resets2, as original; a stronger always-retain policy needs a broader speed-setter edit.",
+    "Native death animation, both-player HUD and all-level timing qualification pending."
+  ]
+}

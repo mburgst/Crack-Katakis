@@ -1,0 +1,565 @@
+{
+  "status": "pass",
+  "scope": "Native keyboard/joystick menu, score, ending and restart qualification on private hash-pinned media; no game RAM/register writes. Reset cases seed only a valid score file before boot. Emulator evidence, not physical SD2IEC certification.",
+  "image": "build/krill-game-v03/katakis-auto.d64",
+  "image_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+  "manifest": "build/krill-game-v03/manifest-auto.json",
+  "manifest_sha256": "0b46ec521d3450c8623b182da9af7036cf75b2fb76c15781739650348edc9afb",
+  "groups": [
+    "menus"
+  ],
+  "source_image_unchanged": true,
+  "physical_sd2iec_tested": false,
+  "natural_untrained_all_level_playthrough": false,
+  "cases": [
+    {
+      "name": "menu-mode-history-ntsc8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-history-ntsc8-01\\result.json",
+      "proof_sha256": "cdd41b18738269cb330a0aba367733ffe24a93c0b02e5315b35d985ea190bdd3",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-history-ntsc8-01/result.json",
+      "sha256": "cdd41b18738269cb330a0aba367733ffe24a93c0b02e5315b35d985ea190bdd3",
+      "scenario": "kernal-to-auto",
+      "machine": "ntsc",
+      "device": 8,
+      "passive_device": null,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "first_session_has_real_kernal_runtime_and_mode": true,
+        "kernal_start_level12_both_resources_exact": true,
+        "auto_second_session_restores_fast_runtime_mode_and_device": true,
+        "actual_kernal_game_ending_to_auto_restart_level01_exact": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 32,
+      "inputs": 43,
+      "real_backend_runtime_checks": [
+        {
+          "kind": "krill",
+          "logical_mode": "kernal",
+          "mode_address": 26089,
+          "actual_mode": 0,
+          "expected_mode": 0,
+          "boot_device": 8,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c4365",
+              "actual_hex": "4c4365",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c4965",
+              "actual_hex": "4c4965",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        },
+        {
+          "kind": "krill",
+          "logical_mode": "kernal",
+          "mode_address": 26089,
+          "actual_mode": 0,
+          "expected_mode": 0,
+          "boot_device": 8,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c4365",
+              "actual_hex": "4c4365",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c4965",
+              "actual_hex": "4c4965",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        },
+        {
+          "kind": "krill",
+          "logical_mode": "fast",
+          "mode_address": 26089,
+          "actual_mode": 255,
+          "expected_mode": 255,
+          "boot_device": 8,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c3d65",
+              "actual_hex": "4c3d65",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c3765",
+              "actual_hex": "4c3765",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        }
+      ],
+      "private_disk_initial_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-mode-history-8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-history8-01\\result.json",
+      "proof_sha256": "3bfa8360da28c3eaf7b9b25ecf1e4d6b468b4d3e44cf69ddbf17aba88ab69e3b",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-history8-01/result.json",
+      "sha256": "3bfa8360da28c3eaf7b9b25ecf1e4d6b468b4d3e44cf69ddbf17aba88ab69e3b",
+      "scenario": "kernal-to-auto",
+      "machine": "pal",
+      "device": 8,
+      "passive_device": null,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "first_session_has_real_kernal_runtime_and_mode": true,
+        "kernal_start_level12_both_resources_exact": true,
+        "auto_second_session_restores_fast_runtime_mode_and_device": true,
+        "actual_kernal_game_ending_to_auto_restart_level01_exact": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 32,
+      "inputs": 43,
+      "real_backend_runtime_checks": [
+        {
+          "kind": "krill",
+          "logical_mode": "kernal",
+          "mode_address": 26089,
+          "actual_mode": 0,
+          "expected_mode": 0,
+          "boot_device": 8,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c4365",
+              "actual_hex": "4c4365",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c4965",
+              "actual_hex": "4c4965",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        },
+        {
+          "kind": "krill",
+          "logical_mode": "kernal",
+          "mode_address": 26089,
+          "actual_mode": 0,
+          "expected_mode": 0,
+          "boot_device": 8,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c4365",
+              "actual_hex": "4c4365",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c4965",
+              "actual_hex": "4c4965",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        },
+        {
+          "kind": "krill",
+          "logical_mode": "fast",
+          "mode_address": 26089,
+          "actual_mode": 255,
+          "expected_mode": 255,
+          "boot_device": 8,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c3d65",
+              "actual_hex": "4c3d65",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c3765",
+              "actual_hex": "4c3765",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        }
+      ],
+      "private_disk_initial_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-mode-history-9-passive8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-history9-01\\result.json",
+      "proof_sha256": "4d69797e540b5a87a7696f82553fe0c5d725af835872130d31e3cf6ab2a44005",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-history9-01/result.json",
+      "sha256": "4d69797e540b5a87a7696f82553fe0c5d725af835872130d31e3cf6ab2a44005",
+      "scenario": "kernal-to-auto",
+      "machine": "pal",
+      "device": 9,
+      "passive_device": 8,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "first_session_has_real_kernal_runtime_and_mode": true,
+        "kernal_start_level12_both_resources_exact": true,
+        "auto_second_session_restores_fast_runtime_mode_and_device": true,
+        "actual_kernal_game_ending_to_auto_restart_level01_exact": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 32,
+      "inputs": 43,
+      "real_backend_runtime_checks": [
+        {
+          "kind": "krill",
+          "logical_mode": "kernal",
+          "mode_address": 26089,
+          "actual_mode": 0,
+          "expected_mode": 0,
+          "boot_device": 9,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c4365",
+              "actual_hex": "4c4365",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c4965",
+              "actual_hex": "4c4965",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        },
+        {
+          "kind": "krill",
+          "logical_mode": "kernal",
+          "mode_address": 26089,
+          "actual_mode": 0,
+          "expected_mode": 0,
+          "boot_device": 9,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c4365",
+              "actual_hex": "4c4365",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c4965",
+              "actual_hex": "4c4965",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        },
+        {
+          "kind": "krill",
+          "logical_mode": "fast",
+          "mode_address": 26089,
+          "actual_mode": 255,
+          "expected_mode": 255,
+          "boot_device": 9,
+          "runtime_signatures": [
+            {
+              "name": "Runtime selection bytes",
+              "address": 26083,
+              "expected_hex": "4c3d65",
+              "actual_hex": "4c3d65",
+              "exact": true
+            },
+            {
+              "name": "Runtime selection bytes",
+              "address": 26086,
+              "expected_hex": "4c3765",
+              "actual_hex": "4c3765",
+              "exact": true
+            }
+          ],
+          "actual_runtime_selection_verified": true
+        }
+      ],
+      "private_disk_initial_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-reset-protected-8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-reset-wp8-01\\result.json",
+      "proof_sha256": "9a4e23c8d3e1f121f97d048416d42e7c42f5417cfe8b64825440b68d8593ce6c",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-reset-wp8-01/result.json",
+      "sha256": "9a4e23c8d3e1f121f97d048416d42e7c42f5417cfe8b64825440b68d8593ce6c",
+      "scenario": "reset-protected",
+      "machine": "pal",
+      "device": 8,
+      "passive_device": null,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 6,
+      "inputs": 6,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "4d5daa96dc8cee1412432def6d43e811989d0709711971d46cd23955e037c560",
+      "private_disk_final_sha256": "4d5daa96dc8cee1412432def6d43e811989d0709711971d46cd23955e037c560"
+    },
+    {
+      "name": "menu-reset-protected-9-passive8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-reset-wp9-01\\result.json",
+      "proof_sha256": "43703f88b4fe208f3f5b96680f92750f654a0fef07b6f1956f16a40ec73f3e66",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-reset-wp9-01/result.json",
+      "sha256": "43703f88b4fe208f3f5b96680f92750f654a0fef07b6f1956f16a40ec73f3e66",
+      "scenario": "reset-protected",
+      "machine": "pal",
+      "device": 9,
+      "passive_device": 8,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 6,
+      "inputs": 6,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "4d5daa96dc8cee1412432def6d43e811989d0709711971d46cd23955e037c560",
+      "private_disk_final_sha256": "4d5daa96dc8cee1412432def6d43e811989d0709711971d46cd23955e037c560"
+    },
+    {
+      "name": "menu-reset-8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-reset8-01\\result.json",
+      "proof_sha256": "4e1804b7ba789e428c2d68ba1a68f2b81db234af4bb3ef51182b8d32cca3a10e",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-reset8-01/result.json",
+      "sha256": "4e1804b7ba789e428c2d68ba1a68f2b81db234af4bb3ef51182b8d32cca3a10e",
+      "scenario": "reset",
+      "machine": "pal",
+      "device": 8,
+      "passive_device": null,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 6,
+      "inputs": 6,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "4d5daa96dc8cee1412432def6d43e811989d0709711971d46cd23955e037c560",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-reset-9-passive8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-reset9-01\\result.json",
+      "proof_sha256": "6b4c904c1f5e7f4adface6bea846963bcbcf9a9f4b573a277014572e0b20a219",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-reset9-01/result.json",
+      "sha256": "6b4c904c1f5e7f4adface6bea846963bcbcf9a9f4b573a277014572e0b20a219",
+      "scenario": "reset",
+      "machine": "pal",
+      "device": 9,
+      "passive_device": 8,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 6,
+      "inputs": 6,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "4d5daa96dc8cee1412432def6d43e811989d0709711971d46cd23955e037c560",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-view-ending-ntsc8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-view-ntsc8-01\\result.json",
+      "proof_sha256": "3c873ed0ee5e7499b0d6c49c0bdac1908624e98e09ba899ded31301e2b34e020",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-view-ntsc8-01/result.json",
+      "sha256": "3c873ed0ee5e7499b0d6c49c0bdac1908624e98e09ba899ded31301e2b34e020",
+      "scenario": "view-cancel-ending",
+      "machine": "ntsc",
+      "device": 8,
+      "passive_device": null,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "show_all_ten_original_records_exact": true,
+        "cancel_preserves_score_ram_and_entire_disk": true,
+        "preview_ending_resource_byte_exact": true,
+        "ending_original_fire_reloads_menu_and_preserves_options": true,
+        "restart_master_off_restores_untrained_code_and_clears_option_flags": true,
+        "restart_original_title_F1_and_both_level01_resources_exact": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 26,
+      "inputs": 31,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-view-ending-8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-view8-01\\result.json",
+      "proof_sha256": "fec659649717cb4eb12719cfdb082b3a5a7cd4a69c66940293785a225b2cbdbc",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-view8-01/result.json",
+      "sha256": "fec659649717cb4eb12719cfdb082b3a5a7cd4a69c66940293785a225b2cbdbc",
+      "scenario": "view-cancel-ending",
+      "machine": "pal",
+      "device": 8,
+      "passive_device": null,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "show_all_ten_original_records_exact": true,
+        "cancel_preserves_score_ram_and_entire_disk": true,
+        "preview_ending_resource_byte_exact": true,
+        "ending_original_fire_reloads_menu_and_preserves_options": true,
+        "restart_master_off_restores_untrained_code_and_clears_option_flags": true,
+        "restart_original_title_F1_and_both_level01_resources_exact": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 26,
+      "inputs": 31,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    },
+    {
+      "name": "menu-view-ending-9-passive8",
+      "group": "menus",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\native-menu-v03\\krill-v03-view9-01\\result.json",
+      "proof_sha256": "b1d3c7befabc1f8f2f5ca93bd9bbeaf5dd869487c88e87908584db76de68d15f",
+      "native_status": "pass",
+      "path": "tests/native-menu-v03/krill-v03-view9-01/result.json",
+      "sha256": "b1d3c7befabc1f8f2f5ca93bd9bbeaf5dd869487c88e87908584db76de68d15f",
+      "scenario": "view-cancel-ending",
+      "machine": "pal",
+      "device": 9,
+      "passive_device": 8,
+      "status": "pass",
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "visible_boolean_rows_match_selected_flags": true,
+        "show_all_ten_original_records_exact": true,
+        "cancel_preserves_score_ram_and_entire_disk": true,
+        "preview_ending_resource_byte_exact": true,
+        "ending_original_fire_reloads_menu_and_preserves_options": true,
+        "restart_master_off_restores_untrained_code_and_clears_option_flags": true,
+        "restart_original_title_F1_and_both_level01_resources_exact": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "events": 26,
+      "inputs": 31,
+      "real_backend_runtime_checks": [],
+      "private_disk_initial_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa",
+      "private_disk_final_sha256": "a88b8eb73477a7edd27faaeef0db9f48330042b175ede8017cbafdf305a8e8aa"
+    }
+  ],
+  "case_count": 10,
+  "all_sources_unchanged": true,
+  "all_owned_processes_closed": true,
+  "total_checks": 106,
+  "total_events": 198
+}

@@ -1,0 +1,231 @@
+{
+  "status": "pass",
+  "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133",
+  "manifest_sha256": "090865df017825132830bfcae3786bbc64fa87aaa229dd713204541056ef2fd4",
+  "cases": [
+    {
+      "name": "pal8-port2",
+      "status": "pass",
+      "route": "preview",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\pal8-port2\\result.json",
+      "proof_sha256": "79ebbebb8e13a88e65ae4d6df03c367b7d7e81c7264096782d00c17f775c9daf",
+      "checks": {
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 8720,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-port1",
+      "status": "pass",
+      "route": "preview",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\pal8-port1\\result.json",
+      "proof_sha256": "9dd22273028c13bf5421f26724f3aa3578b2a109785d52fd1bf2357a724c4ba0",
+      "checks": {
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 13940,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-space",
+      "status": "pass",
+      "route": "level12",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\pal8-space\\result.json",
+      "proof_sha256": "cf0d943159284bca0c70037e524348ac7e796caa642b187ef2450e47cd0d9240",
+      "checks": {
+        "actual_selected_level12_and_original_completion": true,
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 30780,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "ntsc8-space",
+      "status": "pass",
+      "route": "preview",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\ntsc8-space\\result.json",
+      "proof_sha256": "6f85c87bac8b9861dc526def32c17b0cdb2dff52413fed18632dfaa4f4971c24",
+      "checks": {
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 10108,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "ntsc8-port2",
+      "status": "pass",
+      "route": "preview",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\ntsc8-port2\\result.json",
+      "proof_sha256": "6cd404af1bbd0bcc74c245b9cfa60f061240a6559286529e296e575f8bbfdb7f",
+      "checks": {
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 39508,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "1581-port2",
+      "status": "pass",
+      "route": "preview",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\1581-port2\\result.json",
+      "proof_sha256": "4e3c1ceb239ae759956dd3ce27ec3eb2d91cf1a1addac2150d8c8bed8c76986e",
+      "checks": {
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 3092,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "kernal9-space",
+      "status": "pass",
+      "route": "preview",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\ending-controls-v042-final-02\\kernal9-space\\result.json",
+      "proof_sha256": "5f42a430be809d79ba8a84c9db3d25d09755c6a84dc46f469ac52c0360a46972",
+      "checks": {
+        "ending_route_resource_and_backend_exact": true,
+        "minimal_helper_and_actual_cia_state_exact": true,
+        "original_final_screen_visible_and_negative_inputs_rejected": true,
+        "held_control_accepted_with_cpu_and_cia_latches_preserved": true,
+        "cached_menu_return_uses_zero_disk_calls": true,
+        "held_input_does_not_trigger_menu_actions_or_modify_state": true,
+        "released_input_returns_to_normal_menu": true,
+        "view_displays_current_persistent_scores": true,
+        "master_off_restart_and_high_core_exact": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 44732,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    }
+  ],
+  "game_ram_writes": false,
+  "game_register_writes": false,
+  "physical_hardware_tested": false,
+  "scope": "Actual-control ending exits, cached return, held-input safety and restart.\n\nNo C64 RAM/CPU fixtures. D64 cases seed only a valid private score file before\nboot; the 1581 case keeps its clean exact-file D81 for distribution. The PAL8\nSpace case reaches the ending through selected level12 and the actual trainer\nF1/original completion; remaining cases use the original E preview.\n",
+  "source_image_unchanged": true,
+  "all_owned_processes_closed_normally": true
+}

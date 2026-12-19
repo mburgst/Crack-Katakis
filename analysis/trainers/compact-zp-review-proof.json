@@ -1,0 +1,30 @@
+{
+  "cases": 64,
+  "failures": 0,
+  "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "source_unchanged": true,
+  "original_swap_hex": "a200b50248bd99079502689d9907e8d0f160",
+  "compact_swap_hex": "a280b51048bd19079510689d1907e8d0f160",
+  "seed_hex": "a280b5109d1907e8d0f8acf76560",
+  "cached_zero_page": "$90-$ff,$00-$0f",
+  "uncached_zero_page": "$10-$8f",
+  "cache_range": "$0799-$0818",
+  "resident_start": "$0819",
+  "original_and_compact_final_zero_page_exact": true,
+  "return_x_y_sp_flags_exact": true,
+  "a_return_difference": "Original returns old$01; compact returns old$0f. All three original callers overwrite A before consuming it.",
+  "current_integrated_prg_binding": {
+    "path": "C:\\C64\\Source\\Crack_Katakis\\build\\game\\resources\\02-game-core-low.prg",
+    "sha256": "332bde788d2e45371a86c4379bd3752d38bd4dd32f5d8d9b6d1aac43c2a51ca3",
+    "exact_compact_bytes": true
+  },
+  "boot_seed_binding": {
+    "path": "C:\\C64\\Source\\Crack_Katakis\\build\\game\\boot-unpacked.prg",
+    "sha256": "bf90428df9ed26cf913368322061342249621d173645e7df641f6579d5227feb",
+    "exact_seed_bytes": true
+  },
+  "caveats": [
+    "Logical CPU proof models $00/$01 as memory values; actual DDR/banking/timing is covered only by separate native backend/game tests.",
+    "No game-playthrough or arbitrary backend-change certification."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cases": 27,
+  "failures": 0,
+  "all_off_or_master_off_entire_qualified_memory_unchanged_cases": 11,
+  "repeated_newgame_cycles_after_one_frontend_poke_application": 18,
+  "composition": "Keep first, Max last; expected bytes checked at every selected write.",
+  "extra_resident_bytes": 0,
+  "native_integration_pending": true
+}

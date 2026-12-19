@@ -1,0 +1,276 @@
+{
+  "status": "pass",
+  "image_sha256": "759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea",
+  "manifest_sha256": "01cabdd9974e895232cc53b498d6329045a3b865b56237976b7ebe6d48c2f9e1",
+  "cases": [
+    {
+      "name": "pal8-space",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\pal8-space\\result.json",
+      "proof_sha256": "d0b5ef04235dd3e8ef80e93b054b62ca7c7a855abfd851c3f1059a55531324a7",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 11116,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-return",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\pal8-return\\result.json",
+      "proof_sha256": "dde59c56dad1caaed6107db9f3086cc942e7f4d8a7a6053cfd053c0630dc30b0",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 30168,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-port1",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\pal8-port1\\result.json",
+      "proof_sha256": "34f1455db663de3033d5198f8bcc020d643a6f4c53dc91df4dafa9d998867170",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 22172,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-port2",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\pal8-port2\\result.json",
+      "proof_sha256": "0b27584c3193dfa40fd2de6f77e770703b868189fd84c3d0421be5ff70c142d5",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 5804,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "ntsc8-space",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\ntsc8-space\\result.json",
+      "proof_sha256": "a22b89955a4ad9d135a1d05450d62be6530be99a35290072029362d9232ebf13",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 30304,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "ntsc8-port2",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\ntsc8-port2\\result.json",
+      "proof_sha256": "1840a37a68d144aff8cd54c5ac300d779a1b907ff7fe896ed42e2fa9c898ce7b",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 37176,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "kernal9-space",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\kernal9-space\\result.json",
+      "proof_sha256": "ddc5fd6ef99db2ff37dfaaf1225f554cdf156328c408426ffaaa31beaca80ce2",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "held_ending_return_requires_release_and_fresh_start": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "KERNAL_ending_to_AUTO_warm_start_preserves_scores_device_and_exact_level01": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 37512,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "kernal9-return",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\kernal9-return\\result.json",
+      "proof_sha256": "627b0bcaede2e4515560ff877ff856242e411b92f3aa9c901717bfd79c0f80d0",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 38940,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "1581-port2",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02\\1581-port2\\result.json",
+      "proof_sha256": "b41d38b76e6be45154e68c871cf8945cd2f159a6573c6e3abea673b8943b0c68",
+      "checks": {
+        "cold_entry_requires_release_before_fresh_start": true,
+        "neutral_nonstart_keys_and_directions_do_not_start": true,
+        "ordinary_setting_keys_preserve_selected_options_without_starting": true,
+        "score_help_and_reset_cancel_keep_original_navigation_and_data": true,
+        "fresh_selected_start_accepted_once_and_waits_for_release_before_loading": true,
+        "release_launches_exact_original_intro_with_selected_settings_and_scores": true,
+        "original_intro_is_shown_and_not_skipped_by_held_start": true,
+        "fresh_intro_exit_preserves_cia_and_selected_game_backend": true,
+        "original_title_F1_and_level01_resources_exact": true,
+        "ordinary_gameplay_continues": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 904,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    }
+  ],
+  "game_ram_writes": false,
+  "game_register_writes": false,
+  "physical_hardware_tested": false,
+  "scope": "Native main-menu start controls, release guards, dialogs and original intro.\n\nReal BASIC LOAD/RUN and external keyboard/joystick input only. Private D64\nscore-file fixtures prove V/reset-cancel; the 1581 D81 remains clean. A held\nstart must wait before any game I/O, then show the original intro after release.\nThe KERNAL9 Space case exercises E/cached return and KERNAL-to-AUTO warm load.\n",
+  "source_image_unchanged": true,
+  "all_owned_processes_closed_normally": true
+}

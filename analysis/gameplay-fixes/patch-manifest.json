@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "status": "original-derived; isolated fixtures passed; native integration pending",
+  "patches": [
+    {
+      "role": "game-core-high",
+      "address": 27710,
+      "before_hex": "8da32e",
+      "after_hex": "eaeaea",
+      "reason": "Preserve the just-played mode until both alternating players have had highscore eligibility evaluated."
+    },
+    {
+      "role": "game-core-high",
+      "address": 28481,
+      "before_hex": "a5cbc904f013c905f007c906d0eda9802ca9018da32e20df2a",
+      "after_hex": "a5cb38e904c903b0f2c9029002a9808da32e20df2aeaeaeaea",
+      "reason": "Set F1/F3/F5 mode explicitly and run original per-player initializer, resetting current player after highscore evaluation."
+    },
+    {
+      "role": "game-core-low",
+      "address": 5430,
+      "before_hex": "d005",
+      "after_hex": "d002",
+      "reason": "Refresh derived satellite sprite/offset cache after restoring another player pod type; retain original detached-type normalization."
+    },
+    {
+      "role": "game-core-low",
+      "address": 2921,
+      "before_hex": "baffa901a2b4a00b20bdff",
+      "after_hex": "add640e000f003ad052960",
+      "reason": "Install independently derived 11-byte P1/P2 lives selector in caller-reserved space."
+    },
+    {
+      "role": "game-core-low",
+      "address": 10523,
+      "before_hex": "bdd640",
+      "after_hex": "20690b",
+      "reason": "Original LDA $40d6,X selects the completion flag for P2; select actual P2 counter at $2905."
+    },
+    {
+      "role": "game-core-low",
+      "address": 14094,
+      "before_hex": "bdd640",
+      "after_hex": "20690b",
+      "reason": "Original LDA $40d6,X selects the completion flag for P2; select actual P2 counter at $2905."
+    }
+  ],
+  "lives_helper": {
+    "name": "alternating_lives_selector",
+    "bytes_hex": "add640e000f003ad052960",
+    "bytes": 11,
+    "preserves": "X, Y and stack depth; A is selected player life count; renderer overwrites arithmetic flags",
+    "address": 2921,
+    "callsites": [
+      {
+        "role": "game-core-low",
+        "address": 10523,
+        "before_hex": "bdd640"
+      },
+      {
+        "role": "game-core-low",
+        "address": 14094,
+        "before_hex": "bdd640"
+      }
+    ],
+    "deferred": false
+  },
+  "speed_helper": {
+    "name": "alternating_speed_retention",
+    "deferred": true,
+    "marker": {
+      "address": null,
+      "bytes_hex": "a9808dd54060",
+      "bytes": 6
+    },
+    "setter": {
+      "address": null,
+      "bytes_hex": "2cd5403004a902852460",
+      "bytes": 10
+    },
+    "callsites": [
+      {
+        "role": "game-core-low",
+        "address": 10517,
+        "before_hex": "eed540"
+      },
+      {
+        "role": "game-core-low",
+        "address": 5383,
+        "before_hex": "a9028524"
+      }
+    ]
+  },
+  "unchanged_scopes": [
+    "loader-owned entrypoints $0b60/$0b77 and implementation $0b7d-$0bbf",
+    "ordinary score arithmetic",
+    "game physics",
+    "level graphics"
+  ],
+  "unresolved": [
+    "broader alternating inventory/checkpoint transitions",
+    "level-4 stale homing-chip state",
+    "all-level native qualification"
+  ]
+}

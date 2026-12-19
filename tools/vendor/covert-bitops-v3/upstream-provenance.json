@@ -1,0 +1,92 @@
+{
+  "url": "https://codeload.github.com/cadaver/c64loader/zip/a844829c0154dd6ba753ff9ab117ea2ae18cd5e9",
+  "revision": "a844829c0154dd6ba753ff9ab117ea2ae18cd5e9",
+  "archive_sha256": "d9cdcac52e5f5771b1c90262e5b59b613062bdb601c172a158f0ef5c4b2ef992",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1536,
+      "sha256": "36e711085e577cc63820d3bfecac093b9a0ff013878686b8671009197131be71"
+    },
+    {
+      "path": "config.s",
+      "bytes": 1177,
+      "sha256": "b9f53d781c7b72cc370a1ffb18fc3b070f3344e23f19a18ce5ee1d3d70b6236e"
+    },
+    {
+      "path": "drives.txt",
+      "bytes": 5143,
+      "sha256": "ea529f14b081c4733f78faf6356becb006212156229a5015b904780c500e5993"
+    },
+    {
+      "path": "examples\\Makefile",
+      "bytes": 732,
+      "sha256": "963f3475c2a8e3ca65146eaa8df6b48cbae3c1a33a421dbcd414a549b5139c7a"
+    },
+    {
+      "path": "examples\\datafile",
+      "bytes": 10242,
+      "sha256": "359e8acf087474294bf2c1d587239150e689c8999230920763879091ea9dd149"
+    },
+    {
+      "path": "examples\\examd81.seq",
+      "bytes": 192,
+      "sha256": "adc141dca52629f6ea22d86c9f92dc377a742262511a2789b162241d8aa80039"
+    },
+    {
+      "path": "examples\\examples.d64",
+      "bytes": 174848,
+      "sha256": "310c451a2ea42463f0ee070704079cb022a1bc7c905a0d04b3e46bc1b98baf25"
+    },
+    {
+      "path": "examples\\examples.d81",
+      "bytes": 819200,
+      "sha256": "2020339347380608815aadf53a2891dedfdc68e80679296b9cd598b47a033c08"
+    },
+    {
+      "path": "examples\\examples.seq",
+      "bytes": 112,
+      "sha256": "8d524cb0461b9e92d9727fc99a0b97e408ab86d2af900660dd734ee318d87346"
+    },
+    {
+      "path": "examples\\test_exo3.s",
+      "bytes": 2194,
+      "sha256": "4977032fd2151208e7ed8c026d6399c90764c2c89e26f93468e913c39cdf99f1"
+    },
+    {
+      "path": "examples\\test_spr.s",
+      "bytes": 2808,
+      "sha256": "03a419e577a95c088cca248bb8a431654f43efeaed89a3978f5e270a9a724856"
+    },
+    {
+      "path": "examples\\test_unp.s",
+      "bytes": 1960,
+      "sha256": "db26ec58ce893c3db60de9f3a5414085281a7e7326142819c03ba240b26aeb89"
+    },
+    {
+      "path": "loader.s",
+      "bytes": 6025,
+      "sha256": "7b394d84ef608ae128550e5b249bd1addc8c944f5b8814c3324392a71eccb4aa"
+    },
+    {
+      "path": "loader.txt",
+      "bytes": 7760,
+      "sha256": "a9cbded74d28c4095eef09796868493d70da4f08d456c9cfc059ba7a8f94cc71"
+    },
+    {
+      "path": "loaderinit.s",
+      "bytes": 38151,
+      "sha256": "24284c8aa16dab3dcbfa2cd2a5947c8a30ef6a50239e3210c2fc6668c14b77db"
+    },
+    {
+      "path": "loadexomizer3.s",
+      "bytes": 9951,
+      "sha256": "e80f0754d3c2bad3a05727b7678bedd5c93d8dc9e91ea45fe0d9202a780709af"
+    },
+    {
+      "path": "loadunpacked.s",
+      "bytes": 1470,
+      "sha256": "75b3056361e48fd84df6d676537ade96208cb19f538695f2d3ed9daa4f264eb5"
+    }
+  ]
+}

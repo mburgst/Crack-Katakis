@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "phase": "frontend after qualified gameplay/loader installation",
+  "option_flags": {
+    "master": 26098,
+    "keep_upgrades": 26102,
+    "max_gear": 26104
+  },
+  "keep_patches": [
+    {
+      "role": "game-core-low",
+      "address": 13475,
+      "original_hex": "ad7742",
+      "before_hex": "ad7742",
+      "current_expected_variants": [
+        "ad7742"
+      ],
+      "after_hex": "4c0235",
+      "bytes": 3,
+      "reason": "Retain collected weapon/shield/missile progress while original death and transition continue."
+    },
+    {
+      "role": "game-core-low",
+      "address": 5412,
+      "original_hex": "a532f03eadd540d005ad1003f034",
+      "before_hex": "a532f03eadd540d005ad1003f034",
+      "current_expected_variants": [
+        "a532f03eadd540d005ad1003f034"
+      ],
+      "after_hex": "add5400d1003f03aa533f036eaea",
+      "bytes": 14,
+      "reason": "Restore a collected pod after death or level transition; clear stale pod state on a new game."
+    },
+    {
+      "role": "game-core-low",
+      "address": 25785,
+      "original_hex": "cea213a9009d9acdca10",
+      "before_hex": "2cd5403004a902852460",
+      "current_expected_variants": [
+        "2cd5403004a902852460",
+        "cea213a9009d9acdca10"
+      ],
+      "after_hex": "add540d004a902852460",
+      "bytes": 10,
+      "reason": "Retain speed on any death/swap while initial setup keeps the normal default."
+    }
+  ],
+  "max_patches": [
+    {
+      "role": "game-core-low",
+      "address": 2253,
+      "original_hex": "8d1a22",
+      "before_hex": "8d1a22",
+      "current_expected_variants": [
+        "8d1a22"
+      ],
+      "after_hex": "ad1a22",
+      "bytes": 3,
+      "reason": "Retain frontend-initialized maximum missile level."
+    },
+    {
+      "role": "game-core-low",
+      "address": 2256,
+      "original_hex": "8d152d",
+      "before_hex": "8d152d",
+      "current_expected_variants": [
+        "8d152d"
+      ],
+      "after_hex": "8e152d",
+      "bytes": 3,
+      "reason": "Clear shield progress using the original zero X."
+    },
+    {
+      "role": "game-core-low",
+      "address": 2259,
+      "original_hex": "8d0f2d",
+      "before_hex": "8d0f2d",
+      "current_expected_variants": [
+        "8d0f2d"
+      ],
+      "after_hex": "ad0f2d",
+      "bytes": 3,
+      "reason": "Retain frontend-initialized maximum shield upgrade level."
+    },
+    {
+      "role": "game-core-low",
+      "address": 2263,
+      "original_hex": "d3",
+      "before_hex": "d3",
+      "current_expected_variants": [
+        "d3"
+      ],
+      "after_hex": "01",
+      "bytes": 1,
+      "reason": "Initialize the original level-2 missile control value."
+    },
+    {
+      "role": "game-core-low",
+      "address": 5383,
+      "original_hex": "a9028524",
+      "before_hex": "20b964ea",
+      "current_expected_variants": [
+        "20b964ea",
+        "a9028524"
+      ],
+      "after_hex": "a9048524",
+      "bytes": 4,
+      "reason": "Select speed4 on every spawn."
+    },
+    {
+      "role": "game-core-low",
+      "address": 5412,
+      "original_hex": "a532f03eadd540d005ad",
+      "before_hex": "a532f03eadd540d005ad",
+      "current_expected_variants": [
+        "a532f03eadd540d005ad",
+        "add5400d1003f03aa533"
+      ],
+      "after_hex": "a90485332061354c3d15",
+      "bytes": 10,
+      "reason": "Select pod4 and rebuild its cache on every spawn."
+    },
+    {
+      "role": "game-core-low",
+      "address": 7216,
+      "original_hex": "c624",
+      "before_hex": "c624",
+      "current_expected_variants": [
+        "c624"
+      ],
+      "after_hex": "a524",
+      "bytes": 2,
+      "reason": "Prevent slowdown pickups reducing maximum speed."
+    },
+    {
+      "role": "game-core-low",
+      "address": 17074,
+      "original_hex": "c4c407010000",
+      "before_hex": "c4c407010000",
+      "current_expected_variants": [
+        "c4c407010000"
+      ],
+      "after_hex": "d3d301281200",
+      "bytes": 6,
+      "reason": "Initialize the main weapon to original maximum sprite/colour/damage/level."
+    },
+    {
+      "role": "game-core-low",
+      "address": 16473,
+      "original_hex": "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a",
+      "before_hex": "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a",
+      "current_expected_variants": [
+        "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a"
+      ],
+      "after_hex": "01010404040412120000d3d3d3d301012828030300000202000001019a9a4c4c3a3a",
+      "bytes": 34,
+      "reason": "Initialize both original player records with maximum gear while retaining checkpoint/callback defaults."
+    }
+  ],
+  "max_frontend_pokes": [
+    {
+      "address": 8730,
+      "value": 2,
+      "reason": "Maximum missile level before new-game startup."
+    },
+    {
+      "address": 11535,
+      "value": 3,
+      "reason": "Maximum shield upgrade before new-game startup."
+    }
+  ],
+  "overlap_policy": "Apply keep first, max second; only selected options under master may apply.",
+  "all_options_off_patches": [],
+  "status": "Original-derived; Keep and Max isolated CPU fixtures passed; native pending",
+  "caveats": [
+    "Native alternating-player and level-transition qualification pending.",
+    "Keep preserves upgrade levels/progress and pod/speed, not the temporary active shield after death.",
+    "The speed patch expects the qualified helper at $64b9 already installed."
+  ]
+}

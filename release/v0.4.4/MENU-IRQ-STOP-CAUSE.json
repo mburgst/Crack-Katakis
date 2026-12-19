@@ -1,0 +1,232 @@
+{
+  "status": "pass",
+  "scope": "Replay the saved pre-V failure state and observe the real KERNAL false STOP.\n\nNo game byte/register edits: restore the complete captured emulator state,\nmount its matching private disk, and observe actual ROM/IRQ execution.\n",
+  "snapshot": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final\\ntsc8-space\\scores-V-keys.vsf",
+  "snapshot_sha256": "7c5cf3bdb0b1fe2962a20ce855928113e8e0d1674fa85645c976f5781919e34f",
+  "private_media_sha256": "d8e09a9ee4fb6e077c322f42ea4fb9445159dbad7ddf5cd56df8150c5f89e6f2",
+  "snapshot_replay": true,
+  "emulator_state_restored": true,
+  "direct_game_ram_or_register_edits": false,
+  "events": [
+    {
+      "label": "restored-held-V-before-menu-dispatch",
+      "registers": {
+        "PC": 49319,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 54,
+        "FL": 35,
+        "LIN": 110,
+        "CYC": 2
+      },
+      "io": {
+        "0xdc00": 127,
+        "0xdc01": 255,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 0
+      },
+      "stkey": 255,
+      "keyboard_current": 64,
+      "load_status": 64,
+      "load_end": 11503,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20010120b8e6b8e6a7e6001445d0c471c2a6c0"
+    },
+    {
+      "label": "UDTIM-read-0",
+      "registers": {
+        "PC": 63164,
+        "A": 176,
+        "X": 0,
+        "Y": 64,
+        "SP": 241,
+        "00": 47,
+        "01": 54,
+        "FL": 164,
+        "LIN": 111,
+        "CYC": 56
+      },
+      "io": {
+        "0xdc00": 0,
+        "0xdc01": 127,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 129
+      },
+      "stkey": 255,
+      "keyboard_current": 64,
+      "load_status": 64,
+      "load_end": 11503,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20010120b833ea407f00a09aea68c292cea9c0"
+    },
+    {
+      "label": "UDTIM-about-to-store-false-STOP",
+      "registers": {
+        "PC": 63194,
+        "A": 127,
+        "X": 0,
+        "Y": 64,
+        "SP": 241,
+        "00": 47,
+        "01": 54,
+        "FL": 39,
+        "LIN": 112,
+        "CYC": 29
+      },
+      "io": {
+        "0xdc00": 127,
+        "0xdc01": 255,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 129
+      },
+      "stkey": 255,
+      "keyboard_current": 64,
+      "load_status": 64,
+      "load_end": 11503,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20010120b833ea407f00a09aea68c292cea9c0"
+    },
+    {
+      "label": "false-STOP-stored",
+      "registers": {
+        "PC": 63196,
+        "A": 127,
+        "X": 0,
+        "Y": 64,
+        "SP": 241,
+        "00": 47,
+        "01": 54,
+        "FL": 39,
+        "LIN": 112,
+        "CYC": 32
+      },
+      "io": {
+        "0xdc00": 127,
+        "0xdc01": 255,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 129
+      },
+      "stkey": 127,
+      "keyboard_current": 64,
+      "load_status": 64,
+      "load_end": 11503,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20010120b833ea407f00a09aea68c292cea9c0"
+    },
+    {
+      "label": "ROM-load-tests-STOP",
+      "registers": {
+        "PC": 63213,
+        "A": 0,
+        "X": 1,
+        "Y": 73,
+        "SP": 246,
+        "00": 47,
+        "01": 55,
+        "FL": 34,
+        "LIN": 213,
+        "CYC": 12
+      },
+      "io": {
+        "0xdc00": 127,
+        "0xdc01": 255,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 2
+      },
+      "stkey": 127,
+      "keyboard_current": 31,
+      "load_status": 0,
+      "load_end": 26383,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20a8ed1ba8eda8ed78eefbf4b765355bc198c2"
+    },
+    {
+      "label": "ROM-load-abort",
+      "registers": {
+        "PC": 63027,
+        "A": 0,
+        "X": 3,
+        "Y": 73,
+        "SP": 248,
+        "00": 47,
+        "01": 55,
+        "FL": 51,
+        "LIN": 214,
+        "CYC": 14
+      },
+      "io": {
+        "0xdc00": 127,
+        "0xdc01": 255,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 2
+      },
+      "stkey": 127,
+      "keyboard_current": 31,
+      "load_status": 0,
+      "load_end": 26383,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20a8ed1ba8eda8f6f633fbf4b765355bc198c2"
+    },
+    {
+      "label": "game-receives-ROM-abort",
+      "registers": {
+        "PC": 26092,
+        "A": 0,
+        "X": 0,
+        "Y": 115,
+        "SP": 253,
+        "00": 47,
+        "01": 53,
+        "FL": 119,
+        "LIN": 53,
+        "CYC": 60
+      },
+      "io": {
+        "0xdc00": 127,
+        "0xdc01": 255,
+        "0xdc02": 255,
+        "0xdc03": 0,
+        "0xdc0d": 0
+      },
+      "stkey": 127,
+      "keyboard_current": 31,
+      "load_status": 0,
+      "load_end": 26383,
+      "stack_hex": "00000001016008ff9f0000000000a0010840000003050307ff7dea7dea20a8ed1ba8ed0fee56f635f6b773735bc198c2"
+    }
+  ],
+  "closure": {
+    "owned_pid": 41932,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "private_media_unchanged": true,
+  "interrupted_manual_SCNKEY": {
+    "pc": 60058,
+    "status": 160,
+    "irq_disabled": false,
+    "IRQ_UDTIM_return": 59956,
+    "description": "IRQ interrupted SCNKEY between its all-row DC00=0 probe and row-by-row scan, with V held; UDTIM treated column7 as STOP"
+  },
+  "source_rom_sha256": "83c60d47047d7beab8e5b7bf6f67f80daa088b7a6a27de0d7e016f6484042721",
+  "script_sha256": "49e73c02b9ffbdce3bf2ae57d96f5502d2dd35af3c1ee322b1c5f216d434a2fe",
+  "original_failed_case_sha256": "4e853e700d1fe04c0580559cd88086d575443253f6fa696715ed1cb9cc401813",
+  "original_engineering_image_sha256": "6440925274f58a46d025295a4c09aeb0579cc251ffd6019c7a0a79e5a01ac4f2",
+  "checks": {
+    "IRQ_interrupted_manual_scan_with_IRQ_enabled": true,
+    "all_rows_selected_V_pulls_column7_low": true,
+    "UDTIM_writes_false_STOP_7f": true,
+    "physical_row7_has_no_STOP_pressed": true,
+    "KERNAL_LOAD_calls_real_STOP_vector": true,
+    "real_STOP_comparison_branches_to_abort": true,
+    "abort_returns_A0_carry_set_without_data": true,
+    "source_private_disk_unchanged": true,
+    "owned_process_closed_normally": true
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "scope": "Original-only isolated fixtures for alternating-player highscore eligibility.\n\nNo external release implementation or live-game RAM is read or patched. The\noriginal core and highscore file supply the bytes. This is CPU-fixture evidence,\nnot native integration or a complete game-playthrough qualification.\n",
+  "inputs": [
+    {
+      "file": "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-bootstrap\\game-stage2.prg",
+      "sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f"
+    },
+    {
+      "file": "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-bootstrap\\game-stage1.prg",
+      "sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c"
+    },
+    {
+      "file": "C:\\C64\\Source\\Crack_Katakis\\analysis\\raw-captures\\side1-verified\\files\\01-HI.prg",
+      "sha256": "3567b3286a578a09f2543f30e17903a7942545fbbdea7b313b76db25a8e97199"
+    }
+  ],
+  "eligibility": [
+    {
+      "original": {
+        "input_mode": 1,
+        "p1": 0,
+        "p2": 100,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": false,
+        "selected_player": 1,
+        "destination": "$67eb",
+        "steps": 553
+      },
+      "patched": {
+        "input_mode": 1,
+        "p1": 0,
+        "p2": 100,
+        "mode_after_title_initialization": 1,
+        "accepts_a_score": true,
+        "selected_player": 2,
+        "destination": "$6713",
+        "steps": 662
+      }
+    },
+    {
+      "original": {
+        "input_mode": 1,
+        "p1": 100,
+        "p2": 0,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": true,
+        "selected_player": 1,
+        "destination": "$6713",
+        "steps": 89
+      },
+      "patched": {
+        "input_mode": 1,
+        "p1": 100,
+        "p2": 0,
+        "mode_after_title_initialization": 1,
+        "accepts_a_score": true,
+        "selected_player": 1,
+        "destination": "$6713",
+        "steps": 101
+      }
+    },
+    {
+      "original": {
+        "input_mode": 1,
+        "p1": 0,
+        "p2": 0,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": false,
+        "selected_player": 1,
+        "destination": "$67eb",
+        "steps": 553
+      },
+      "patched": {
+        "input_mode": 1,
+        "p1": 0,
+        "p2": 0,
+        "mode_after_title_initialization": 1,
+        "accepts_a_score": false,
+        "selected_player": 2,
+        "destination": "$67eb",
+        "steps": 1128
+      }
+    },
+    {
+      "original": {
+        "input_mode": 0,
+        "p1": 100,
+        "p2": 900000,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": true,
+        "selected_player": 1,
+        "destination": "$6713",
+        "steps": 89
+      },
+      "patched": {
+        "input_mode": 0,
+        "p1": 100,
+        "p2": 900000,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": true,
+        "selected_player": 1,
+        "destination": "$6713",
+        "steps": 89
+      }
+    },
+    {
+      "original": {
+        "input_mode": 0,
+        "p1": 0,
+        "p2": 100,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": false,
+        "selected_player": 1,
+        "destination": "$67eb",
+        "steps": 553
+      },
+      "patched": {
+        "input_mode": 0,
+        "p1": 0,
+        "p2": 100,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": false,
+        "selected_player": 1,
+        "destination": "$67eb",
+        "steps": 553
+      }
+    },
+    {
+      "original": {
+        "input_mode": 128,
+        "p1": 0,
+        "p2": 100,
+        "mode_after_title_initialization": 0,
+        "accepts_a_score": false,
+        "selected_player": 1,
+        "destination": "$67eb",
+        "steps": 553
+      },
+      "patched": {
+        "input_mode": 128,
+        "p1": 0,
+        "p2": 100,
+        "mode_after_title_initialization": 128,
+        "accepts_a_score": false,
+        "selected_player": 1,
+        "destination": "$67eb",
+        "steps": 553
+      }
+    }
+  ],
+  "dispatch": [
+    {
+      "key": 0,
+      "previous_mode": 0,
+      "accepted": false,
+      "mode": 0,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 4,
+      "previous_mode": 0,
+      "accepted": true,
+      "mode": 0,
+      "current_player": 0,
+      "steps": 299
+    },
+    {
+      "key": 5,
+      "previous_mode": 0,
+      "accepted": true,
+      "mode": 1,
+      "current_player": 0,
+      "steps": 299
+    },
+    {
+      "key": 6,
+      "previous_mode": 0,
+      "accepted": true,
+      "mode": 128,
+      "current_player": 0,
+      "steps": 300
+    },
+    {
+      "key": 7,
+      "previous_mode": 0,
+      "accepted": false,
+      "mode": 0,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 255,
+      "previous_mode": 0,
+      "accepted": false,
+      "mode": 0,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 0,
+      "previous_mode": 1,
+      "accepted": false,
+      "mode": 1,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 4,
+      "previous_mode": 1,
+      "accepted": true,
+      "mode": 0,
+      "current_player": 0,
+      "steps": 299
+    },
+    {
+      "key": 5,
+      "previous_mode": 1,
+      "accepted": true,
+      "mode": 1,
+      "current_player": 0,
+      "steps": 299
+    },
+    {
+      "key": 6,
+      "previous_mode": 1,
+      "accepted": true,
+      "mode": 128,
+      "current_player": 0,
+      "steps": 300
+    },
+    {
+      "key": 7,
+      "previous_mode": 1,
+      "accepted": false,
+      "mode": 1,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 255,
+      "previous_mode": 1,
+      "accepted": false,
+      "mode": 1,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 0,
+      "previous_mode": 128,
+      "accepted": false,
+      "mode": 128,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 4,
+      "previous_mode": 128,
+      "accepted": true,
+      "mode": 0,
+      "current_player": 0,
+      "steps": 299
+    },
+    {
+      "key": 5,
+      "previous_mode": 128,
+      "accepted": true,
+      "mode": 1,
+      "current_player": 0,
+      "steps": 299
+    },
+    {
+      "key": 6,
+      "previous_mode": 128,
+      "accepted": true,
+      "mode": 128,
+      "current_player": 0,
+      "steps": 300
+    },
+    {
+      "key": 7,
+      "previous_mode": 128,
+      "accepted": false,
+      "mode": 128,
+      "current_player": 1,
+      "steps": 5
+    },
+    {
+      "key": 255,
+      "previous_mode": 128,
+      "accepted": false,
+      "mode": 128,
+      "current_player": 1,
+      "steps": 5
+    }
+  ],
+  "status": "isolated fixtures passed",
+  "mode_key_cases": 768,
+  "ordinary_cold_menu_cases_matching_original": 256,
+  "native_integration_tested": false
+}

@@ -1,0 +1,17 @@
+cp_literal  =$21
+DALI_SMALL_DST  =$7e; ?; unused
+get_length  =$a5; ?
+BITS_LEFT  =$0
+lz_sfx_addr  =$b6; ?
+DALI_SMALL_DATA_SIZE_HI  =$2b; ?; unused
+lz_data_end  =$5; ?
+DALI_SMALL_SRC  =$3d; ?; unused
+lz_len_hi  =$6b; ?
+lz_data_size_hi  =$10; ?
+lz_eof  =$b5; ?
+lz_src  =$22; ?
+lz_bits  =$2
+lz_refill_bits  =$91
+DALI_SMALL_SFX_ADDR  =$d1; ?; unused
+lz_dst  =$63; ?
+DALI_SMALL_DATA_END  =$20; ?; unused

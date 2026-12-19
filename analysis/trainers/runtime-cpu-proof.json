@@ -1,0 +1,63 @@
+{
+  "status": "CPU fixtures passed; native timing pending",
+  "cases": {
+    "edge_and_pa_cases": 256,
+    "joystick_keyboard_cases": 256,
+    "f7_passthrough_cases": 2,
+    "boss_context_cases": 12,
+    "pickup_safe_nuke_cases": 450,
+    "normal_completion_cases": 144,
+    "worst_case_action_timing_cases": 4,
+    "cache_seed_cases": 12,
+    "seed_and_sty_startlevel_integration_cases": 12
+  },
+  "total_cases": 1148,
+  "controller_bytes": 114,
+  "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "source_unchanged": true,
+  "irq_saved_frame_exact": true,
+  "cia_pa_restored": true,
+  "scan_pa_values": [
+    "$ff",
+    "$fe"
+  ],
+  "key_priority": [
+    "F5 enemy clear",
+    "F3 boss defeat",
+    "F1 level skip"
+  ],
+  "cache_source_wrapped": "$90-$ff, $00-$0f",
+  "cache_destination": "$0799-$0818",
+  "seed_x_return": 0,
+  "seed_y_return": "GameStartLevel",
+  "skip_opcode_restored": true,
+  "observed_max_controller_steps": 294,
+  "observed_max_cpu_cycles_including_epilogue": 869,
+  "action_cpu_timings": {
+    "idle": {
+      "instructions_through_hook": 19,
+      "cpu_cycles_through_hook": 69,
+      "added_cycles_vs_original_sta": 65
+    },
+    "level-skip": {
+      "instructions_through_hook": 152,
+      "cpu_cycles_through_hook": 514,
+      "added_cycles_vs_original_sta": 510
+    },
+    "boss-request": {
+      "instructions_through_hook": 31,
+      "cpu_cycles_through_hook": 104,
+      "added_cycles_vs_original_sta": 100
+    },
+    "fifteen-enemy-clear": {
+      "instructions_through_hook": 294,
+      "cpu_cycles_through_hook": 845,
+      "added_cycles_vs_original_sta": 841
+    }
+  },
+  "caveats": [
+    "The CIA model covers keyboard row0 and joystick1 PB lines only; real CIA/VIC/nested IRQ timing requires VICE/hardware qualification.",
+    "F1 cannot be distinguished while joystick1 already grounds PB4; filtering suppresses that ambiguous press.",
+    "Master-off behavior is a parent-build vector-patch decision, not a flag checked inside this size-limited controller."
+  ]
+}

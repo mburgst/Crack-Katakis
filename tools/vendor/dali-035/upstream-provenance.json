@@ -1,0 +1,20 @@
+{
+  "revision": "5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "files": [
+    {
+      "path": "dali.c",
+      "url": "https://raw.githubusercontent.com/bboxy/bitfire/5a3964b533656332c12cc0904f2ce92f44499c6f/packer/dali/dali.c",
+      "sha256": "18d2e65ffa778c8ab112aa54cce7270d64027b3ff223f699e1c2a0c223bfa4a4"
+    },
+    {
+      "path": "dzx0_dali.asm",
+      "url": "https://raw.githubusercontent.com/bboxy/bitfire/5a3964b533656332c12cc0904f2ce92f44499c6f/packer/dali/dzx0_dali.asm",
+      "sha256": "35f1951faea2f5a1c86daeb89930273a69514199d02e84f411647a3aa865562c"
+    },
+    {
+      "path": "example.asm",
+      "url": "https://raw.githubusercontent.com/bboxy/bitfire/5a3964b533656332c12cc0904f2ce92f44499c6f/packer/dali/example.asm",
+      "sha256": "6348aee6879f85a7b5bbea818c26caa8505d98626409b0a6600d4d593c9f659c"
+    }
+  ]
+}

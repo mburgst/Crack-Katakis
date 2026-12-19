@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "source_archive": "Katakis_Ultimate_v0.1-sources.zip",
+  "source_archive_sha256": "aab00dee59a0c2a460d59e07c1a48ed506060144ece951ece2f5ea0f21edf6a6",
+  "source_archive_files": 227,
+  "method": "Extract delivered source ZIP to a new directory; rebuild all28 streams from included preferred NBZ originals; build D64 using only extracted source tree and documented toolchain",
+  "rebuilt_d64_sha256": "298e9b5c440727fd2f107c5ae57fee22d9d6e5efa4d99ab7dad151df74af8831",
+  "release_d64_byte_identical": true,
+  "reference_cracks_excluded": true,
+  "original_captures_unchanged": true
+}

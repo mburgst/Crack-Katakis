@@ -1,0 +1,40 @@
+# v0.4.4: remove the false Retro Replay cold-start timeout
+
+The user's VICE settings screenshot showed 1541-II, true-drive emulation, idle method None, no virtual traps/bus, 300 RPM and no drive RAM/parallel/DOS expansion. The recording additionally showed Cyberpunx Retro Replay64KB3.8Q enabled and AUTO selected in the trainer. Local read-only VICE configuration confirmed cartridge type36 and the same RR ROM. The earlier no-cartridge comparison had not exercised this path.
+
+The released v0.4.3 disk is `2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479`. Exact-configuration reproduction with physical F7 cartridge activation produced a **14.654086-second** delay in our `ReleaseBus` readiness loop. CIA2 port reads stayed `$83` (CLOCK input low, DATA input high), instead of the `$C3` idle condition. After all16 polling rounds expired, native installation succeeded and the actual runtime was `$FF`, the native Krill mode. The delay was not a KERNAL fallback. Cold Return-to-intro entry took23.689293 seconds, and the original intro reached its input wait after33.432132 seconds. The no-cartridge exact-settings comparison reached intro entry after9.433486 seconds. All are emulated PAL clock measurements, with host/monitor pauses excluded.
+
+The score-file read at track35/sector11 uses the installed cartridge's KERNAL LOAD hook before native installation. Retro Replay can leave its drive code parked with CLOCK asserted. Our pre-install check merely polled those lines without issuing ATN, so it waited for a condition that the next serial command would resolve. Waiting longer provided no benefit: the old initializer proceeded after the timeout regardless. The original intro's short fixed hold and visible animation are separate and remain unchanged.
+
+The patched cold RR AUTO path reaches original intro entry after **8.974192 seconds**, its logo after **12.700937 seconds**, and input after **18.708809 seconds**. The guard executes zero polling rounds and takes **31.464 microseconds**. That native run exits the intro using normal input, starts from the original title with F1, compares both level1 resources exactly, and samples gameplay. The cartridge LOAD/SAVE vectors `$DE6D/$DE6F` remain installed. Source/private disk/cartridge bytes stay unchanged and the owned emulator closes normally. See `tests/loader-init-v044-final-rr/rr-cold-auto/result.json`.
+
+The fix is isolated in `src/loader/krill-init-v044.s` and `src/frontend-v044.s`, built by versioned v044 helpers. CIA2 bank/bus normalization remains identical. Only the readiness polling is conditional:
+
+- `InitAvailable=1`: no previous native reset is expected; continue directly. This includes cold starts and a KERNAL-to-AUTO warm policy change.
+- `InitAvailable=2`: a previous native loader may be completing its uninstall/reset; retain the original readiness polling. This includes AUTO-to-KERNAL warm changes.
+
+The cold entry already sets1. A warm bootstrap is only reloaded after a requested-policy change; restoring `ForceKernal+1` therefore identifies the preceding policy without adding another RAM buffer. No IRQ reinitialization, cartridge-disable write, LOAD/SAVE vector reset, timer shortcut or removal of original intro choreography was added. The public C0 AUTO/C1 KERNAL entry ABI remains, with the integration's initialization marker documented. The code ends at `$90F0`, below native installer `$9100`; frontend code/text ends at `$CBFE`, below ApplyOptions `$CC00`.
+
+CPU fixtures execute the actual emitted initializer bytes across cold pin/flag combinations, warm reset-ready/timeout cases, forced-KERNAL and native install results, and devices8/9. The frontend fixture covers both warm actions and both policy directions, plus existing settings/dialog/held-start behavior. Manual keyboard scans mask IRQs at entry, fixing a reproduced false-STOP score-load race after ROM screen output re-enabled interrupts. CIA input levels, video detection and installer outcomes in those CPU tests are explicit fixtures; native cartridge/drive behavior is tested separately.
+
+Current proofs and runnable tools:
+
+- `analysis/loader-init-v044-cpu/proof.json` and sibling `verify.py`/immutable `inputs/`.
+- `analysis/frontend-v044-cpu/proof.json` and sibling `verify.py`/immutable `inputs/`.
+- `analysis/start-delay-v043-screenshot-COMPARISON.json`: measured old RR/noncart cause, with raw receipt hashes.
+- `tests/loader-init-v044-final-02/SUMMARY.json`: fresh nine main-menu/input/device cases.
+- `tests/loader-init-v044-final-02-saves/SUMMARY.json`: fresh actual loader/save/AR6/protection and reload cases, with declared score/caller fixtures.
+- RR cold/warm/write-readback native receipts and their summary, as listed in release qualification.
+- `analysis/loader-init-v044-final-02-diff.json`: resource/bootstrap/component comparison to v0.4.3.
+- `analysis/loader-init-v044-final-02-cache-cpu.json` and `analysis/loader-init-v044-final-02-transition/result.json`: exact current cache and native startup/ending transition.
+- Fresh original capture and clean byte-identical rebuilds: `build/source-rebuild-v044` and `build/clean-loader-init-v044-final-02`.
+
+The static audit accounts for every changed bootstrap byte, initializer instruction and cache byte. All resident loader/decoder/saver/trainer code, original game resources (apart from the ending's packed-source pointer in Low02), intro/ending code, compiled options and filesystem sector chains retain their prior values. The new one-side D64 uses655 blocks, with9 free. Mutable scores retain their separate file.
+
+Older qualification matrices retain their original hashes and are inherited evidence. The fresh RR tests are emulator results for the identified ROM, not physical cartridge/freezer/SD2IEC certification. Generic SD2IEC uses the explicit KERNAL path. RR-specific snapshots embed cartridge ROM even with save_roms=0, so they are retained locally and omitted from the buddy ZIP; their hashes are recorded, and the portable RR runner recreates them using the tester's own ROM. The package contains no VICE distribution and no copy of the user's desktop recording.
+
+A fresh NTSC V-score regression found an independent input race before loader initialization. KERNAL CHROUT could re-enable IRQs, allowing the ROM clock update to interrupt a manual SCNKEY row scan. With V held while all keyboard rows were selected, its column7 could be sampled into STKEY `$91` as `$7F`, causing stock ROM LOAD to report STOP (A=0, carry set) before transferring scores. ReadKey and WaitRelease now mask IRQs at entry before manual scanning. This is a keyboard-scan guard, not a change to cartridge hooks or the original game's gameplay IRQs. The earlier failed matrix and snapshots remain retained; final release cases are rerun against the guarded frontend. The conservative warm marker still means a *possible* previous native reset: an AUTO request that had actually fallen back may retain the prior warm wait. The cold RR false wait reported by the user is removed.
+
+Final RR regression summary: `analysis/loader-init-v044-rr-final/SUMMARY.json` (seven cases,72 checks). The old scan-race causal replay is `analysis/ntsc-score-stop-cause-v044-mounted/result.json`; it uses the preserved pre-fix snapshot and private disk and records the actual interrupted PC, ROM write to STKEY, and STOP-abort chain. The replay is historical failure evidence, not a passing current-game case. The final guarded disk is `759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea`.
+
+Final qualification passed23 native cases: menu/input/device9 (119 checks), generic saves7, and RR/init/save7 (72 checks), all bound to the final disk759137... . The formerly failing NTSC Space/V-score path passes with the scan guard. Source extraction reproduces all28 originals, the clean build is byte-identical, and the current ending cache/one-file startup/zero-I/O return proofs pass. All final source and authoring inputs are frozen before staging; portable bundle verification and rebuild are separate gates.

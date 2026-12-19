@@ -1,0 +1,1903 @@
+{
+  "status": "integration candidate; native game and fixes qualification pending",
+  "force_kernal": false,
+  "disk": "build\\game-v02\\katakis-auto.d64",
+  "disk_sha256": "298e9b5c440727fd2f107c5ae57fee22d9d6e5efa4d99ab7dad151df74af8831",
+  "d64_bytes": 174848,
+  "occupied_file_blocks": 611,
+  "free_file_blocks": 53,
+  "embedded_low_core": true,
+  "boot_prg_bytes": 18412,
+  "boot_unpacked_sha256": "1d92d7fdb7c9028274526ea01dda46e0294912693fd83fe75d95877663a6cbba",
+  "boot_prg_sha256": "9d1c62da49856cfe0e50e32639507a0a6904a3e6313773ae3bf8bd113df08eed",
+  "resources": [
+    {
+      "id": 0,
+      "role": "intro",
+      "destination": "$a28c",
+      "original_prg_sha256": "f844400aa618728feac33fd15366c2f855b695c4df58e0eabdbd84cc07057c9b",
+      "patched_prg_sha256": "47fe71b1cdd0b47e125ed83cd321f85a8d09716ee4cb7586cc15ec8526eca866",
+      "raw_bytes": 5807,
+      "source": "build\\game-v02\\resources\\00-intro.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\00.prg",
+      "packed_bytes": 2796,
+      "packed_sha256": "7b670830753b635007a745b44305db48c2e5c1689be8ed62e66403554e93b1aa",
+      "dos_blocks": 12
+    },
+    {
+      "id": 1,
+      "role": "game-core-high",
+      "destination": "$6c00",
+      "original_prg_sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c",
+      "patched_prg_sha256": "df9d8fe458c4b8aa1dafad10047ab5e87702896577c7aea29e55804d76d83718",
+      "raw_bytes": 21387,
+      "source": "build\\game-v02\\resources\\01-game-core-high.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\01.prg",
+      "packed_bytes": 11374,
+      "packed_sha256": "738ffe9e251a16172909f50536d4b18246f41e08a5804fffe486fe304ca53db7",
+      "dos_blocks": 45
+    },
+    {
+      "id": 2,
+      "role": "game-core-low",
+      "destination": "$0899",
+      "original_prg_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+      "patched_prg_sha256": "fbfca399c70415d3601132b9831732924d26179b2c449af54f1ca38662555ff6",
+      "raw_bytes": 23657,
+      "source": "build\\game-v02\\resources\\02-game-core-low.prg",
+      "embedded": true
+    },
+    {
+      "id": 3,
+      "role": "level01-main",
+      "destination": "$6800",
+      "original_prg_sha256": "441dfca29adbef4d83f98f31c48aa4f56931a6380f58aaaf441469d46c8892c6",
+      "patched_prg_sha256": "441dfca29adbef4d83f98f31c48aa4f56931a6380f58aaaf441469d46c8892c6",
+      "raw_bytes": 11222,
+      "source": "build\\game-v02\\resources\\03-level01-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\03.prg",
+      "packed_bytes": 6738,
+      "packed_sha256": "4bcb16a6aef3d182d7842629d47ccf82dc7d3c5418201c56beb58838db24a506",
+      "dos_blocks": 27
+    },
+    {
+      "id": 4,
+      "role": "level01-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "f9b3cc5981273813c1942b06887fd451aceb5ecce54f731afda61ffae33803a8",
+      "patched_prg_sha256": "f9b3cc5981273813c1942b06887fd451aceb5ecce54f731afda61ffae33803a8",
+      "raw_bytes": 3394,
+      "source": "build\\game-v02\\resources\\04-level01-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\04.prg",
+      "packed_bytes": 2100,
+      "packed_sha256": "a79af6e5ff47abbb3cc01949dadc673d76150cb8b134f4479293ee6b62eaa481",
+      "dos_blocks": 9
+    },
+    {
+      "id": 5,
+      "role": "level02-main",
+      "destination": "$6800",
+      "original_prg_sha256": "0cc14167bf3251f987b6bc672f7692b720f677b93a2ec300bcdcd0f621d5665a",
+      "patched_prg_sha256": "0cc14167bf3251f987b6bc672f7692b720f677b93a2ec300bcdcd0f621d5665a",
+      "raw_bytes": 12030,
+      "source": "build\\game-v02\\resources\\05-level02-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\05.prg",
+      "packed_bytes": 6936,
+      "packed_sha256": "3f9ba82557c16517dea5a6277d29d6a7ba4d167316c42d92231a2d80a67adb51",
+      "dos_blocks": 28
+    },
+    {
+      "id": 6,
+      "role": "level02-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "a1bbe0ca086ac8cf24acf5dddbff18822b381aec0f010c833b05e24f04d33863",
+      "patched_prg_sha256": "a1bbe0ca086ac8cf24acf5dddbff18822b381aec0f010c833b05e24f04d33863",
+      "raw_bytes": 5058,
+      "source": "build\\game-v02\\resources\\06-level02-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\06.prg",
+      "packed_bytes": 2699,
+      "packed_sha256": "8fb6b62b7acb374dd60e4b0033f0eb273301635e83fdb03db79993d4769b0efc",
+      "dos_blocks": 11
+    },
+    {
+      "id": 7,
+      "role": "level03-main",
+      "destination": "$6800",
+      "original_prg_sha256": "a868f0d567d3f9584aee4fcd4c1d3cd4de618f5c1b2eeb26659661c788db3f9e",
+      "patched_prg_sha256": "a868f0d567d3f9584aee4fcd4c1d3cd4de618f5c1b2eeb26659661c788db3f9e",
+      "raw_bytes": 11768,
+      "source": "build\\game-v02\\resources\\07-level03-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\07.prg",
+      "packed_bytes": 6839,
+      "packed_sha256": "942203e1135cc6d761fd8ffc69465ba12c8e6f51b3afe94d52de32460282536a",
+      "dos_blocks": 27
+    },
+    {
+      "id": 8,
+      "role": "level03-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "21ff53745459b2e248af718eb92451c50f64c3f071b754609386648b185af522",
+      "patched_prg_sha256": "21ff53745459b2e248af718eb92451c50f64c3f071b754609386648b185af522",
+      "raw_bytes": 3394,
+      "source": "build\\game-v02\\resources\\08-level03-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\08.prg",
+      "packed_bytes": 1559,
+      "packed_sha256": "83acde4b45a61b71e76ec5826fb95bb501b07535579b1ff01d7942f440ffd3fb",
+      "dos_blocks": 7
+    },
+    {
+      "id": 9,
+      "role": "level04-main",
+      "destination": "$6800",
+      "original_prg_sha256": "3a711e14c128675a3316ad499ae3a4e89e52d57c5da0238dc2bc4273eea6f0d9",
+      "patched_prg_sha256": "3a711e14c128675a3316ad499ae3a4e89e52d57c5da0238dc2bc4273eea6f0d9",
+      "raw_bytes": 12152,
+      "source": "build\\game-v02\\resources\\09-level04-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\09.prg",
+      "packed_bytes": 6838,
+      "packed_sha256": "e3df36e2637e9f00b0f5633a3b18e57034fa52766d3bd348e33ab6bc292ff311",
+      "dos_blocks": 27
+    },
+    {
+      "id": 10,
+      "role": "level04-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "78a2231478ec8f867b6063a38c5db3ae9a2163d071b8c262154435ed1ae81e27",
+      "patched_prg_sha256": "78a2231478ec8f867b6063a38c5db3ae9a2163d071b8c262154435ed1ae81e27",
+      "raw_bytes": 3010,
+      "source": "build\\game-v02\\resources\\0A-level04-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\0A.prg",
+      "packed_bytes": 1484,
+      "packed_sha256": "fbe6138667fb07994d4147349864aa853fd8e9eea8851e9785c9bc7438cc84f0",
+      "dos_blocks": 6
+    },
+    {
+      "id": 11,
+      "role": "level05-main",
+      "destination": "$6800",
+      "original_prg_sha256": "932b14a2755ec5e1098d93e1ea22cb0c30859f9c95b9dc0248f4756dd2b7bba4",
+      "patched_prg_sha256": "932b14a2755ec5e1098d93e1ea22cb0c30859f9c95b9dc0248f4756dd2b7bba4",
+      "raw_bytes": 11549,
+      "source": "build\\game-v02\\resources\\0B-level05-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\0B.prg",
+      "packed_bytes": 6937,
+      "packed_sha256": "27ac116ba08f93fd295c8894081eaaf329cf7466cffffcd455cde0ee66ba6b75",
+      "dos_blocks": 28
+    },
+    {
+      "id": 12,
+      "role": "level05-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "a16d76d03a972e09adb7c323ad5041778f0553dcedbf023e1baee242c74fb41c",
+      "patched_prg_sha256": "a16d76d03a972e09adb7c323ad5041778f0553dcedbf023e1baee242c74fb41c",
+      "raw_bytes": 5314,
+      "source": "build\\game-v02\\resources\\0C-level05-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\0C.prg",
+      "packed_bytes": 2809,
+      "packed_sha256": "2cc78335bedd6ea7dd5bec735cd57233122c707565c8ca345b1520e502b8f055",
+      "dos_blocks": 12
+    },
+    {
+      "id": 13,
+      "role": "level06-main",
+      "destination": "$6800",
+      "original_prg_sha256": "9dc135b43ce0e5304bfd57ddb0af75b3e220a4dd3a7b67ea965b9a3921bd1689",
+      "patched_prg_sha256": "9dc135b43ce0e5304bfd57ddb0af75b3e220a4dd3a7b67ea965b9a3921bd1689",
+      "raw_bytes": 12802,
+      "source": "build\\game-v02\\resources\\0D-level06-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\0D.prg",
+      "packed_bytes": 7278,
+      "packed_sha256": "40d3c3e2932816b08bdfd5a600a164b4ed0b62e01dd49d5d80f08b2e5e498c68",
+      "dos_blocks": 29
+    },
+    {
+      "id": 14,
+      "role": "level06-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "1596f7b2d49799679009a6140faf1312f7034300e7ab26d6a22ae65787c39ac6",
+      "patched_prg_sha256": "1596f7b2d49799679009a6140faf1312f7034300e7ab26d6a22ae65787c39ac6",
+      "raw_bytes": 5314,
+      "source": "build\\game-v02\\resources\\0E-level06-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\0E.prg",
+      "packed_bytes": 2192,
+      "packed_sha256": "175fee54b9338cd247c6aa884f1547aa01fc1fa32cb9f65571ff3126aaa2e238",
+      "dos_blocks": 9
+    },
+    {
+      "id": 15,
+      "role": "level07-main",
+      "destination": "$6800",
+      "original_prg_sha256": "7b46a67e7ecf8b8611c0ba214c2ec461fe2fac4f4f0bb64a006e69dc234d7799",
+      "patched_prg_sha256": "7b46a67e7ecf8b8611c0ba214c2ec461fe2fac4f4f0bb64a006e69dc234d7799",
+      "raw_bytes": 12458,
+      "source": "build\\game-v02\\resources\\0F-level07-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\0F.prg",
+      "packed_bytes": 7121,
+      "packed_sha256": "3ba1ae0ce96e0aed16f0f93b87c36716bc0203b36a8b0b314be2c36586ca44cb",
+      "dos_blocks": 29
+    },
+    {
+      "id": 16,
+      "role": "level07-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "a2f2b5eb0144f6bb28173fa7c8f46fed2435ed78fa3162429ce31d28b144bf79",
+      "patched_prg_sha256": "a2f2b5eb0144f6bb28173fa7c8f46fed2435ed78fa3162429ce31d28b144bf79",
+      "raw_bytes": 4610,
+      "source": "build\\game-v02\\resources\\10-level07-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\10.prg",
+      "packed_bytes": 2280,
+      "packed_sha256": "924cd5cd218541a6d2818490bd1583d64e0725d692fa66e956ab19df4a8366da",
+      "dos_blocks": 9
+    },
+    {
+      "id": 17,
+      "role": "level08-main",
+      "destination": "$6800",
+      "original_prg_sha256": "d561ec1398f536322d6ad72353ffe018b8c490a80da8e3de25a95bab37da57d4",
+      "patched_prg_sha256": "d561ec1398f536322d6ad72353ffe018b8c490a80da8e3de25a95bab37da57d4",
+      "raw_bytes": 12512,
+      "source": "build\\game-v02\\resources\\11-level08-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\11.prg",
+      "packed_bytes": 6964,
+      "packed_sha256": "e3079ae48ab7286e29b91f210b2dae3af04e1e211a4368cca366ac8161558af1",
+      "dos_blocks": 28
+    },
+    {
+      "id": 18,
+      "role": "level08-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "93817e489e35db4bec3a6453bae22607e51e05ccb8b0510e9222ca5be6b3364c",
+      "patched_prg_sha256": "93817e489e35db4bec3a6453bae22607e51e05ccb8b0510e9222ca5be6b3364c",
+      "raw_bytes": 3778,
+      "source": "build\\game-v02\\resources\\12-level08-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\12.prg",
+      "packed_bytes": 2281,
+      "packed_sha256": "fd013de04b3fe941d4d4a29c72762256a605d6210e7e4f696a2b96a8a6ae3b6c",
+      "dos_blocks": 9
+    },
+    {
+      "id": 19,
+      "role": "level09-main",
+      "destination": "$6800",
+      "original_prg_sha256": "1dbbbfe36c748b69fffb727f9087c9e2e4ce292c51b22e6dd6931a44e7b66313",
+      "patched_prg_sha256": "1dbbbfe36c748b69fffb727f9087c9e2e4ce292c51b22e6dd6931a44e7b66313",
+      "raw_bytes": 12035,
+      "source": "build\\game-v02\\resources\\13-level09-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\13.prg",
+      "packed_bytes": 6649,
+      "packed_sha256": "c9ff30d533758005dc87642a823df84e3e96175306f01ab9b152e0158308c2e5",
+      "dos_blocks": 27
+    },
+    {
+      "id": 20,
+      "role": "level09-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "562c8d7bc989356fc63a9390646335e2463a0dab9ad368ed5108670418e0779c",
+      "patched_prg_sha256": "562c8d7bc989356fc63a9390646335e2463a0dab9ad368ed5108670418e0779c",
+      "raw_bytes": 5953,
+      "source": "build\\game-v02\\resources\\14-level09-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\14.prg",
+      "packed_bytes": 2475,
+      "packed_sha256": "b18bd699c4714d8fc9cd1e511f23f4f95803437a0d161f7f766300d72163a7a9",
+      "dos_blocks": 10
+    },
+    {
+      "id": 21,
+      "role": "level10-main",
+      "destination": "$6800",
+      "original_prg_sha256": "4da8c81d27ec0021cb59d23bb1d0b348782c1f791abad1ce4363742ae1c458b0",
+      "patched_prg_sha256": "4da8c81d27ec0021cb59d23bb1d0b348782c1f791abad1ce4363742ae1c458b0",
+      "raw_bytes": 12487,
+      "source": "build\\game-v02\\resources\\15-level10-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\15.prg",
+      "packed_bytes": 7349,
+      "packed_sha256": "2c20fc22477fcb773f0770490620900f6828e340aa3d20f6a81a06ffdc443e49",
+      "dos_blocks": 29
+    },
+    {
+      "id": 22,
+      "role": "level10-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "78e1bb0843f3f31db589dd4008605560006ce2478ca3e1dcb11c16e6eb038ff8",
+      "patched_prg_sha256": "78e1bb0843f3f31db589dd4008605560006ce2478ca3e1dcb11c16e6eb038ff8",
+      "raw_bytes": 5826,
+      "source": "build\\game-v02\\resources\\16-level10-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\16.prg",
+      "packed_bytes": 2966,
+      "packed_sha256": "970d4da5a4c0ed80166e76d1009d1a588cf35ea5b31f0daca89ec3ea18049d3f",
+      "dos_blocks": 12
+    },
+    {
+      "id": 23,
+      "role": "level11-main",
+      "destination": "$6800",
+      "original_prg_sha256": "7acc06326630a2aba5251b3db7e2200dd6058fe5b3cd14afd4d9cfe02f9472d7",
+      "patched_prg_sha256": "7acc06326630a2aba5251b3db7e2200dd6058fe5b3cd14afd4d9cfe02f9472d7",
+      "raw_bytes": 12794,
+      "source": "build\\game-v02\\resources\\17-level11-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\17.prg",
+      "packed_bytes": 6917,
+      "packed_sha256": "10811199902aa1bd50e50e123dcbd8b3bd73573ca475aacbcc55ebc9d347aac4",
+      "dos_blocks": 28
+    },
+    {
+      "id": 24,
+      "role": "level11-companion",
+      "destination": "$e8c0",
+      "original_prg_sha256": "6c89455a7204b4413b669144b4a6fc48365484b43cf055f095a0459c3b8ed502",
+      "patched_prg_sha256": "6c89455a7204b4413b669144b4a6fc48365484b43cf055f095a0459c3b8ed502",
+      "raw_bytes": 3074,
+      "source": "build\\game-v02\\resources\\18-level11-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\18.prg",
+      "packed_bytes": 1079,
+      "packed_sha256": "8b4f30d4d4f1f527c2ae7be41d51446132a1a3a557c9a37438f48d68f963e82b",
+      "dos_blocks": 5
+    },
+    {
+      "id": 25,
+      "role": "level12-main",
+      "destination": "$6800",
+      "original_prg_sha256": "75fae3c048b66bb1bc5bd669dc58ff631264c0ab2daa7e675e5e8d87e6fc6e15",
+      "patched_prg_sha256": "75fae3c048b66bb1bc5bd669dc58ff631264c0ab2daa7e675e5e8d87e6fc6e15",
+      "raw_bytes": 12666,
+      "source": "build\\game-v02\\resources\\19-level12-main.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\19.prg",
+      "packed_bytes": 7135,
+      "packed_sha256": "6df2e8297fb615aad79d0c3e135d1ab9eccf57145964e3fd4d1529259711530a",
+      "dos_blocks": 29
+    },
+    {
+      "id": 26,
+      "role": "level12-companion",
+      "destination": "$e500",
+      "original_prg_sha256": "cbe44a3b37ec96236d3f1b09bd0867a2370cdd67c23de38361ca6404b989b3b3",
+      "patched_prg_sha256": "cbe44a3b37ec96236d3f1b09bd0867a2370cdd67c23de38361ca6404b989b3b3",
+      "raw_bytes": 6913,
+      "source": "build\\game-v02\\resources\\1A-level12-companion.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\1A.prg",
+      "packed_bytes": 3233,
+      "packed_sha256": "3996f8070bc3c3969395715c17ccd49965f7b3b46e5831f0d1993de6b47cff0d",
+      "dos_blocks": 13
+    },
+    {
+      "id": 27,
+      "role": "ending",
+      "destination": "$73f9",
+      "original_prg_sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+      "patched_prg_sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+      "raw_bytes": 18678,
+      "source": "build\\game-v02\\resources\\1B-ending.prg",
+      "embedded": false,
+      "packed": "build\\game-v02\\files\\1B.prg",
+      "packed_bytes": 7751,
+      "packed_sha256": "e5479d9194c0566085ea7338ce5cb8d2281788629b2e233db944e281f094439e",
+      "dos_blocks": 31
+    }
+  ],
+  "auxiliary_resources": [
+    {
+      "id": 30,
+      "role": "save-error-overlay",
+      "destination": "$7346",
+      "source": "build\\game-v02\\resources\\1E-save-error.prg",
+      "packed": "build\\game-v02\\files\\1E.prg",
+      "raw_bytes": 84,
+      "packed_bytes": 55,
+      "packed_sha256": "f41f192b9dbc3ea1c017d9df5b94223b95cb3662877eb7a42fc168cef0ff4b7f",
+      "dos_blocks": 1,
+      "symbols": {
+        "CopyError": 29512,
+        "ErrorPress": 29528,
+        "ErrorRelease": 29521,
+        "ErrorText": 29538,
+        "SaveError": 29510,
+        "SaveErrorEnd": 29592
+      }
+    }
+  ],
+  "patches": [
+    {
+      "role": "game-core-high",
+      "address": "$6c3e",
+      "bytes": 3,
+      "before_hex": "8da32e",
+      "after_hex": "eaeaea",
+      "reason": "Preserve the just-played mode until both alternating players have had highscore eligibility evaluated."
+    },
+    {
+      "role": "game-core-high",
+      "address": "$6f41",
+      "bytes": 25,
+      "before_hex": "a5cbc904f013c905f007c906d0eda9802ca9018da32e20df2a",
+      "after_hex": "a5cb38e904c903b0f2c9029002a9808da32e20df2aeaeaeaea",
+      "reason": "Set F1/F3/F5 mode explicitly and run original per-player initializer, resetting current player after highscore evaluation."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$1536",
+      "bytes": 2,
+      "before_hex": "d005",
+      "after_hex": "d002",
+      "reason": "Refresh derived satellite sprite/offset cache after restoring another player pod type; retain original detached-type normalization."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$291b",
+      "bytes": 3,
+      "before_hex": "bdd640",
+      "after_hex": "20690b",
+      "reason": "Original LDA $40d6,X selects the completion flag for P2; select actual P2 counter at $2905."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$370e",
+      "bytes": 3,
+      "before_hex": "bdd640",
+      "after_hex": "20690b",
+      "reason": "Original LDA $40d6,X selects the completion flag for P2; select actual P2 counter at $2905."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$2915",
+      "bytes": 3,
+      "before_hex": "eed540",
+      "after_hex": "20040b",
+      "reason": "Mark an alternating player swap distinctly from an own-player death; original code later clears the flag."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$1507",
+      "bytes": 4,
+      "before_hex": "a9028524",
+      "after_hex": "20b964ea",
+      "reason": "Keep the incoming player saved speed during a turn swap; retain original default speed on own-player death."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$15b8",
+      "bytes": 3,
+      "before_hex": "9d1805",
+      "after_hex": "9d2505",
+      "reason": "Restart clear must include every entity-active slot through $057C"
+    },
+    {
+      "role": "game-core-high",
+      "address": "$6f56",
+      "bytes": 3,
+      "before_hex": "eaeaea",
+      "after_hex": "20b90b",
+      "reason": "After original per-player initialization, clear completion flags left by the previous game."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0aad",
+      "bytes": 3,
+      "before_hex": "8db90b",
+      "after_hex": "eaeaea",
+      "reason": "Remove obsolete ending sector assignment; reserve its former command fields for the new-game flag reset."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$64ef",
+      "bytes": 3,
+      "before_hex": "8eb90b",
+      "after_hex": "eaeaea",
+      "reason": "Remove obsolete high-core sector assignment; keep the resident new-game reset intact."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0bb9",
+      "bytes": 7,
+      "before_hex": "00414180004141",
+      "after_hex": "8ed3408ed44060",
+      "reason": "Reset both player completion flags using X=0 returned by original $2adf; prevents stale warm-game turn skipping."
+    },
+    {
+      "role": "game-core-high",
+      "address": "$6cb6",
+      "bytes": 3,
+      "before_hex": "adbe2b",
+      "after_hex": "a9a0ea",
+      "reason": "Remove original opcode-tamper sabotage while retaining its normal-path cycle cost."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$2897",
+      "bytes": 3,
+      "before_hex": "ad0002",
+      "after_hex": "a901ea",
+      "reason": "Disable the original first-level large-life diversion; normal enemy continuation remains."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0a97",
+      "bytes": 2,
+      "before_hex": "f023",
+      "after_hex": "eaea",
+      "reason": "One side: remove the level-six disk-flip branch."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$6473",
+      "bytes": 3,
+      "before_hex": "ad0002",
+      "after_hex": "4cc464",
+      "reason": "One side: bypass the game-over return-side-A prompt, retaining its preceding fire wait."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0aa7",
+      "bytes": 1,
+      "before_hex": "11",
+      "after_hex": "1b",
+      "reason": "Ending uses packed file 1B."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$64e9",
+      "bytes": 1,
+      "before_hex": "09",
+      "after_hex": "01",
+      "reason": "Reload high core from packed file 01 after game over."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0bc0",
+      "bytes": 12,
+      "before_hex": "1311150e181311160e0c1909",
+      "after_hex": "030507090b0d0f1113151719",
+      "reason": "Map all twelve main-level file IDs."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0908",
+      "bytes": 24,
+      "before_hex": "adc00b8db40badcc0b8db50badd80b8db80bade40b8db90b",
+      "after_hex": "adc00b8db40b1869018db80beaeaeaeaeaeaeaeaeaeaeaea",
+      "reason": "Derive companion file ID from main+1; remove obsolete track/sector assignments."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0b0f",
+      "bytes": 24,
+      "before_hex": "bdc00b8db40bbdcc0b8db50bbdd80b8db80bbde40b8db90b",
+      "after_hex": "bdc00b8db40b1869018db80beaeaeaeaeaeaeaeaeaeaeaea",
+      "reason": "Derive companion file ID from main+1; remove obsolete track/sector assignments."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0b60",
+      "bytes": 29,
+      "before_hex": "a900a208a001859d20baffa901a2b4a00b20bdff208065a900a208a001",
+      "after_hex": "adb40b207a644c770badd640e000f003ad05296040eaeaadb80b4c7a64",
+      "reason": "Install two-file Covert wrapper and independently derived player-lives selector."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0b7d",
+      "bytes": 37,
+      "before_hex": "20baffa901a2b8a00b20bdff208065a900a208a00120baffa901a2bca00b20bdff20806560",
+      "after_hex": "a97f8d0ddcad0ddca9008d1ad0a9018d04dda2008e05dda9818d0ddda9198d0eddea60eaea",
+      "reason": "Replace obsolete third-command sequence with stable NMI locking during ROM-off loading; keep ZP swap at 0BA2."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$647a",
+      "bytes": 74,
+      "before_hex": "a200bd88619d00c0e8d0f78e15d0ad12d0c946d0f9a9308d18d0a213bdfd0b9d9acda9019d9ad9ca10f2ceadcdad12d0c9c8d0f9a9328d18d0ad01dc2910d0cea213a9009d9acdca10fa",
+      "after_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "Remove obsolete side-A prompt code."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$647a",
+      "bytes": 60,
+      "before_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "0878a8207d0ba50148ad15d048a2008e15d0aeeb6586baa235860198200065a502d0034cec6520066585f120066585f2208861688d15d06885012860",
+      "reason": "Install packed loading with IRQ, sprite-enable and CPU-port preservation."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$6188",
+      "bytes": 175,
+      "before_hex": "0000000000000000fc6e667e6666e600fc66667c6666fc007cc6c6c0c6c67c00fc6e6666666efc00fe6660786066fe00fe6660786060f0007cc6c0cec6c67c00ee6c6c7c6c6cee007e18181818187e003e0c0c0c6c6c3800ee6c6c786c6cee00e06060606066fe00c6fed6c6c6c6c600e6767e6e6666e6007ceec6c6c6ee7c00fc66667c6060f0007ceec6c6d6ee7c06fc66667c6666f7007cc6c07c06c67c00ffdb181818183c00c6c6c6c6c6ee7c",
+      "after_hex": "a0008ceb618cf261a90138b01be6f2b0268ac6f5d00320ee0aaaf01298f03806f02a06f090f9d00520c90af0e5aa20066591f1e6f1f0d6cad0f4a90106f0b03f06f0b00706f02a06f090f9d00520c90af0bfe90149ffa849ff65f185f1b002c6f218e9008df761a7f2e9008df861b9efbe91f1c8d0f8e886f2a90106f090a306f0b00706f02a06f090f9d00820c90ad0034cee0ae9014a8df2612006656a8deb61a901b0af06f02a06f090f94cbc0a",
+      "reason": "Matching Dali035 streaming decoder in reclaimed disk-prompt code/font."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0abc",
+      "bytes": 72,
+      "before_hex": "a200bd88619d00c0e8d0f7bdfd0b9d9acda9019d9ad9e8e014d0f0ad12d0c950d0f9a9308d18d0ad01dc2910f00ead12d0c9b4d0f9a9328d18d0d0dfa213a9009d9acdca10faa932",
+      "after_hex": "f0034cdc6120c90a90034cdc61aa2006652a85f08ab00b06f02ab00706f090f7f0eb60489820d50a85f5a2b0a9d5a096d00648a2a9a901a88ec2618e01628dc3618c0262a0006860",
+      "reason": "Matching Dali035 streaming decoder in reclaimed disk-prompt code/font."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0b04",
+      "bytes": 6,
+      "before_hex": "8d18d0ae0002",
+      "after_hex": "a9808dd54060",
+      "reason": "Install independently derived turn-swap marker in caller-reserved former disk-prompt bytes."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$64b9",
+      "bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "2cd5403004a902852460",
+      "reason": "Install independently derived incoming-speed setter in caller-reserved former disk-prompt bytes."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0bfd",
+      "bytes": 17,
+      "before_hex": "100c0501130500090e1305121400130904",
+      "after_hex": "0878a9608d545f200b5fa94c8d545f2860",
+      "reason": "Original-derived level-completion adapter for the optional F1 hotkey."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0bcc",
+      "bytes": 35,
+      "before_hex": "0000060001000000000600000c0b0a091b1c1d061e0504200100010000000400010001",
+      "after_hex": "a91f200065a200a000a502f013200665d90d67f001e8c8c0f3d0ee8a8dfc6560e8d0f8",
+      "reason": "Replace obsolete sector/companion tables with exact preallocated-save readback verification."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$08db",
+      "bytes": 8,
+      "before_hex": "b5029d9907e8d0f8",
+      "after_hex": "201908eaeaeaeaea",
+      "reason": "Seed the 128-byte KERNAL/loader ZP cache; free $0819-$0898 for resident trainer."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$08e5",
+      "bytes": 3,
+      "before_hex": "8e0002",
+      "after_hex": "8c0002",
+      "reason": "Use selected original start level after cache seed."
+    },
+    {
+      "role": "game-core-low",
+      "address": "$0ba2",
+      "bytes": 18,
+      "before_hex": "a200b50248bd99079502689d9907e8d0f160",
+      "after_hex": "a280b51048bd19079510689d1907e8d0f160",
+      "reason": "Swap $90-$ff/$00-$0f only, preserving live gameplay ZP $10-$8f."
+    },
+    {
+      "role": "game-core-high",
+      "address": "$7271",
+      "bytes": 97,
+      "before_hex": "201380a90820b1ffa96f2093ffa95320a8ffa93a20a8ffa200bddf7220a8ffe8e002d0f520aeffa901a208a820baffa902a2dfa07220bdff20c0ffb024a20120c9ffa90f20d2ffa96720d2ffa000b90f6720d2ffc8c0f1d0f520ccffa90120c3ff",
+      "after_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "Remove obsolete scratch/open bytewise saver."
+    },
+    {
+      "role": "game-core-high",
+      "address": "$7271",
+      "bytes": 97,
+      "before_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "2013800878a50148ad15d048ad1ad048a9008d15d0207d0ba9358501adeb6585baa90f8d0d67a9678d0e678508a90d8507a9f38509a900850aa91f20036520cc0bf005a91e207a6468aa68a86885018c15d08e1ad028adfc65f0034c46734cd272",
+      "reason": "Save the preallocated high-score file through the active Covert backend with sprites/IRQ suspended."
+    },
+    {
+      "role": "intro",
+      "address": "$a29b",
+      "bytes": 3,
+      "before_hex": "9d0065",
+      "after_hex": "eaeaea",
+      "reason": "Bypass original loader/protection operation inside the presentation."
+    },
+    {
+      "role": "intro",
+      "address": "$a2a1",
+      "bytes": 3,
+      "before_hex": "9d0066",
+      "after_hex": "eaeaea",
+      "reason": "Bypass original loader/protection operation inside the presentation."
+    },
+    {
+      "role": "intro",
+      "address": "$a2c6",
+      "bytes": 3,
+      "before_hex": "207092",
+      "after_hex": "eaeaea",
+      "reason": "Bypass original loader/protection operation inside the presentation."
+    },
+    {
+      "role": "intro",
+      "address": "$a2cc",
+      "bytes": 3,
+      "before_hex": "204565",
+      "after_hex": "eaeaea",
+      "reason": "Bypass original loader/protection operation inside the presentation."
+    },
+    {
+      "role": "intro",
+      "address": "$a2cf",
+      "bytes": 3,
+      "before_hex": "4ca903",
+      "after_hex": "60eaea",
+      "reason": "Return from original presentation to the new boot program."
+    },
+    {
+      "role": "intro",
+      "address": "$a2e2",
+      "bytes": 512,
+      "before_hex": "58a2fb9aaea203e886afa90085aea0f8a202b1ae38e965c902b0056da20391ae88d0efc6afcad0eaa234a9009d0003e8d0faa2f8a06620bdff209f65862d842eadfe66100aa2fea06620bdff2084656cfc6660002071a84caea7c8455552454b412dd35052494e5400000000000000000000000000000000000000000000000086ae84af4ca465a90820b1ffa96f2093ffa2eabdf86520a8ffe8d0f720aeff2c00dd70fb78ad00dd290785a48d00dd2c00dd50fba003b1bb85a5a20846a5a5a4091090020930e6a58d00ddc6a529278d00ddcad0e78810de9019a5a48d00dd88d0fdb1bb0a10072c00dd10fb50f9a92c4cdd6609208d00ddad11d08dd56629ef8d11d0ad12d0d0fba03fa9078d00dd2c00dd50fb2c00dd100246a52c00dd5002a6a52c00dd5000a1a5ad00dd4a4a4d00dd4a4a4d00dd4a4a4d00dd48ad00dd4a4a4d00ddc020b0134a4a4d00dd4a4a4d00dd48ad00dd4a4a4d00dd4a4a4d00dd4a4a4d00dd48eaad00dd4a4a4d00dd4a4a4d00dd4a4a4d00dd48ea8810a4a5a409208d00dd688db566688590a5a5d00e68aa68a4b9f00486ae85afa2dc2ca2de86a5a000a5018dca6629fc850168249030095004c000b00391aec8cad0ef981865ae85aeaa9002e6afa9008501a590d0034c0866a91b8d11d0a4afa94c8d846558604d2d450502a900202fd0a911850685072086d54c0303110644455265c09f",
+      "after_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "Remove the unused embedded original fastloader."
+    },
+    {
+      "role": "intro",
+      "address": "$b752",
+      "bytes": 487,
+      "before_hex": "20e3929016203393901120de92a200bd8c929d0001e810f74c00016078a92f8500a9348501a2008a9d00029d00039d00049d0005e8d0f1ae1701e88e0e01e88e1101e88e1401e88e1701e8e002f00dd0d4a2009d00fe9d00ffe8d0f7a93785016cfcff222020cfc61058739a7f0da9184ce592a9388db393a000a9048cd5928dd492a9b3a09385ae84afa000a96f207293a206bdd29220a8ffcad0f7b1ae20a8ffc8d002e6afeed592d003eed492add492c905f00be8e022d0e220feed4cfc9220feeda96f207293a004b9d99220a8ff8810f720feedadb393c918f01f78a900208193c901d010a901208193c922900cc92db008581860a90120819358386058386048a908200ced684cb9eda9084c09ed48a96f207293a94d20a8ffa92d20a8ffa95220a8ff6820a8ffa90620a8ff20aeff207c93a96f2096ff20a5ff4820abff686018b00b200efe2000fea9004c69f9a000a200e8d001c8f021ad001c10f5a000a200e8d001c8f012ad001c30f5a200a000c8d001e8ad001c10f78e00068c0106a9004c69f9a9058564a902855ea914855fa93a8d051c8d071cad0004c918f027a9128508a9b08501a50130fca9248508a9e08501a50130fca9128508a9b08501a50130fc4c94c1a9128508a9e08501a50130fcc608d004a9238508a508c912f0e31890e700",
+      "after_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "Remove unreachable copied physical-protection host code and drive payload."
+    }
+  ],
+  "backend": {
+    "symbols": {
+      "ACPtr": 65445,
+      "CFN_Number": 26022,
+      "CFN_Sub": 26014,
+      "ChkIn": 65478,
+      "ChkOut": 65481,
+      "ChrIn": 65487,
+      "ChrOut": 65490,
+      "CIOut": 65448,
+      "ClAll": 65511,
+      "Close": 65475,
+      "CloseKernalFile": 25958,
+      "ClrChn": 65484,
+      "drv1541DirSct": 1761,
+      "drv1541DirTrk": 1770,
+      "Drv1541Exec": 1587,
+      "Drv1541ExecWait": 1590,
+      "drv1581DirSct": 1759,
+      "drv1800Hi": 1132,
+      "drv1800Lo": 1129,
+      "drv1800Ofs": 1135,
+      "Drv1MHzCopy": 1216,
+      "Drv1MHzSend": 1028,
+      "Drv1MHzSendEnd": 1064,
+      "Drv1MHzWait": 1031,
+      "Drv2MHzSend": 1371,
+      "Drv2MHzSerialAcc1": 1377,
+      "Drv2MHzSerialAcc2": 1389,
+      "Drv2MHzSerialAcc3": 1399,
+      "Drv2MHzSerialAcc4": 1408,
+      "Drv2MHzSerialAcc5": 1417,
+      "Drv2MHzSerialAcc6": 1426,
+      "DrvBeginDelay": 1277,
+      "DrvBoundedWriteRetry": 1572,
+      "drvBuf": 1024,
+      "DrvCacheStatus": 1635,
+      "DrvCheckID": 1597,
+      "DrvClearFiles": 1640,
+      "DrvDecodeLetter": 1744,
+      "DrvDecodeLetterDone": 1753,
+      "DrvDetect": 1147,
+      "DrvDirLoop": 1652,
+      "DrvDirSct": 1649,
+      "drvDirSctHi": 1112,
+      "drvDirSctLo": 1109,
+      "DrvDirTrk": 1646,
+      "drvDirTrkHi": 1106,
+      "drvDirTrkLo": 1103,
+      "DrvDoJob": 1539,
+      "DrvEndMark": 1357,
+      "drvExecHi": 1091,
+      "DrvExecJsr": 1554,
+      "drvExecLo": 1088,
+      "DrvExitJump": 1523,
+      "drvFamily": 1064,
+      "DrvFdExec": 1615,
+      "DrvFFound": 1165,
+      "DrvFileLoop": 1682,
+      "DrvFileNotFound": 1357,
+      "DrvFileNumber": 1658,
+      "drvFileSct": 1792,
+      "drvFileTrk": 768,
+      "DrvFindFail": 1621,
+      "DrvFindFile": 1635,
+      "DrvFindHasEntry": 1627,
+      "DrvFindSuccess": 1626,
+      "DrvFlush": 1344,
+      "DrvFlushJsr": 1346,
+      "DrvGetBitLoop": 1472,
+      "DrvGetByte": 1469,
+      "DrvGetSaveByte": 1453,
+      "DrvGetZero": 1494,
+      "drvIdByte": 1067,
+      "DrvIdFound": 1185,
+      "DrvIdLda": 1150,
+      "drvIdLocHi": 1073,
+      "drvIdLocLo": 1070,
+      "DrvIdLoop": 1155,
+      "DrvIDOK": 1610,
+      "DrvIndexOr": 1714,
+      "drvJobSctHi": 1085,
+      "drvJobSctLo": 1082,
+      "drvJobTrkHi": 1079,
+      "drvJobTrkLo": 1076,
+      "DrvLed": 1578,
+      "DrvLedAcc0": 1580,
+      "DrvLedAcc1": 1583,
+      "drvLedAdrHi": 1097,
+      "drvLedAdrHi2": 1100,
+      "drvLedBit": 1094,
+      "DrvLoad": 1352,
+      "DrvMain": 1280,
+      "DrvNextDirSct": 1668,
+      "DrvNextDirTrk": 1670,
+      "DrvNoData": 1512,
+      "DrvNoMoreBytes": 1451,
+      "DrvNot1541": 1227,
+      "DrvNot1571": 1214,
+      "DrvPatch1800Done": 1249,
+      "DrvPatch1800Loop": 1227,
+      "drvPatchData": 1076,
+      "DrvPatchDone": 1273,
+      "DrvPatchGeneralDone": 1268,
+      "DrvPatchGeneralLoop": 1249,
+      "drvPatchOfs": 1115,
+      "DrvQuit": 1521,
+      "DrvReadSct": 1534,
+      "DrvReadSector": 1531,
+      "DrvReadTrk": 1531,
+      "drvReceiveBuf": 1772,
+      "DrvRetry": 1550,
+      "DrvSave": 1291,
+      "DrvSaveByteLoop": 1315,
+      "DrvSaveCountHi": 1456,
+      "DrvSaveCountLo": 1453,
+      "DrvSaveFinish": 1339,
+      "DrvSaveFound": 1313,
+      "DrvSaveSector": 1326,
+      "DrvSaveSectorLoop": 1310,
+      "DrvSectorLoop": 1366,
+      "DrvSendBlk": 1369,
+      "DrvSendDone": 1434,
+      "DrvSendPatchStart": 1387,
+      "drvSendTbl": 1754,
+      "DrvSerialAcc10": 1500,
+      "DrvSerialAcc11": 1514,
+      "DrvSerialAcc7": 1474,
+      "DrvSerialAcc8": 1477,
+      "DrvSerialAcc9": 1497,
+      "DrvSkipFile": 1729,
+      "drvStart": 1028,
+      "DrvSuccess": 1577,
+      "drvWriteTries": 1771,
+      "EL_BadLineWait": 25909,
+      "EL_CFNNumber": 26341,
+      "EL_CFNSub": 26333,
+      "EL_CloseFile": 26226,
+      "EL_CloseFileDelay": 26232,
+      "EL_CloseReadFile": 26224,
+      "EL_Delay12": 26332,
+      "EL_Delay18": 26328,
+      "EL_Delay27": 26218,
+      "EL_EOF": 25865,
+      "EL_Eor": 25958,
+      "EL_FinishRefill": 25970,
+      "EL_GetByteFast": 25891,
+      "EL_GetByteWait": 25892,
+      "EL_Init": 26239,
+      "EL_ListenAndSecond": 26112,
+      "EL_MaxSprY": 25900,
+      "EL_MinSprY": 25904,
+      "EL_NoEOF": 25981,
+      "EL_NoRefill": 25969,
+      "EL_NoSprites": 25908,
+      "EL_PrepareIO": 26041,
+      "EL_Refill": 25886,
+      "EL_SendBitOne": 26206,
+      "EL_SendBlock": 26260,
+      "EL_SendBlockLoop": 26263,
+      "EL_SendByte": 26153,
+      "EL_SendByteATN": 26146,
+      "EL_SendByteCommon": 26161,
+      "EL_SendByteDone": 26216,
+      "EL_SendByteLoop": 26183,
+      "EL_SendBytePrepare": 26135,
+      "EL_SendCommand": 26250,
+      "EL_SendEndCmp": 26270,
+      "EL_SendFastWait": 26302,
+      "EL_SendFastWaitBorder": 26307,
+      "EL_SendFileName": 26033,
+      "EL_SendFileNameShort": 26031,
+      "EL_SendLoadCmdFast": 26288,
+      "EL_SetLinesIdle": 26326,
+      "EL_SpriteWait": 25897,
+      "EL_Unlisten": 26274,
+      "EL_WaitDataHigh": 26282,
+      "EL_WaitDataLow": 26153,
+      "EL_WaitEOI": 26171,
+      "ELoadEnd": 26066,
+      "eloadFileName": 26360,
+      "eloadFileNameEnd": 26362,
+      "ELoadGetByte": 25862,
+      "ELoadHelper": 26112,
+      "ELoadHelperEnd": 26362,
+      "eloadMEStringEnd": 26350,
+      "eloadMWString": 26345,
+      "eloadMWStringEnd": 26357,
+      "ELoadOpen": 25870,
+      "eloadReplace": 26357,
+      "ELoadSave": 25986,
+      "ES_Loop": 26003,
+      "ES_NoMSB": 26015,
+      "fa": 186,
+      "FastLoadEnd": 26076,
+      "fastLoadEor": 5,
+      "FastOpen": 25873,
+      "FastSave": 26038,
+      "fileOpen": 2,
+      "FL_Delay": 25928,
+      "FL_Eor": 25955,
+      "FL_FillBuffer": 25886,
+      "FL_FillBufferLoop": 25897,
+      "FL_FillBufferWait": 25892,
+      "FL_FullBuffer": 25978,
+      "FL_MaxSprY": 25900,
+      "FL_MinSprY": 25904,
+      "FL_NoEOF": 25977,
+      "FL_NoSprites": 25908,
+      "FL_ReceiveByte": 25936,
+      "FL_SendAck": 26021,
+      "FL_SendByte": 25994,
+      "FL_SendFileNameAndCommand": 25990,
+      "FL_SendLoop": 25998,
+      "FL_SpriteWait": 25897,
+      "FL_WaitBadLine": 25909,
+      "FL_ZeroBit": 26016,
+      "FO_Done": 25872,
+      "FS_Loop": 26055,
+      "FS_NoMSB": 26067,
+      "GameBootDevice": 26091,
+      "GameInitEnd": 38628,
+      "GameLoaderFailure": 26092,
+      "GameResidentEnd": 26098,
+      "GetByte": 25862,
+      "GetIn": 65508,
+      "id": 22,
+      "iddrv0": 18,
+      "IL_CheckID": 37135,
+      "IL_CheckIDNext": 37156,
+      "IL_CopyELoadHelper": 37163,
+      "IL_CopyKernalLoader": 37067,
+      "IL_CopyLoader": 37078,
+      "IL_CopyLoaderLda": 37080,
+      "IL_CountCycles": 36927,
+      "IL_DetectNtsc1": 36913,
+      "IL_DetectNtsc2": 36916,
+      "IL_Done": 37089,
+      "IL_FastLoadOK": 37053,
+      "IL_HasSD2IEC": 37161,
+      "IL_IsDrean": 36937,
+      "IL_IsNtsc": 36938,
+      "IL_IsPal": 36955,
+      "IL_NoDriveCode": 37092,
+      "IL_NoSerial": 37064,
+      "IL_ReadID": 37119,
+      "IL_TryUploadDriveCode": 36961,
+      "IL_UseKernal": 37058,
+      "IL_WaitDataLow": 37039,
+      "ilDriveCode": 37837,
+      "ilDriveCodeEnd": 38582,
+      "ilELoadEnd": 37587,
+      "ilELoadHelper": 37587,
+      "ilELoadHelperEnd": 37837,
+      "ilELoadStart": 37377,
+      "ilIDBuffer": 38596,
+      "ilMEString": 38588,
+      "ilMWString": 38582,
+      "ilNumPackets": 38593,
+      "ilSlowLoadEnd": 37377,
+      "ilSlowLoadStart": 37189,
+      "ilUICmd": 38594,
+      "INCLUDESAVE": 1,
+      "InitializeDrive": 53253,
+      "InitLoader": 36864,
+      "KernalOff": 25877,
+      "Listen": 65457,
+      "Load": 65493,
+      "LOAD_FAKEFAST": 1,
+      "LOAD_FAST": 255,
+      "LOAD_KERNAL": 0,
+      "loadBuffer": 26112,
+      "loadBufferPos": 4,
+      "loaderCodeEnd": 26076,
+      "loaderCodeStart": 25856,
+      "loaderMode": 26089,
+      "loadTempReg": 3,
+      "messages": 157,
+      "MW_LENGTH": 32,
+      "NMI": 37188,
+      "ntscFlag": 26090,
+      "Open": 65472,
+      "OpenFile": 25856,
+      "PrepareKernalIO": 25969,
+      "Save": 65496,
+      "SaveFile": 25859,
+      "ScnKey": 65439,
+      "Second": 65427,
+      "SetFileName": 26005,
+      "SetLFS": 65466,
+      "SetLFSOpen": 26026,
+      "SetMsg": 65424,
+      "SetNam": 65469,
+      "SetNoSprites": 26085,
+      "SetSpriteRange": 26076,
+      "SGB_BufferedByte": 25880,
+      "SGB_EOF": 25888,
+      "slowFileName": 26042,
+      "SlowGetByte": 25862,
+      "SlowLoadEnd": 26044,
+      "SlowOpen": 25903,
+      "slowReplace": 26039,
+      "SlowSave": 25925,
+      "slowUnitAndFileName": 26040,
+      "SPR_BOTTOM_SAFETY": 21,
+      "SPR_TOP_SAFETY": 4,
+      "SS_Loop": 25938,
+      "SS_NoMSB": 25950,
+      "status": 144,
+      "StopIrq": 26111,
+      "StopIrqStub": 26111,
+      "StreamDepack": 24968,
+      "Talk": 65460,
+      "Tksa": 65430,
+      "UDC_NextPacket": 37006,
+      "UDC_NotOver": 36992,
+      "UDC_NotOver2": 37000,
+      "UDC_SendData": 36980,
+      "UDC_SendME": 37027,
+      "UDC_SendMW": 36969,
+      "UnLsn": 65454,
+      "UnTlk": 65451,
+      "USETURBOMODE": 1,
+      "zpBase": 2,
+      "zpBitBuf": 11,
+      "zpBitsHi": 10,
+      "zpBitsLo": 9,
+      "zpDestHi": 13,
+      "zpDestLo": 12,
+      "zpLenLo": 6,
+      "zpSrcHi": 8,
+      "zpSrcLo": 7
+    },
+    "resident_bytes": 242,
+    "init_base": 36864,
+    "init_bytes": 1764,
+    "stream_depack_entry": "$6188",
+    "buffer": "$6600-$66ff",
+    "highscores_preserved": "$670f-$67ff",
+    "upstream_revision": "a844829c0154dd6ba753ff9ab117ea2ae18cd5e9",
+    "worktree_edits": [
+      "INCLUDESAVE=1",
+      "loadBuffer=$6600",
+      "ELoadHelper=$6600",
+      "StopIrq=$65ff",
+      "ELoadHelper bound relative to configured base",
+      "Blocking game transfers: fast per-byte CLI replaced by equal-cycle NOP",
+      "Write $90 and flush $A2 jobs limited to three attempts; read retries unchanged"
+    ],
+    "upstream_edit_receipts": [
+      {
+        "name": "bounded-write-flush-jobs",
+        "before": "DrvDoJob:       sta DrvRetry+1\n                jsr DrvLed\nDrvRetry:       lda #$80\n                ldx #$01\nDrvExecJsr:     jsr Drv1541Exec                 ;Exec buffer 1 job\n                cmp #$02                        ;Error?\n                bcs DrvRetry                    ;Retry infinitely until success\n",
+        "after": "DrvDoJob:       sta DrvRetry+1\n                lda #$03                        ;At most three write/flush attempts\n                sta drvWriteTries\n                jsr DrvLed\nDrvRetry:       lda #$80\n                ldx #$01\nDrvExecJsr:     jsr Drv1541Exec                 ;Exec buffer 1 job\n                cmp #$02                        ;Error?\n                bcc DrvSuccess\n                lda DrvRetry+1\n                cmp #$90                        ;Write job\n                beq DrvBoundedWriteRetry\n                cmp #$a2                        ;Flush job on non-1541 families\n                bne DrvRetry                    ;Read jobs retain original retries\nDrvBoundedWriteRetry:\n                dec drvWriteTries\n                bne DrvRetry\n",
+        "before_sha256": "c2ba1ed1cfea4c81306a7ef9811345014ebf35c837e33b44364dfc37d3047e2c",
+        "after_sha256": "0501ef306c363cc0757c13b6eeb19cb24abb68b6acbf98f431cc5233c76b4983"
+      },
+      {
+        "name": "drive-retry-counter",
+        "before": "drvReceiveBuf:  dc.b 0\n",
+        "after": "drvWriteTries:  dc.b 0\ndrvReceiveBuf:  dc.b 0\n",
+        "before_sha256": "80ac4a4d333a3ba5124baf4bbb7dfe2b78cfbbded8a75b1e4dde224940bf02b8",
+        "after_sha256": "5a8f43808d5d2e8c24aef500b65812a0f13f289e2a9f2e4c3643de615fcd9d9b"
+      }
+    ],
+    "drive_retry_counter": "$06eb",
+    "drive_last_byte": "$06ec",
+    "backend_sha256": "7c9ff7714335a3c468fa1fbb26d3995e9b171813aa22e7dac8bccf753567170f"
+  },
+  "stream": {
+    "scope": "Dali035 streaming decoder only; not a standalone game or loader",
+    "source": "src\\loader\\dali-stream.asm",
+    "source_sha256": "47ed238b3ddd189b3b100e0bc71e8eb20371592b066098d059833e676dc4930b",
+    "upstream_revision": "5a3964b533656332c12cc0904f2ce92f44499c6f",
+    "upstream_decoder_sha256": "35f1951faea2f5a1c86daeb89930273a69514199d02e84f411647a3aa865562c",
+    "configured_source_sha256": "63d973c08174d11e80cf2e77a08b30abac3eb7e9aca51a341e080f53929792e5",
+    "assembler_sha256": "10ba0a336aa00023a0a75025e24a7db04dc04cddee1e853bdad99246e635b8cd",
+    "command": [
+      "C:\\C64\\Tools\\acme\\acme.exe",
+      "-f",
+      "plain",
+      "-o",
+      "flat-diagnostic.bin",
+      "-l",
+      "labels.txt",
+      "dali-stream-configured.asm"
+    ],
+    "entry": 24968,
+    "get_byte": 25862,
+    "get_byte_preserves_required": [
+      "carry",
+      "X",
+      "Y"
+    ],
+    "caller_initialises_destination_zero_page": [
+      "f1",
+      "f2"
+    ],
+    "decoder_zero_page_written": [
+      "f0",
+      "f1",
+      "f2",
+      "f5"
+    ],
+    "caller_preserves_game_zero_page": true,
+    "fixture_layout": false,
+    "segments": [
+      {
+        "name": "main",
+        "start": 24968,
+        "end_exclusive": 25143,
+        "bytes": 175,
+        "path": "build\\dali-stream\\getbyte-6506\\dali-stream-main.prg",
+        "prg_sha256": "beffbff13ac78113722ab1ad56d36e6c140837e03d0c842216f19f5306daacf6",
+        "payload_sha256": "651f702d037667991a1c19be624734ea4521063c46f372c1efb80d704f9ceca7"
+      },
+      {
+        "name": "tail",
+        "start": 2748,
+        "end_exclusive": 2820,
+        "bytes": 72,
+        "path": "build\\dali-stream\\getbyte-6506\\dali-stream-tail.prg",
+        "prg_sha256": "c69bcf97cd9961b752b31fb26ac30a9b2740c209dc955a19f3eaf8a0e9a71718",
+        "payload_sha256": "6113cbdefc38408b2788d2e6a307bcb76cf30fb1cc06f06392fcbb5bbcd3380b"
+      }
+    ],
+    "occupied_bytes": 247,
+    "reserved_bytes": 254,
+    "gap_must_not_be_loaded": true,
+    "vendor_inputs_unchanged": true,
+    "game_code_or_resources_modified": false
+  },
+  "gameplay_fixes": {
+    "schema_version": 1,
+    "status": "original-derived; isolated fixtures passed; native integration pending",
+    "patches": [
+      {
+        "role": "game-core-high",
+        "address": 27710,
+        "before_hex": "8da32e",
+        "after_hex": "eaeaea",
+        "reason": "Preserve the just-played mode until both alternating players have had highscore eligibility evaluated."
+      },
+      {
+        "role": "game-core-high",
+        "address": 28481,
+        "before_hex": "a5cbc904f013c905f007c906d0eda9802ca9018da32e20df2a",
+        "after_hex": "a5cb38e904c903b0f2c9029002a9808da32e20df2aeaeaeaea",
+        "reason": "Set F1/F3/F5 mode explicitly and run original per-player initializer, resetting current player after highscore evaluation."
+      },
+      {
+        "role": "game-core-low",
+        "address": 5430,
+        "before_hex": "d005",
+        "after_hex": "d002",
+        "reason": "Refresh derived satellite sprite/offset cache after restoring another player pod type; retain original detached-type normalization."
+      },
+      {
+        "role": "game-core-low",
+        "address": 2921,
+        "before_hex": "baffa901a2b4a00b20bdff",
+        "after_hex": "add640e000f003ad052960",
+        "reason": "Install independently derived 11-byte P1/P2 lives selector in caller-reserved space."
+      },
+      {
+        "role": "game-core-low",
+        "address": 10523,
+        "before_hex": "bdd640",
+        "after_hex": "20690b",
+        "reason": "Original LDA $40d6,X selects the completion flag for P2; select actual P2 counter at $2905."
+      },
+      {
+        "role": "game-core-low",
+        "address": 14094,
+        "before_hex": "bdd640",
+        "after_hex": "20690b",
+        "reason": "Original LDA $40d6,X selects the completion flag for P2; select actual P2 counter at $2905."
+      },
+      {
+        "role": "game-core-low",
+        "address": 2820,
+        "before_hex": "8d18d0ae0002",
+        "after_hex": "a9808dd54060",
+        "reason": "Install independently derived turn-swap marker in caller-reserved former disk-prompt bytes."
+      },
+      {
+        "role": "game-core-low",
+        "address": 25785,
+        "before_hex": "cea213a9009d9acdca10",
+        "after_hex": "2cd5403004a902852460",
+        "reason": "Install independently derived incoming-speed setter in caller-reserved former disk-prompt bytes."
+      },
+      {
+        "role": "game-core-low",
+        "address": 10517,
+        "before_hex": "eed540",
+        "after_hex": "20040b",
+        "reason": "Mark an alternating player swap distinctly from an own-player death; original code later clears the flag."
+      },
+      {
+        "role": "game-core-low",
+        "address": 5383,
+        "before_hex": "a9028524",
+        "after_hex": "20b964ea",
+        "reason": "Keep the incoming player saved speed during a turn swap; retain original default speed on own-player death."
+      }
+    ],
+    "lives_helper": {
+      "name": "alternating_lives_selector",
+      "bytes_hex": "add640e000f003ad052960",
+      "bytes": 11,
+      "preserves": "X, Y and stack depth; A is selected player life count; renderer overwrites arithmetic flags",
+      "address": 2921,
+      "callsites": [
+        {
+          "role": "game-core-low",
+          "address": 10523,
+          "before_hex": "bdd640"
+        },
+        {
+          "role": "game-core-low",
+          "address": 14094,
+          "before_hex": "bdd640"
+        }
+      ],
+      "deferred": false
+    },
+    "speed_helper": {
+      "name": "alternating_speed_retention",
+      "deferred": false,
+      "marker": {
+        "address": 2820,
+        "bytes_hex": "a9808dd54060",
+        "bytes": 6
+      },
+      "setter": {
+        "address": 25785,
+        "bytes_hex": "2cd5403004a902852460",
+        "bytes": 10
+      },
+      "callsites": [
+        {
+          "role": "game-core-low",
+          "address": 10517,
+          "before_hex": "eed540"
+        },
+        {
+          "role": "game-core-low",
+          "address": 5383,
+          "before_hex": "a9028524"
+        }
+      ]
+    },
+    "unchanged_scopes": [
+      "loader-owned entrypoints $0b60/$0b77 and implementation $0b7d-$0bbf",
+      "ordinary score arithmetic",
+      "game physics",
+      "level graphics"
+    ],
+    "unresolved": [
+      "broader alternating inventory/checkpoint transitions",
+      "level-4 stale homing-chip state",
+      "all-level native qualification"
+    ]
+  },
+  "trainer": {
+    "status": "allocation fits",
+    "symbols": {
+      "DefeatBoss": 2146,
+      "GameLastKey": 26105,
+      "GameSessionCheated": 26106,
+      "GameStartLevel": 26103,
+      "KeyboardXor": 2112,
+      "NukeEnemies": 2161,
+      "NukeLoop": 2163,
+      "NukeNext": 2197,
+      "SeedEnd": 2087,
+      "SeedLoop": 2075,
+      "SeedZpCache": 2073,
+      "SkipEnd": 3086,
+      "SkipLevel": 3069,
+      "TrainerDone": 2200,
+      "TrainerEnd": 2201,
+      "TrainerIRQ": 2087
+    },
+    "seed_bytes": 14,
+    "controller_bytes": 114,
+    "controller_budget": 114,
+    "additional_bytes_required": 0,
+    "skip_bytes": 17,
+    "segments": [
+      {
+        "name": "resident",
+        "start": 2073,
+        "end_exclusive": 2201,
+        "bytes": 128,
+        "path": "C:\\C64\\Source\\Crack_Katakis\\build\\trainers\\resident.prg",
+        "sha256": "9a9c98323ef7df47a81760ffa6e1cea264637cb54cb11afedf8baf2fdaf7c04f"
+      },
+      {
+        "name": "level-skip",
+        "start": 3069,
+        "end_exclusive": 3086,
+        "bytes": 17,
+        "path": "C:\\C64\\Source\\Crack_Katakis\\build\\trainers\\level-skip.prg",
+        "sha256": "57630aa6c7064ed5fe7c4ca7b0f242f8c4b159a545984c2383e8374dfcce99bc"
+      }
+    ],
+    "source_sha256": "bb6493dff0311e7a0c9896f56f356a00c7333a8832642cf98a7eaa1cb3f4db14",
+    "irq_hook": {
+      "address": 3937,
+      "target": 2087,
+      "original_hex": "8d21d0",
+      "replacement_hex": "202708",
+      "shared_original_paths": [
+        3905,
+        3935
+      ],
+      "return_address": 3940,
+      "irq_vector_fields_unchanged": [
+        4772,
+        4777,
+        23177,
+        23182
+      ]
+    },
+    "caveats": [
+      "Native IRQ timing and integrated gameplay qualification pending."
+    ]
+  },
+  "frontend": {
+    "scope": "Disposable native C64 text frontend only; no game trainer hooks applied",
+    "entry": 49152,
+    "end_exclusive": 50508,
+    "bytes": 1356,
+    "source_sha256": "2453271507a0a953d8b1e66668b79e71f74019e7798fd58d26e8a4e3edcfaced",
+    "binary_sha256": "b83c482b15ae11758d6a139d936ad68ce1fdc101aca8f779bff4394f7591a92a",
+    "assembler_sha256": "a4d9b93ba4404fd90da7630255d2b9bf9e8304bb8e7fc65bf07e307234e7effe",
+    "command": [
+      "C:\\C64\\Source\\Crack_Katakis\\tests\\probe-loader\\toolchain\\dasm.exe",
+      "C:\\C64\\Source\\Crack_Katakis\\src\\frontend.s",
+      "-f3",
+      "-oC:\\C64\\Source\\Crack_Katakis\\build\\frontend\\frontend.bin",
+      "-sC:\\C64\\Source\\Crack_Katakis\\build\\frontend\\frontend.sym",
+      "-lC:\\C64\\Source\\Crack_Katakis\\build\\frontend\\frontend.lst"
+    ],
+    "symbols": {
+      "AutoText": 49535,
+      "ChrOut": 65490,
+      "DrawValues": 49350,
+      "FE_AutoValue": 49465,
+      "FE_CycleLevel": 49271,
+      "FE_Defaults": 49179,
+      "FE_IntroValue": 49475,
+      "FE_LevelUnits": 49442,
+      "FE_LevelValue": 49410,
+      "FE_LoaderValue": 49451,
+      "FE_MasterOff": 49219,
+      "FE_MasterText": 49223,
+      "FE_OffValue": 49400,
+      "FE_OneDigit": 49434,
+      "FE_PrintDone": 49349,
+      "FE_PrintLoop": 49333,
+      "FE_ShowValue": 49489,
+      "FE_ValueLoop": 49352,
+      "FE_ValueNext": 49496,
+      "FE_ValuesDone": 49507,
+      "ForceKernal": 26109,
+      "FrontendEnd": 50508,
+      "FrontendEntry": 49152,
+      "FrontendHelp": 49289,
+      "FrontendHelpWait": 49296,
+      "FrontendRender": 49190,
+      "FrontendStartGame": 49314,
+      "FrontendWait": 49226,
+      "GetIn": 65508,
+      "HelpText": 50009,
+      "Immune": 26100,
+      "KeepUpgrades": 26102,
+      "KernalText": 49540,
+      "LastHotkey": 26105,
+      "Lives": 26099,
+      "MainText": 49631,
+      "Master": 26098,
+      "MasterOffText": 49557,
+      "MasterOnText": 49595,
+      "MaxWeapons": 26104,
+      "MenuIndex": 49526,
+      "OffText": 49531,
+      "OnText": 49528,
+      "Plot": 65520,
+      "PrintString": 49327,
+      "SessionCheated": 26106,
+      "SettingOffsets": 49508,
+      "SettingRows": 49517,
+      "Shield": 26101,
+      "ShowText": 49547,
+      "SkipIntro": 26110,
+      "SkipText": 49552,
+      "StartLevel": 26103,
+      "StringPointer": 251,
+      "ValueTemp": 49527
+    },
+    "settings_range": "65f2-65fe",
+    "defaults": "all flags off, level1, AUTO loader, SHOW original intro",
+    "main_text_layout": {
+      "rows_used": 24,
+      "maximum_printable_columns": 34,
+      "row_widths": [
+        19,
+        31,
+        0,
+        18,
+        18,
+        21,
+        19,
+        16,
+        15,
+        14,
+        0,
+        9,
+        17,
+        0,
+        0,
+        27,
+        0,
+        19,
+        23,
+        0,
+        33,
+        34,
+        0,
+        18
+      ]
+    },
+    "help_text_layout": {
+      "rows_used": 21,
+      "maximum_printable_columns": 39,
+      "row_widths": [
+        19,
+        38,
+        0,
+        26,
+        27,
+        25,
+        23,
+        0,
+        34,
+        35,
+        32,
+        0,
+        29,
+        27,
+        34,
+        0,
+        22,
+        37,
+        39,
+        0,
+        29
+      ]
+    },
+    "preview_path": "build\\frontend\\preview.prg",
+    "preview_return": 8195,
+    "preview_done": 8211
+  },
+  "options": {
+    "gear": {
+      "schema_version": 1,
+      "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+      "phase": "frontend after qualified gameplay/loader installation",
+      "option_flags": {
+        "master": 26098,
+        "keep_upgrades": 26102,
+        "max_gear": 26104
+      },
+      "keep_patches": [
+        {
+          "role": "game-core-low",
+          "address": 13475,
+          "original_hex": "ad7742",
+          "before_hex": "ad7742",
+          "current_expected_variants": [
+            "ad7742"
+          ],
+          "after_hex": "4c0235",
+          "bytes": 3,
+          "reason": "Retain collected weapon/shield/missile progress while original death and transition continue."
+        },
+        {
+          "role": "game-core-low",
+          "address": 5412,
+          "original_hex": "a532f03eadd540d005ad1003f034",
+          "before_hex": "a532f03eadd540d005ad1003f034",
+          "current_expected_variants": [
+            "a532f03eadd540d005ad1003f034"
+          ],
+          "after_hex": "add5400d1003f03aa533f036eaea",
+          "bytes": 14,
+          "reason": "Restore a collected pod after death or level transition; clear stale pod state on a new game."
+        },
+        {
+          "role": "game-core-low",
+          "address": 25785,
+          "original_hex": "cea213a9009d9acdca10",
+          "before_hex": "2cd5403004a902852460",
+          "current_expected_variants": [
+            "2cd5403004a902852460",
+            "cea213a9009d9acdca10"
+          ],
+          "after_hex": "add540d004a902852460",
+          "bytes": 10,
+          "reason": "Retain speed on any death/swap while initial setup keeps the normal default."
+        }
+      ],
+      "max_patches": [
+        {
+          "role": "game-core-low",
+          "address": 2253,
+          "original_hex": "8d1a22",
+          "before_hex": "8d1a22",
+          "current_expected_variants": [
+            "8d1a22"
+          ],
+          "after_hex": "ad1a22",
+          "bytes": 3,
+          "reason": "Retain frontend-initialized maximum missile level."
+        },
+        {
+          "role": "game-core-low",
+          "address": 2256,
+          "original_hex": "8d152d",
+          "before_hex": "8d152d",
+          "current_expected_variants": [
+            "8d152d"
+          ],
+          "after_hex": "8e152d",
+          "bytes": 3,
+          "reason": "Clear shield progress using the original zero X."
+        },
+        {
+          "role": "game-core-low",
+          "address": 2259,
+          "original_hex": "8d0f2d",
+          "before_hex": "8d0f2d",
+          "current_expected_variants": [
+            "8d0f2d"
+          ],
+          "after_hex": "ad0f2d",
+          "bytes": 3,
+          "reason": "Retain frontend-initialized maximum shield upgrade level."
+        },
+        {
+          "role": "game-core-low",
+          "address": 2263,
+          "original_hex": "d3",
+          "before_hex": "d3",
+          "current_expected_variants": [
+            "d3"
+          ],
+          "after_hex": "01",
+          "bytes": 1,
+          "reason": "Initialize the original level-2 missile control value."
+        },
+        {
+          "role": "game-core-low",
+          "address": 5383,
+          "original_hex": "a9028524",
+          "before_hex": "20b964ea",
+          "current_expected_variants": [
+            "20b964ea",
+            "a9028524"
+          ],
+          "after_hex": "a9048524",
+          "bytes": 4,
+          "reason": "Select speed4 on every spawn."
+        },
+        {
+          "role": "game-core-low",
+          "address": 5412,
+          "original_hex": "a532f03eadd540d005ad",
+          "before_hex": "a532f03eadd540d005ad",
+          "current_expected_variants": [
+            "a532f03eadd540d005ad",
+            "add5400d1003f03aa533"
+          ],
+          "after_hex": "a90485332061354c3d15",
+          "bytes": 10,
+          "reason": "Select pod4 and rebuild its cache on every spawn."
+        },
+        {
+          "role": "game-core-low",
+          "address": 7216,
+          "original_hex": "c624",
+          "before_hex": "c624",
+          "current_expected_variants": [
+            "c624"
+          ],
+          "after_hex": "a524",
+          "bytes": 2,
+          "reason": "Prevent slowdown pickups reducing maximum speed."
+        },
+        {
+          "role": "game-core-low",
+          "address": 17074,
+          "original_hex": "c4c407010000",
+          "before_hex": "c4c407010000",
+          "current_expected_variants": [
+            "c4c407010000"
+          ],
+          "after_hex": "d3d301281200",
+          "bytes": 6,
+          "reason": "Initialize the main weapon to original maximum sprite/colour/damage/level."
+        },
+        {
+          "role": "game-core-low",
+          "address": 16473,
+          "original_hex": "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a",
+          "before_hex": "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a",
+          "current_expected_variants": [
+            "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a"
+          ],
+          "after_hex": "01010404040412120000d3d3d3d301012828030300000202000001019a9a4c4c3a3a",
+          "bytes": 34,
+          "reason": "Initialize both original player records with maximum gear while retaining checkpoint/callback defaults."
+        }
+      ],
+      "max_frontend_pokes": [
+        {
+          "address": 8730,
+          "value": 2,
+          "reason": "Maximum missile level before new-game startup."
+        },
+        {
+          "address": 11535,
+          "value": 3,
+          "reason": "Maximum shield upgrade before new-game startup."
+        }
+      ],
+      "overlap_policy": "Apply keep first, max second; only selected options under master may apply.",
+      "all_options_off_patches": [],
+      "status": "Original-derived; Keep and Max isolated CPU fixtures passed; native pending",
+      "caveats": [
+        "Native alternating-player and level-transition qualification pending.",
+        "Keep preserves upgrade levels/progress and pod/speed, not the temporary active shield after death.",
+        "The speed patch expects the qualified helper at $64b9 already installed."
+      ]
+    },
+    "patches": [
+      {
+        "address": 13999,
+        "after_hex": "ad",
+        "before_hex": "ce",
+        "reason": "Preserve both original life counters."
+      },
+      {
+        "address": 14039,
+        "after_hex": "ad",
+        "before_hex": "ce",
+        "reason": "Preserve both original life counters."
+      },
+      {
+        "address": 14103,
+        "after_hex": "ad",
+        "before_hex": "ce",
+        "reason": "Preserve both original life counters."
+      },
+      {
+        "address": 13465,
+        "after_hex": "60",
+        "before_hex": "a9",
+        "reason": "Return before original lethal collision handler."
+      },
+      {
+        "address": 11481,
+        "after_hex": "ad132d",
+        "before_hex": "ce132d",
+        "reason": "Freeze active shield duration; pickup still required."
+      },
+      {
+        "role": "game-core-low",
+        "address": 13475,
+        "original_hex": "ad7742",
+        "before_hex": "ad7742",
+        "current_expected_variants": [
+          "ad7742"
+        ],
+        "after_hex": "4c0235",
+        "bytes": 3,
+        "reason": "Retain collected weapon/shield/missile progress while original death and transition continue."
+      },
+      {
+        "role": "game-core-low",
+        "address": 5412,
+        "original_hex": "a532f03eadd540d005ad1003f034",
+        "before_hex": "a532f03eadd540d005ad1003f034",
+        "current_expected_variants": [
+          "a532f03eadd540d005ad1003f034"
+        ],
+        "after_hex": "add5400d1003f03aa533f036eaea",
+        "bytes": 14,
+        "reason": "Restore a collected pod after death or level transition; clear stale pod state on a new game."
+      },
+      {
+        "role": "game-core-low",
+        "address": 25785,
+        "original_hex": "cea213a9009d9acdca10",
+        "before_hex": "2cd5403004a902852460",
+        "current_expected_variants": [
+          "2cd5403004a902852460",
+          "cea213a9009d9acdca10"
+        ],
+        "after_hex": "add540d004a902852460",
+        "bytes": 10,
+        "reason": "Retain speed on any death/swap while initial setup keeps the normal default."
+      },
+      {
+        "role": "game-core-low",
+        "address": 2253,
+        "original_hex": "8d1a22",
+        "before_hex": "8d1a22",
+        "current_expected_variants": [
+          "8d1a22"
+        ],
+        "after_hex": "ad1a22",
+        "bytes": 3,
+        "reason": "Retain frontend-initialized maximum missile level."
+      },
+      {
+        "role": "game-core-low",
+        "address": 2256,
+        "original_hex": "8d152d",
+        "before_hex": "8d152d",
+        "current_expected_variants": [
+          "8d152d"
+        ],
+        "after_hex": "8e152d",
+        "bytes": 3,
+        "reason": "Clear shield progress using the original zero X."
+      },
+      {
+        "role": "game-core-low",
+        "address": 2259,
+        "original_hex": "8d0f2d",
+        "before_hex": "8d0f2d",
+        "current_expected_variants": [
+          "8d0f2d"
+        ],
+        "after_hex": "ad0f2d",
+        "bytes": 3,
+        "reason": "Retain frontend-initialized maximum shield upgrade level."
+      },
+      {
+        "role": "game-core-low",
+        "address": 2263,
+        "original_hex": "d3",
+        "before_hex": "d3",
+        "current_expected_variants": [
+          "d3"
+        ],
+        "after_hex": "01",
+        "bytes": 1,
+        "reason": "Initialize the original level-2 missile control value."
+      },
+      {
+        "role": "game-core-low",
+        "address": 5383,
+        "original_hex": "a9028524",
+        "before_hex": "20b964ea",
+        "current_expected_variants": [
+          "20b964ea",
+          "a9028524"
+        ],
+        "after_hex": "a9048524",
+        "bytes": 4,
+        "reason": "Select speed4 on every spawn."
+      },
+      {
+        "role": "game-core-low",
+        "address": 5412,
+        "original_hex": "a532f03eadd540d005ad",
+        "before_hex": "a532f03eadd540d005ad",
+        "current_expected_variants": [
+          "a532f03eadd540d005ad",
+          "add5400d1003f03aa533"
+        ],
+        "after_hex": "a90485332061354c3d15",
+        "bytes": 10,
+        "reason": "Select pod4 and rebuild its cache on every spawn."
+      },
+      {
+        "role": "game-core-low",
+        "address": 7216,
+        "original_hex": "c624",
+        "before_hex": "c624",
+        "current_expected_variants": [
+          "c624"
+        ],
+        "after_hex": "a524",
+        "bytes": 2,
+        "reason": "Prevent slowdown pickups reducing maximum speed."
+      },
+      {
+        "role": "game-core-low",
+        "address": 17074,
+        "original_hex": "c4c407010000",
+        "before_hex": "c4c407010000",
+        "current_expected_variants": [
+          "c4c407010000"
+        ],
+        "after_hex": "d3d301281200",
+        "bytes": 6,
+        "reason": "Initialize the main weapon to original maximum sprite/colour/damage/level."
+      },
+      {
+        "role": "game-core-low",
+        "address": 16473,
+        "original_hex": "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a",
+        "before_hex": "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a",
+        "current_expected_variants": [
+          "00000000020200000000c4c4c4c4070701010000000000000000d3d39a9a4c4c3a3a"
+        ],
+        "after_hex": "01010404040412120000d3d3d3d301012828030300000202000001019a9a4c4c3a3a",
+        "bytes": 34,
+        "reason": "Initialize both original player records with maximum gear while retaining checkpoint/callback defaults."
+      }
+    ],
+    "master_off": "No trainer opcode or IRQ-vector changes; start level forced to one.",
+    "start_level": "Initial main file ID (companion is main+1) and shared original level counter.",
+    "hotkeys": "F1 skip; F3 active boss defeat; F5 current ordinary enemies; F7 original pause."
+  },
+  "gameplay_tested": false,
+  "sd2iec_hardware_tested": false
+}

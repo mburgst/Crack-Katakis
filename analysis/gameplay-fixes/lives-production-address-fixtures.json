@@ -1,0 +1,3210 @@
+{
+  "status": "all isolated fixtures passed",
+  "helper_address": "$0b69",
+  "helper_hex": "add640e000f003ad052960",
+  "cases": 160,
+  "original_core_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "native_integration_tested": false,
+  "rows": [
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 0,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 0,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 1,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 1,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 2,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 2,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 3,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 3,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 4,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 4,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 5,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 5,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 6,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 6,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 7,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 7,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 8,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 8,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 9,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 9,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 10,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 10,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 11,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 11,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 12,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 12,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 13,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 13,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 14,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 14,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 15,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 15,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 16,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 16,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 17,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 17,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 18,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 18,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 19,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 1,
+      "lives": 19,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 0,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 0,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 1,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 1,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 2,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 2,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 3,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 3,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 4,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 4,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 5,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 5,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 6,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 6,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 7,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 7,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 8,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 8,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 9,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 9,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 10,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 10,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 11,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 11,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 12,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 12,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 13,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 13,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 14,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 14,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 15,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 15,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 16,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 16,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 17,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 17,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 18,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 18,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 19,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$2918",
+      "player": 2,
+      "lives": 19,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 0,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 0,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 1,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 1,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 2,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 2,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 3,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 3,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 4,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 4,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 5,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 5,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 6,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 6,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 7,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 7,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 8,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 8,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 9,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 9,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 56
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 10,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 10,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 11,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 11,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 12,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 12,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 13,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 13,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 14,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 14,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 15,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 15,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 16,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 16,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 17,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 17,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 18,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 18,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 19,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 1,
+      "lives": 19,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 0,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 60
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 0,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 0,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 1,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 1,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 2,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 2,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 3,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 3,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 4,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 4,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 5,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 5,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 6,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 6,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 7,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 7,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 8,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 8,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 9,
+      "completion": 0,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 9,
+      "completion": 1,
+      "output": {
+        "hud": [
+          47,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 47,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 59
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 10,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 10,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          47
+        ],
+        "registers": {
+          "A": 47,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 11,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 11,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          48
+        ],
+        "registers": {
+          "A": 48,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 12,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 12,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          49
+        ],
+        "registers": {
+          "A": 49,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 13,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 13,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          50
+        ],
+        "registers": {
+          "A": 50,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 14,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 14,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          51
+        ],
+        "registers": {
+          "A": 51,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 15,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 15,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          52
+        ],
+        "registers": {
+          "A": 52,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 16,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 16,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          53
+        ],
+        "registers": {
+          "A": 53,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 17,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 17,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          54
+        ],
+        "registers": {
+          "A": 54,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 18,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 18,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          55
+        ],
+        "registers": {
+          "A": 55,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 19,
+      "completion": 0,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    },
+    {
+      "entry": "$370b",
+      "player": 2,
+      "lives": 19,
+      "completion": 1,
+      "output": {
+        "hud": [
+          48,
+          56
+        ],
+        "registers": {
+          "A": 56,
+          "X": 1,
+          "Y": 48,
+          "P": 32,
+          "SP": 255
+        },
+        "cycles": 63
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+0400  38       SEC
+0401  b00b     BCS $040e
+0403  200efe   JSR $fe0e
+0406  2000fe   JSR $fe00
+0409  a900     LDA #$00
+040b  4c69f9   JMP $f969
+040e  a000     LDY #$00
+0410  a200     LDX #$00
+0412  e8       INX
+0413  d001     BNE $0416
+0415  c8       INY
+0416  f021     BEQ $0439
+0418  ad001c   LDA $1c00
+041b  10f5     BPL $0412
+041d  a000     LDY #$00
+041f  a200     LDX #$00
+0421  e8       INX
+0422  d001     BNE $0425
+0424  c8       INY
+0425  f012     BEQ $0439
+0427  ad001c   LDA $1c00
+042a  30f5     BMI $0421
+042c  a200     LDX #$00
+042e  a000     LDY #$00
+0430  c8       INY
+0431  d001     BNE $0434
+0433  e8       INX
+0434  ad001c   LDA $1c00
+0437  10f7     BPL $0430
+0439  8e0006   STX $0600
+043c  8c0106   STY $0601
+043f  a900     LDA #$00
+0441  4c69f9   JMP $f969
+0444  a905     LDA #$05
+0446  8564     STA $64
+0448  a902     LDA #$02
+044a  855e     STA $5e
+044c  a914     LDA #$14
+044e  855f     STA $5f
+0450  a93a     LDA #$3a
+0452  8d051c   STA $1c05
+0455  8d071c   STA $1c07
+0458  ad0004   LDA $0400
+045b  c918     CMP #$18
+045d  f027     BEQ $0486
+045f  a912     LDA #$12
+0461  8508     STA $08
+0463  a9b0     LDA #$b0
+0465  8501     STA $01
+0467  a501     LDA $01
+0469  30fc     BMI $0467
+046b  a924     LDA #$24
+046d  8508     STA $08
+046f  a9e0     LDA #$e0
+0471  8501     STA $01
+0473  a501     LDA $01
+0475  30fc     BMI $0473
+0477  a912     LDA #$12
+0479  8508     STA $08
+047b  a9b0     LDA #$b0
+047d  8501     STA $01
+047f  a501     LDA $01
+0481  30fc     BMI $047f
+0483  4c94c1   JMP $c194
+0486  a912     LDA #$12
+0488  8508     STA $08
+048a  a9e0     LDA #$e0
+048c  8501     STA $01
+048e  a501     LDA $01
+0490  30fc     BMI $048e
+0492  c608     DEC $08
+0494  d004     BNE $049a
+0496  a923     LDA #$23
+0498  8508     STA $08
+049a  a508     LDA $08
+049c  c912     CMP #$12
+049e  f0e3     BEQ $0483
+04a0  18       CLC
+04a1  90e7     BCC $048a

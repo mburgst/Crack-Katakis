@@ -1,0 +1,632 @@
+{
+  "status": "pass",
+  "scope": "CPU proof of emitted original-derived ending input bytes.\n\nThis checks the final input phase, not the ending's audiovisual timing.\nNative PAL/NTSC and cached-menu transition qualification remains separate.\n",
+  "original_ending_sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+  "accepted_v041_ending_sha256": "7dc1af190bc2fc58d73a60cc1be99d3440f748cca9369c18e39948911d0b432a",
+  "patched_ending_sha256": "4145e072da3b97dccc65a1dd77a77193e9f51d92ed39a62e07c82b0185f6b03b",
+  "helper_sha256": "7ea7ed7a742b5c799506fca889adcf3870af89f7cd2bde14e751ea921ba54b2f",
+  "source_sha256": "880e4da2882cbabd2aae3a132622e3a90e49b1c4a6da86029e6668b040243bb2",
+  "cpu_cases": 65700,
+  "exhaustive_pin_pairs": 65536,
+  "flag_combinations": 16,
+  "poll_cycles": [
+    28,
+    29
+  ],
+  "all_X_Y_SP_and_C_I_D_V_preserved": true,
+  "no_CIA_VIC_SID_or_ZP_writes": true,
+  "only_call_stack_writes": true,
+  "original_final_entry_branch_return_and_NTSC_helpers_unchanged": true,
+  "snapshot": {
+    "path": "analysis/startup-v04-final/original-ending-final-fire.vsf",
+    "sha256": "846991d7f0803388a1efefdab3d6fc280d77f0e84677d4ba6b0acd517636d8ce",
+    "cia1_module_version": [
+      2,
+      5
+    ],
+    "cia1_module_bytes": 99,
+    "pra_prb_ddra_ddrb": "7f00ff00"
+  },
+  "single_keys": [
+    {
+      "row": 0,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "exit": true
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "exit": false
+    }
+  ],
+  "joystick_directions": [
+    {
+      "port": 1,
+      "mask": 0,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 1,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 2,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 3,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 4,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 5,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 6,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 7,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 8,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 9,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 10,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 11,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 12,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 13,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 14,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 15,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 0,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 1,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 2,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 3,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 4,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 5,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 6,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 7,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 8,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 9,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 10,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 11,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 12,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 13,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 14,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 15,
+      "exit": false
+    }
+  ],
+  "held_inputs": [
+    {
+      "control": "Space",
+      "already_held_on_entry": true,
+      "immediate_final_return": true
+    },
+    {
+      "control": "port1_fire",
+      "already_held_on_entry": true,
+      "immediate_final_return": true
+    },
+    {
+      "control": "port2_fire",
+      "already_held_on_entry": true,
+      "immediate_final_return": true
+    },
+    {
+      "control": "both_fire",
+      "already_held_on_entry": true,
+      "immediate_final_return": true
+    }
+  ],
+  "precondition_rejections": [
+    {
+      "case": "unpatched_original_as_current",
+      "rejected": true,
+      "reason": "The v0.4 cached-menu return must already be installed"
+    },
+    {
+      "case": "wrong_original_hash",
+      "rejected": true,
+      "reason": "Expected the authenticated original Katakis ending PRG"
+    },
+    {
+      "case": "already_patched_current",
+      "rejected": true,
+      "reason": "Original final input poll/branch differs"
+    }
+  ],
+  "physical_scope": "Single keyboard keys and bare joystick directions use canonical CIA state; arbitrary simultaneous switch-network ghost combinations remain hardware behavior",
+  "patch_recipe": {
+    "schema_version": 1,
+    "source_sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+    "input_ending_sha256": "7dc1af190bc2fc58d73a60cc1be99d3440f748cca9369c18e39948911d0b432a",
+    "patches": [
+      {
+        "role": "ending",
+        "address": 33767,
+        "bytes": 9,
+        "before_hex": "8d1ad0a9818d0ddca9",
+        "after_hex": "ad00dc2d01dc291060",
+        "original_before_hex": "8d1ad0a9818d0ddca9",
+        "reason": "Use dead original restart instructions for a combined PA4/PB4 read; no CIA, VIC, SID, zero-page or interrupt-state writes."
+      },
+      {
+        "role": "ending",
+        "address": 33707,
+        "bytes": 5,
+        "before_hex": "ad00dc2910",
+        "after_hex": "20e783eaea",
+        "original_before_hex": "ad00dc2910",
+        "reason": "Allow Space, port1 fire or original port2 fire to return to the cached menu; preserve the original BNE and return addresses."
+      }
+    ],
+    "source_base": 29689,
+    "final_entry_jump": 32379,
+    "runtime_poll": 33707,
+    "poll_after_jsr": 33710,
+    "original_branch": 33712,
+    "original_exit": 33714,
+    "cached_return": 33717,
+    "helper_address": 33767,
+    "helper_end_exclusive": 33776,
+    "helper_return_address": 33775,
+    "preserves_ntsc_helper_at": 33799,
+    "helper_assembly": [
+      "LDA $DC00",
+      "AND $DC01",
+      "AND #$10",
+      "RTS"
+    ],
+    "helper_return": {
+      "no_exit": 16,
+      "exit": 0,
+      "condition": "Z=1 for Space or either fire"
+    },
+    "release_policy": "Preserve the original level-triggered final input and unchanged incoming jump; no new release guard",
+    "preserved": [
+      "X",
+      "Y",
+      "SP",
+      "C",
+      "V",
+      "D",
+      "I",
+      "CIA1 PRA/PRB/DDRA/DDRB",
+      "CIA timers/ICRs",
+      "ending IRQ",
+      "VIC",
+      "SID",
+      "original final SEI",
+      "v0.4 cached-menu return",
+      "NTSC helper"
+    ],
+    "helper_bytes": 9,
+    "release_guard_bytes": 0,
+    "changed_poll_bytes": 5,
+    "poll_extra_cycles": 20,
+    "cia_handoff": {
+      "pra": 127,
+      "prb": 0,
+      "ddra": 255,
+      "ddrb": 0,
+      "meaning": "Existing row7 selection makes Space share PB4 with port1 fire; PA4 detects port2 fire"
+    },
+    "limitation": "Normal C64 keyboard/joystick electrical matrix ghost combinations remain hardware behavior; no arbitrary simultaneous-key ghost suppression is claimed",
+    "baseline_snapshot": "analysis/startup-v04-final/original-ending-final-fire.vsf"
+  }
+}

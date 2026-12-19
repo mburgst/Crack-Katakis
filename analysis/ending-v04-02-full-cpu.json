@@ -1,0 +1,68 @@
+{
+  "status": "pass",
+  "scope": "CPU proof for the v0.4 packed-menu cache using actual Krill resident bytes.\n\nThis is a declared routine fixture, independent of the native ending and VIC\nbank tests. The matching no-inplace stream must also work through the integrated\ndecoder's inplace configuration when its source is safely below the output.\n",
+  "backend_manifest": "C:\\C64\\Source\\Crack_Katakis\\build\\krill-game-backend\\backend.json",
+  "backend_manifest_sha256": "c6c27d32b46e7d333c5f896f8d1113441a79ea46ef413b2c5c555341026a4ec3",
+  "menu_source": "C:\\C64\\Source\\Crack_Katakis\\build\\streamline-v04-02\\resources\\1D-menu-overlay.prg",
+  "menu_prg_sha256": "5e45a0077938169790c1b8b26f9639c4417cd101e5559612769a915867f3208f",
+  "cache_source": "C:\\C64\\Source\\Crack_Katakis\\build\\streamline-v04-02\\files\\1D.prg",
+  "cache_prg_sha256": "e08e346471ef187d7b502459e0e26e51ad94b8eb1af8bb79b44ff3dfbb8aa7db",
+  "cache_payload_bytes": 2404,
+  "cache_capacity": 3065,
+  "cached_source": 26624,
+  "decoded_destination": 49152,
+  "decoded_menu_bytes": 4028,
+  "exact_menu_output": true,
+  "packed_cache_unchanged": true,
+  "options_exact": true,
+  "scores_exact": true,
+  "instructions": 65637,
+  "cpu_cycles": 224866,
+  "actual_resident_segments": [
+    {
+      "name": "native",
+      "sha256": "f9b4beab5c34414dd82686282c124ff1220836b570c8f148394fb3dd79943595"
+    },
+    {
+      "name": "memory",
+      "sha256": "327e9c23d2569f7760face592153470ae4757a2062ea7a377324f1a4e5eddd3e"
+    },
+    {
+      "name": "tail",
+      "sha256": "dd44ee95042612fc61c2a6285f68cc6350e3d17ca5c2abbc4432ec9ff224b287"
+    },
+    {
+      "name": "font",
+      "sha256": "fea705ee3df2ae29ab140fb776ebc4c4870bc1f8954ca3ec47bc6b31bb3a0b3d"
+    },
+    {
+      "name": "adapter",
+      "sha256": "afe1d98596be84f268ca89bc9688da2db62f860f739bb5b88c37d4d169ef7536"
+    },
+    {
+      "name": "metadata",
+      "sha256": "753dec96944224ecc0c70ea858e81ed0fdc357a99173ab328ded4d4d763e2cd8"
+    }
+  ],
+  "cpu_model": "py65 NMOS6502 plus explicit 6510 LAX zp operation",
+  "native_ending_or_vic_dma_qualification": false,
+  "sequential_wire_and_return": {
+    "status": "pass",
+    "scope": "CPU fixture: actual resident decodes physical wire, then executes actual ending$83B2/local helper through$C003; no native VIC/IRQ qualification",
+    "wire_prg_sha256": "bdc130d1977b6594cfa358343a1aacfa1cde9b83fb84820b07a710df1a895fe1",
+    "container_prg_sha256": "088f3bf7626026c3c60fa27bb7629ff47cab9bb574871306f719585bfd769d30",
+    "logical_ending_sha256": "7dc1af190bc2fc58d73a60cc1be99d3440f748cca9369c18e39948911d0b432a",
+    "wire_placement": 38219,
+    "wire_decodes_entire_container_exact": true,
+    "return_helper_decodes_cached_menu_exact": true,
+    "logical_ending_preserved": true,
+    "packed_cache_preserved": true,
+    "options_scores_preserved": true,
+    "black_blank_register_writes": true,
+    "kernal_visibility_restored": true,
+    "outer_instructions": 270355,
+    "return_instructions": 65658,
+    "outer_cycles": 943539,
+    "return_cycles": 224934
+  }
+}

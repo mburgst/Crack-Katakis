@@ -1,0 +1,420 @@
+{
+  "status": "pass",
+  "recipe": {
+    "schema_version": 1,
+    "patches": [
+      {
+        "role": "game-core-high",
+        "address": 27717,
+        "bytes": 1,
+        "before_hex": "fc",
+        "after_hex": "00",
+        "source_sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c",
+        "context_address": 27713,
+        "context_hex": "ad00dd29fc8d00dda934",
+        "decoded": "LDA $DD00; AND #$FC -> AND #$00; STA $DD00; original LDA immediate",
+        "reason": "Select original VIC bank0 while releasing all upper CIA2 port bits as required by Krill; identical byte length and instruction cycles. Original following LDA restores A/N/Z before continuation."
+      },
+      {
+        "role": "game-core-low",
+        "address": 5225,
+        "bytes": 1,
+        "before_hex": "fc",
+        "after_hex": "00",
+        "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+        "context_address": 5221,
+        "context_hex": "ad00dd29fc8d00dda930",
+        "decoded": "LDA $DD00; AND #$FC -> AND #$00; STA $DD00; original LDA immediate",
+        "reason": "Select original VIC bank0 while releasing all upper CIA2 port bits as required by Krill; identical byte length and instruction cycles. Original following LDA restores A/N/Z before continuation."
+      }
+    ],
+    "extra_bytes": 0,
+    "extra_cycles": 0,
+    "contract": "After Krill installation every game VIC-bank DD00 write must contain only bits0..1; no mask of read upper bits may be written back.",
+    "reference": "benchmarks/krill/vendor/upstream/loader/README: Setting the VIC bank",
+    "unchanged_live_stores": [
+      {
+        "role": "intro",
+        "address": 44444,
+        "value": 0
+      },
+      {
+        "role": "intro",
+        "address": 45830,
+        "value": 3
+      },
+      {
+        "role": "ending",
+        "address": 29698,
+        "value": 0
+      }
+    ],
+    "removed_original_loader_stores": [
+      41870,
+      41898,
+      41905,
+      41918,
+      41943,
+      41966,
+      42084
+    ],
+    "original_dd02_direct_writes_found": 0,
+    "limit": "DD00/DD02 static candidates are individually classified; matching bytes inside graphics/music data are not patches. Native Krill game-wide I/O ownership remains a separate integration gate."
+  },
+  "static": {
+    "original_resources": 28,
+    "rows": [
+      {
+        "role": "intro",
+        "source_sha256": "f844400aa618728feac33fd15366c2f855b695c4df58e0eabdbd84cc07057c9b",
+        "candidate_writes": [
+          {
+            "address": 41870,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 41898,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 41905,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 41918,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 41943,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 41966,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 42084,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded original serial-loader code already removed from generated game"
+          },
+          {
+            "address": 44444,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded live literal bank store; already canonical0..3"
+          },
+          {
+            "address": 45830,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded live literal bank store; already canonical0..3"
+          }
+        ]
+      },
+      {
+        "role": "game-core-high",
+        "source_sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c",
+        "candidate_writes": [
+          {
+            "address": 27718,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded live game setup; AND-mask repair"
+          }
+        ]
+      },
+      {
+        "role": "game-core-low",
+        "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+        "candidate_writes": [
+          {
+            "address": 5226,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded live game setup; AND-mask repair"
+          }
+        ]
+      },
+      {
+        "role": "level01-main",
+        "source_sha256": "441dfca29adbef4d83f98f31c48aa4f56931a6380f58aaaf441469d46c8892c6",
+        "candidate_writes": []
+      },
+      {
+        "role": "level01-companion",
+        "source_sha256": "f9b3cc5981273813c1942b06887fd451aceb5ecce54f731afda61ffae33803a8",
+        "candidate_writes": []
+      },
+      {
+        "role": "level02-main",
+        "source_sha256": "0cc14167bf3251f987b6bc672f7692b720f677b93a2ec300bcdcd0f621d5665a",
+        "candidate_writes": []
+      },
+      {
+        "role": "level02-companion",
+        "source_sha256": "a1bbe0ca086ac8cf24acf5dddbff18822b381aec0f010c833b05e24f04d33863",
+        "candidate_writes": []
+      },
+      {
+        "role": "level03-main",
+        "source_sha256": "a868f0d567d3f9584aee4fcd4c1d3cd4de618f5c1b2eeb26659661c788db3f9e",
+        "candidate_writes": []
+      },
+      {
+        "role": "level03-companion",
+        "source_sha256": "21ff53745459b2e248af718eb92451c50f64c3f071b754609386648b185af522",
+        "candidate_writes": []
+      },
+      {
+        "role": "level04-main",
+        "source_sha256": "3a711e14c128675a3316ad499ae3a4e89e52d57c5da0238dc2bc4273eea6f0d9",
+        "candidate_writes": []
+      },
+      {
+        "role": "level04-companion",
+        "source_sha256": "78a2231478ec8f867b6063a38c5db3ae9a2163d071b8c262154435ed1ae81e27",
+        "candidate_writes": []
+      },
+      {
+        "role": "level05-main",
+        "source_sha256": "932b14a2755ec5e1098d93e1ea22cb0c30859f9c95b9dc0248f4756dd2b7bba4",
+        "candidate_writes": []
+      },
+      {
+        "role": "level05-companion",
+        "source_sha256": "a16d76d03a972e09adb7c323ad5041778f0553dcedbf023e1baee242c74fb41c",
+        "candidate_writes": []
+      },
+      {
+        "role": "level06-main",
+        "source_sha256": "9dc135b43ce0e5304bfd57ddb0af75b3e220a4dd3a7b67ea965b9a3921bd1689",
+        "candidate_writes": []
+      },
+      {
+        "role": "level06-companion",
+        "source_sha256": "1596f7b2d49799679009a6140faf1312f7034300e7ab26d6a22ae65787c39ac6",
+        "candidate_writes": []
+      },
+      {
+        "role": "level07-main",
+        "source_sha256": "7b46a67e7ecf8b8611c0ba214c2ec461fe2fac4f4f0bb64a006e69dc234d7799",
+        "candidate_writes": []
+      },
+      {
+        "role": "level07-companion",
+        "source_sha256": "a2f2b5eb0144f6bb28173fa7c8f46fed2435ed78fa3162429ce31d28b144bf79",
+        "candidate_writes": []
+      },
+      {
+        "role": "level08-main",
+        "source_sha256": "d561ec1398f536322d6ad72353ffe018b8c490a80da8e3de25a95bab37da57d4",
+        "candidate_writes": []
+      },
+      {
+        "role": "level08-companion",
+        "source_sha256": "93817e489e35db4bec3a6453bae22607e51e05ccb8b0510e9222ca5be6b3364c",
+        "candidate_writes": []
+      },
+      {
+        "role": "level09-main",
+        "source_sha256": "1dbbbfe36c748b69fffb727f9087c9e2e4ce292c51b22e6dd6931a44e7b66313",
+        "candidate_writes": []
+      },
+      {
+        "role": "level09-companion",
+        "source_sha256": "562c8d7bc989356fc63a9390646335e2463a0dab9ad368ed5108670418e0779c",
+        "candidate_writes": []
+      },
+      {
+        "role": "level10-main",
+        "source_sha256": "4da8c81d27ec0021cb59d23bb1d0b348782c1f791abad1ce4363742ae1c458b0",
+        "candidate_writes": []
+      },
+      {
+        "role": "level10-companion",
+        "source_sha256": "78e1bb0843f3f31db589dd4008605560006ce2478ca3e1dcb11c16e6eb038ff8",
+        "candidate_writes": []
+      },
+      {
+        "role": "level11-main",
+        "source_sha256": "7acc06326630a2aba5251b3db7e2200dd6058fe5b3cd14afd4d9cfe02f9472d7",
+        "candidate_writes": []
+      },
+      {
+        "role": "level11-companion",
+        "source_sha256": "6c89455a7204b4413b669144b4a6fc48365484b43cf055f095a0459c3b8ed502",
+        "candidate_writes": []
+      },
+      {
+        "role": "level12-main",
+        "source_sha256": "75fae3c048b66bb1bc5bd669dc58ff631264c0ab2daa7e675e5e8d87e6fc6e15",
+        "candidate_writes": []
+      },
+      {
+        "role": "level12-companion",
+        "source_sha256": "cbe44a3b37ec96236d3f1b09bd0867a2370cdd67c23de38361ca6404b989b3b3",
+        "candidate_writes": []
+      },
+      {
+        "role": "ending",
+        "source_sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+        "candidate_writes": [
+          {
+            "address": 29698,
+            "bytes_hex": "8d00dd",
+            "classification": "decoded live literal bank store; already canonical0..3"
+          }
+        ]
+      }
+    ],
+    "all12_dd00_candidates_classified": true,
+    "direct_dd02_write_candidates": 0,
+    "removed_serial_span_exactly_zero": true,
+    "scope": "Static candidate discovery followed by decoded known instruction contexts; not a claim that arbitrary data bytes execute."
+  },
+  "cpu": {
+    "status": "pass",
+    "cases": 131072,
+    "rows": [
+      {
+        "role": "game-core-high",
+        "context_address": 27713,
+        "cases": 65536,
+        "port_inputs": 256,
+        "status_inputs": 256,
+        "cycles": [
+          12
+        ],
+        "all_cpu_state_matches_after_original_following_LDA": true,
+        "vic_bank0_unchanged": true,
+        "all_upper_port_output_bits_zero": true
+      },
+      {
+        "role": "game-core-low",
+        "context_address": 5221,
+        "cases": 65536,
+        "port_inputs": 256,
+        "status_inputs": 256,
+        "cycles": [
+          12
+        ],
+        "all_cpu_state_matches_after_original_following_LDA": true,
+        "vic_bank0_unchanged": true,
+        "all_upper_port_output_bits_zero": true
+      }
+    ],
+    "scope": "py65 CPU instruction fixture; every port input/status byte; unchanged A/X/Y/SP/P/PC and cycles at original continuation."
+  },
+  "native": {
+    "status": "pass",
+    "scope": "Native original-sequence routine fixture from retained input-driven v0.2 states; one declared opcode-operand edit, no PC/register fixtures; not native Krill integration.",
+    "cases": [
+      {
+        "role": "game-core-high",
+        "snapshot": "analysis\\native\\v02-mode-final-ar6-save-01\\game-entry.vsf",
+        "snapshot_sha256": "a31b222fbe46e82e0928774d6f435ad1456a6a3e82e0ad8debc94a2f5f5561ca",
+        "original_and_patch": [
+          {
+            "patched": false,
+            "write_A": 192,
+            "registers": {
+              "PC": 27723,
+              "A": 52,
+              "X": 0,
+              "Y": 0,
+              "SP": 253,
+              "00": 47,
+              "01": 54,
+              "FL": 53,
+              "LIN": 226,
+              "CYC": 54
+            },
+            "cia2_dd00_read": 192,
+            "cia2_ddra": 63,
+            "ram_sha256": "16f329c6e1ce71f47f185338b1b669f9d771f5a45018a03253a9b7169f111484"
+          },
+          {
+            "patched": true,
+            "write_A": 0,
+            "registers": {
+              "PC": 27723,
+              "A": 52,
+              "X": 0,
+              "Y": 0,
+              "SP": 253,
+              "00": 47,
+              "01": 54,
+              "FL": 53,
+              "LIN": 226,
+              "CYC": 54
+            },
+            "cia2_dd00_read": 192,
+            "cia2_ddra": 63,
+            "ram_sha256": "db454b88f5dad53aee6f60dbda879264392f49faedeef434087c5d907929ba8e"
+          }
+        ],
+        "after_continuation_CPU_state_and_raster_identical": true,
+        "canonical_written_value": 0,
+        "original_snapshot_unchanged": true
+      },
+      {
+        "role": "game-core-low",
+        "snapshot": "analysis\\native\\v02-mode-final-ar6-save-01\\level01-loaded.vsf",
+        "snapshot_sha256": "6bbf31be34b143bd63607d9574a90f8c89ca95328e5473d7fa0120d11edceacd",
+        "original_and_patch": [
+          {
+            "patched": false,
+            "write_A": 192,
+            "registers": {
+              "PC": 5231,
+              "A": 48,
+              "X": 0,
+              "Y": 0,
+              "SP": 253,
+              "00": 47,
+              "01": 54,
+              "FL": 52,
+              "LIN": 297,
+              "CYC": 34
+            },
+            "cia2_dd00_read": 192,
+            "cia2_ddra": 63,
+            "ram_sha256": "3512d481ffb4f541be2fd7f9ef946afb5f648d820a423b62959e12786e03eac6"
+          },
+          {
+            "patched": true,
+            "write_A": 0,
+            "registers": {
+              "PC": 5231,
+              "A": 48,
+              "X": 0,
+              "Y": 0,
+              "SP": 253,
+              "00": 47,
+              "01": 54,
+              "FL": 52,
+              "LIN": 297,
+              "CYC": 34
+            },
+            "cia2_dd00_read": 192,
+            "cia2_ddra": 63,
+            "ram_sha256": "54b110dabba33fd659eb714880570aa5bb4bf740a1281a40da688c52d2d346b7"
+          }
+        ],
+        "after_continuation_CPU_state_and_raster_identical": true,
+        "canonical_written_value": 0,
+        "original_snapshot_unchanged": true
+      }
+    ],
+    "closure": {
+      "owned_pid": 40660,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  }
+}

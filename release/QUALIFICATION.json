@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "title": "Katakis",
+  "edition": "Original Rainbow Arts Katakis only",
+  "status": "PAL emulator-qualified preview; physical hardware pending",
+  "d64": {
+    "file": "Katakis_Ultimate_v0.1-preview.d64",
+    "sha256": "298e9b5c440727fd2f107c5ae57fee22d9d6e5efa4d99ab7dad151df74af8831",
+    "bytes": 174848,
+    "used_blocks": 611,
+    "free_blocks": 53
+  },
+  "d81": {
+    "file": "Katakis_Ultimate_v0.1-preview.d81",
+    "sha256": "c030925daaa3aedb319819035fe4180475d945d6c8ce654fbdf210f92751905e",
+    "bytes": 819200,
+    "provenance": "Exact files from the D64; all-file equality and native1581 progression checked"
+  },
+  "original_source_receipt": "original/c64pp-provenance.json",
+  "original_sources": [
+    {
+      "path": "original\\c64pp\\katakis_s1[rainbow_arts_1988](r1)(!).nbz",
+      "url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Frainbow_arts_early%2Fkatakis_s1%5Brainbow_arts_1988%5D%28r1%29%28%21%29.nbz",
+      "bytes": 156242,
+      "sha256": "51de1e8bd47dc4586dfefeaa2b8e7e70c6e90a2cfc1ec79b73c6da949d9d3a47",
+      "sha1": "434e78c8ce40497e77166eae61c7aec84c040aeb",
+      "crc32": "9a42a835"
+    },
+    {
+      "path": "original\\c64pp\\katakis_s2[rainbow_arts_1988](r1)(!).nbz",
+      "url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Frainbow_arts_early%2Fkatakis_s2%5Brainbow_arts_1988%5D%28r1%29%28%21%29.nbz",
+      "bytes": 146257,
+      "sha256": "63c27f39e52d050be85d7e57976d83f2bb5a9d2763932649be3d91e9cc42dfca",
+      "sha1": "835802f1e91de8ccb99ebd89fa74d8835afe6c45",
+      "crc32": "09aa1db2"
+    }
+  ],
+  "original_resource_streams": 28,
+  "original_payload_bytes": 271586,
+  "originals_unchanged": true,
+  "clean_rebuild": {
+    "source": "Fresh preferred NBZ extraction",
+    "all28_original_hashes_exact": true,
+    "output_d64_byte_identical": true,
+    "evidence": "build/source-rebuild-final/rebuild-proof.json"
+  },
+  "level_loading": [
+    {
+      "evidence": "tests/levels/final2-fast8-01/qualification.json",
+      "device": 8,
+      "drive_type": 1541,
+      "kernal": false,
+      "levels": 12,
+      "ending_exact": true,
+      "native_gameplay": true,
+      "ending_visible_text": true,
+      "input_unchanged": true
+    },
+    {
+      "evidence": "tests/levels/final2-fast9-passive8-01/qualification.json",
+      "device": 9,
+      "drive_type": 1541,
+      "kernal": false,
+      "levels": 12,
+      "ending_exact": true,
+      "native_gameplay": true,
+      "ending_visible_text": true,
+      "input_unchanged": true
+    },
+    {
+      "evidence": "tests/levels/final2-kernal8-01/qualification.json",
+      "device": 8,
+      "drive_type": 1541,
+      "kernal": true,
+      "levels": 12,
+      "ending_exact": true,
+      "native_gameplay": true,
+      "ending_visible_text": true,
+      "input_unchanged": true
+    },
+    {
+      "evidence": "tests/levels/final2-kernal9-passive8-01/qualification.json",
+      "device": 9,
+      "drive_type": 1541,
+      "kernal": true,
+      "levels": 12,
+      "ending_exact": true,
+      "native_gameplay": true,
+      "ending_visible_text": true,
+      "input_unchanged": true
+    },
+    {
+      "evidence": "tests/levels/final2-1581-01/qualification.json",
+      "device": 8,
+      "drive_type": 1581,
+      "kernal": false,
+      "levels": 12,
+      "ending_exact": true,
+      "native_gameplay": true,
+      "ending_visible_text": true,
+      "input_unchanged": true
+    }
+  ],
+  "save_fixtures": [
+    {
+      "evidence": "analysis/native/frozen-v02-ar6-save-01/result.json",
+      "device": 8,
+      "mode": "fast",
+      "result": 0,
+      "exact_media_result": true,
+      "natural_title_and_level01_continuation": true,
+      "scope": "Actual game saver with explicitly declared score/caller fixture"
+    },
+    {
+      "evidence": "analysis/native/frozen-v02-ar6-kernal-save-01/result.json",
+      "device": 8,
+      "mode": "kernal",
+      "result": 0,
+      "exact_media_result": true,
+      "natural_title_and_level01_continuation": true,
+      "scope": "Actual game saver with explicitly declared score/caller fixture"
+    },
+    {
+      "evidence": "analysis/native/frozen-v02-kernal9-save-01/result.json",
+      "device": 9,
+      "mode": "kernal",
+      "result": 0,
+      "exact_media_result": true,
+      "natural_title_and_level01_continuation": true,
+      "scope": "Actual game saver with explicitly declared score/caller fixture"
+    },
+    {
+      "evidence": "analysis/native/frozen-v02-save-protected-01/result.json",
+      "device": 8,
+      "mode": "fast",
+      "result": 10,
+      "exact_media_result": true,
+      "natural_title_and_level01_continuation": true,
+      "scope": "Actual game saver with explicitly declared score/caller fixture"
+    }
+  ],
+  "native_hotkeys": {
+    "F1": "All12 original completion transitions in every final loader case",
+    "F3": "Natural first-boss request, original victory and next-level load",
+    "F5": "Actual enemy states exactly match intended explosion changes; other RAM unchanged",
+    "evidence": "analysis/native/hotkeys-final-02/probe.json"
+  },
+  "natural_multiplayer": [
+    "analysis/native/frozen-v02-f3-natural-01/probe.json",
+    "analysis/native/frozen-v02-f5-natural-01/probe.json"
+  ],
+  "warm_new_game_fix": {
+    "cpu_history_cases": 4,
+    "fresh_checkpoint_cases": 216,
+    "native_original_vs_fixed_history_cases": 4,
+    "evidence": "analysis/new-game-flags/native-v02-01/proof.json",
+    "scope": "Declared state/routine fixtures; a stale completion flag bug, distinct from literal fresh-game checkpoint inheritance"
+  },
+  "options_native": "analysis/native/options-level12-final-02/probe.json",
+  "action_replay_report": "research/AR-COMPATIBILITY.md",
+  "action_replay_cold_saved_reload": "analysis/native/frozen-v02-ar6-reload-01/result.json",
+  "physical_hardware_tested": false,
+  "sd2iec_hardware_tested": false,
+  "limitations": [
+    "PAL build; no NTSC conversion certified",
+    "All-level transition tests use trainer F1; not a natural untrained full playthrough",
+    "Save fixtures deliberately supply a score/caller; naturally earned name entry is not certified",
+    "Physical drives, SD2IEC firmware, cartridge freeze/resume and other AR revisions untested",
+    "1581 loading tested with exact-file D81; 1581 saving not qualified",
+    "Reported walker-bullet and checkpoint-inheritance defects require causal reproduction; no speculative patch"
+  ]
+}

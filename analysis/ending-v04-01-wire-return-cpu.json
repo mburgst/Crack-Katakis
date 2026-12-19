@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "scope": "CPU fixture using actual resident bytes: physical wire1B decode then actual ending83B2/localreturnhelper throughC003; no native VIC/IRQ qualification",
+  "image_sha256": "07cf4e3686c340a1cfa929aa132de09de0b55d7ee7745ffda5fc1a9a6b2afd8f",
+  "wire_prg_sha256": "a3ca00545e2541e6d84089455670eb50ddd60b376f5aa45903045456a708dca4",
+  "wire_placement": 38202,
+  "wire_decodes_entire_container_exact": true,
+  "return_helper_decodes_cached_menu_exact": true,
+  "logical_ending_preserved": true,
+  "cache_preserved": true,
+  "options_scores_preserved": true,
+  "black_blank_register_writes": true,
+  "kernal_visibility_restored": true,
+  "outer_instructions": 270810,
+  "return_instructions": 65609,
+  "outer_cycles": 945027,
+  "return_cycles": 224876
+}

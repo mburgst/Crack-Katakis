@@ -1,0 +1,382 @@
+{
+  "scope": "Original capture derivation only; isolated CPU fixture has no disk I/O",
+  "inputs": {
+    "analysis\\native\\working-original-trace-01\\pc-a2c6-ram.bin": {
+      "bytes": 65536,
+      "sha256": "1986ed722099cd029c78a3a6e459fbd817c59c480bf157241e0617e1a1ad9d9e"
+    },
+    "analysis\\native\\working-original-trace-01\\pc-a2c9-ram.bin": {
+      "bytes": 65536,
+      "sha256": "a9ad8cb97b57e771ffb19914f19d1458b8040c330bdce766cbf26f7183fabb7b"
+    },
+    "analysis\\native\\working-original-trace-01\\pc-a2c9-drive8.bin": {
+      "bytes": 2048,
+      "sha256": "2943d3de77aad0566875c396a6c49c8a1322be3b77e8f02c11742b1d714f6322"
+    }
+  },
+  "original_engine_inputs": {
+    "analysis\\resource-extraction\\side1-bootstrap\\game-stage1.prg": {
+      "bytes": 21387,
+      "sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c",
+      "load_address": "6c00"
+    },
+    "analysis\\resource-extraction\\side1-bootstrap\\game-stage2.prg": {
+      "bytes": 23657,
+      "sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+      "load_address": "0899"
+    }
+  },
+  "anti_tamper_probe_6cb6": [
+    {
+      "isolated_fixture_only": true,
+      "tested_opcode_at_2bbe": "a0",
+      "result_opcode_3327": "cd",
+      "result_opcode_4f54": "20",
+      "instructions": 3,
+      "cycles": 9
+    },
+    {
+      "isolated_fixture_only": true,
+      "tested_opcode_at_2bbe": "60",
+      "result_opcode_3327": "32",
+      "result_opcode_4f54": "32",
+      "instructions": 6,
+      "cycles": 20
+    }
+  ],
+  "life_guard_2897": [
+    {
+      "isolated_fixture_only": true,
+      "state_0200": 0,
+      "life_counter_40d6": 3,
+      "continuation": "28a6",
+      "instructions": 5,
+      "cycles": 15
+    },
+    {
+      "isolated_fixture_only": true,
+      "state_0200": 0,
+      "life_counter_40d6": 4,
+      "continuation": "28a6",
+      "instructions": 5,
+      "cycles": 15
+    },
+    {
+      "isolated_fixture_only": true,
+      "state_0200": 0,
+      "life_counter_40d6": 5,
+      "continuation": "4f83",
+      "instructions": 6,
+      "cycles": 17
+    },
+    {
+      "isolated_fixture_only": true,
+      "state_0200": 0,
+      "life_counter_40d6": 99,
+      "continuation": "4f83",
+      "instructions": 6,
+      "cycles": 17
+    },
+    {
+      "isolated_fixture_only": true,
+      "state_0200": 1,
+      "life_counter_40d6": 99,
+      "continuation": "28a6",
+      "instructions": 2,
+      "cycles": 7
+    }
+  ],
+  "all_28_stream_bounded_pattern_scan": [
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t04-s02.prg",
+      "bytes": 5807,
+      "sha256": "f844400aa618728feac33fd15366c2f855b695c4df58e0eabdbd84cc07057c9b",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t09-s00.prg",
+      "bytes": 3010,
+      "sha256": "78a2231478ec8f867b6063a38c5db3ae9a2163d071b8c262154435ed1ae81e27",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t09-s17.prg",
+      "bytes": 21387,
+      "sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c",
+      "opcode_like_compare_candidates": [
+        {
+          "address": "6cb6",
+          "bytes": "adbe2bc9a0f009ad96338d544f8d2733a237bd7e"
+        }
+      ],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t10-s01.prg",
+      "bytes": 3394,
+      "sha256": "21ff53745459b2e248af718eb92451c50f64c3f071b754609386648b185af522",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t11-s00.prg",
+      "bytes": 5058,
+      "sha256": "a1bbe0ca086ac8cf24acf5dddbff18822b381aec0f010c833b05e24f04d33863",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t12-s01.prg",
+      "bytes": 3394,
+      "sha256": "f9b3cc5981273813c1942b06887fd451aceb5ecce54f731afda61ffae33803a8",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t14-s00.prg",
+      "bytes": 12152,
+      "sha256": "3a711e14c128675a3316ad499ae3a4e89e52d57c5da0238dc2bc4273eea6f0d9",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t17-s00.prg",
+      "bytes": 12030,
+      "sha256": "0cc14167bf3251f987b6bc672f7692b720f677b93a2ec300bcdcd0f621d5665a",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t19-s00.prg",
+      "bytes": 11222,
+      "sha256": "441dfca29adbef4d83f98f31c48aa4f56931a6380f58aaaf441469d46c8892c6",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t21-s06.prg",
+      "bytes": 11768,
+      "sha256": "a868f0d567d3f9584aee4fcd4c1d3cd4de618f5c1b2eeb26659661c788db3f9e",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t24-s01.prg",
+      "bytes": 11549,
+      "sha256": "932b14a2755ec5e1098d93e1ea22cb0c30859f9c95b9dc0248f4756dd2b7bba4",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t27-s00.prg",
+      "bytes": 5314,
+      "sha256": "a16d76d03a972e09adb7c323ad5041778f0553dcedbf023e1baee242c74fb41c",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side1-all\\resource-t28-s06.prg",
+      "bytes": 23657,
+      "sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": [
+        {
+          "address": "289c",
+          "bytes": "add640c90590034c834fbd340330114a"
+        }
+      ]
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t04-s01.prg",
+      "bytes": 3074,
+      "sha256": "6c89455a7204b4413b669144b4a6fc48365484b43cf055f095a0459c3b8ed502",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t05-s00.prg",
+      "bytes": 5826,
+      "sha256": "78e1bb0843f3f31db589dd4008605560006ce2478ca3e1dcb11c16e6eb038ff8",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t06-s00.prg",
+      "bytes": 3778,
+      "sha256": "93817e489e35db4bec3a6453bae22607e51e05ccb8b0510e9222ca5be6b3364c",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t09-s00.prg",
+      "bytes": 12666,
+      "sha256": "75fae3c048b66bb1bc5bd669dc58ff631264c0ab2daa7e675e5e8d87e6fc6e15",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t12-s06.prg",
+      "bytes": 12487,
+      "sha256": "4da8c81d27ec0021cb59d23bb1d0b348782c1f791abad1ce4363742ae1c458b0",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t14-s00.prg",
+      "bytes": 12035,
+      "sha256": "1dbbbfe36c748b69fffb727f9087c9e2e4ce292c51b22e6dd6931a44e7b66313",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t17-s00.prg",
+      "bytes": 12458,
+      "sha256": "7b46a67e7ecf8b8611c0ba214c2ec461fe2fac4f4f0bb64a006e69dc234d7799",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t17-s12.prg",
+      "bytes": 18678,
+      "sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t19-s00.prg",
+      "bytes": 12802,
+      "sha256": "9dc135b43ce0e5304bfd57ddb0af75b3e220a4dd3a7b67ea965b9a3921bd1689",
+      "opcode_like_compare_candidates": [
+        {
+          "address": "847b",
+          "bytes": "b906d0c9a0b01538b906d0fdd2849906d0b009ad"
+        }
+      ],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t22-s00.prg",
+      "bytes": 12512,
+      "sha256": "d561ec1398f536322d6ad72353ffe018b8c490a80da8e3de25a95bab37da57d4",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t25-s00.prg",
+      "bytes": 12794,
+      "sha256": "7acc06326630a2aba5251b3db7e2200dd6058fe5b3cd14afd4d9cfe02f9472d7",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t28-s00.prg",
+      "bytes": 5314,
+      "sha256": "1596f7b2d49799679009a6140faf1312f7034300e7ab26d6a22ae65787c39ac6",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t29-s04.prg",
+      "bytes": 4610,
+      "sha256": "a2f2b5eb0144f6bb28173fa7c8f46fed2435ed78fa3162429ce31d28b144bf79",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t30-s01.prg",
+      "bytes": 5953,
+      "sha256": "562c8d7bc989356fc63a9390646335e2463a0dab9ad368ed5108670418e0779c",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    },
+    {
+      "file": "analysis\\resource-extraction\\side2-all\\resource-t32-s00.prg",
+      "bytes": 6913,
+      "sha256": "cbe44a3b37ec96236d3f1b09bd0867a2370cdd67c23de38361ca6404b989b3b3",
+      "opcode_like_compare_candidates": [],
+      "direct_life_counter_immediate_compare_candidates": []
+    }
+  ],
+  "pattern_scan_limitation": "Byte-pattern candidates only, not proof of complete reachable-code or hidden/packed-code coverage",
+  "native_return_measurement_hex": "0123",
+  "native_return_registers_from_trace": {
+    "PC": 41673,
+    "A": 35,
+    "X": 17,
+    "Y": 255,
+    "SP": 241,
+    "00": 47,
+    "01": 54,
+    "FL": 224,
+    "LIN": 15,
+    "CYC": 1
+  },
+  "uploaded_mode_check_program_matches_drive_0400_04ff": true,
+  "normal_return_ram_deltas": [
+    {
+      "start": "0001",
+      "end": "0001",
+      "before_hex": "00",
+      "after_hex": "ff"
+    },
+    {
+      "start": "0094",
+      "end": "0094",
+      "before_hex": "54",
+      "after_hex": "55"
+    },
+    {
+      "start": "00a2",
+      "end": "00a4",
+      "before_hex": "e55407",
+      "after_hex": "e65523"
+    },
+    {
+      "start": "00ae",
+      "end": "00af",
+      "before_hex": "e203",
+      "after_hex": "b394"
+    },
+    {
+      "start": "01e3",
+      "end": "01f1",
+      "before_hex": "508d4050ad7dea00002c61e1039903",
+      "after_hex": "a8eda8ed0feeb093235b937292c8a2"
+    },
+    {
+      "start": "92d4",
+      "end": "92d5",
+      "before_hex": "2020",
+      "after_hex": "0500"
+    },
+    {
+      "start": "93b3",
+      "end": "93b3",
+      "before_hex": "18",
+      "after_hex": "38"
+    }
+  ],
+  "ram_port_shadow_caveat": "RAM bank bytes0000/0001 are not the actual 6510 DDR/port; use native trace registers",
+  "isolated_wipe_fixture": {
+    "entry": "0100",
+    "stop_before_indirect_reset_jump": "0144",
+    "instructions": 97719,
+    "cycles": 405735,
+    "written_game_ram_start": "0200",
+    "written_game_ram_end": "fdff",
+    "written_game_ram_bytes": 64512,
+    "all_zero": true,
+    "fe00_ffff_never_written": true,
+    "dead_tail_0135_not_executed": true,
+    "cpu_port_before_reset": 55,
+    "cpu_ddr_before_reset": 47
+  },
+  "unclassified_retained_wrapper_copies": [
+    "b752",
+    "cc03"
+  ],
+  "actual_patches_applied": false,
+  "inputs_unchanged": true
+}

@@ -1,0 +1,514 @@
+{
+  "status": "pass",
+  "scope": "Run the production Krill game qualification with private native fixtures.\n\nThis orchestrates the existing strict, manifest-bound game harnesses; it neither\nbuilds a game nor patches a disk. Loading, menu/history, score/caller fixtures,\nordinary multiplayer and CPU trainer proofs keep their separate recorded scope.\nAll native game paths use an installed VICE, never a bundled distribution.\n",
+  "image": "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+  "image_sha256": "759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea",
+  "manifest": "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+  "manifest_sha256": "01cabdd9974e895232cc53b498d6329045a3b865b56237976b7ebe6d48c2f9e1",
+  "groups": [
+    "saves"
+  ],
+  "jobs": 2,
+  "backend_contract": {
+    "kind": "krill",
+    "mode_address": 26089,
+    "mode_values": {
+      "fast": 255,
+      "kernal": 0
+    },
+    "boot_device_address": 26091,
+    "save_result_address": 26108,
+    "runtime_signatures": {
+      "fast": [
+        {
+          "address": 26083,
+          "bytes_hex": "4c3d65",
+          "reason": "Actual AID dispatch target"
+        },
+        {
+          "address": 26086,
+          "bytes_hex": "4c3765",
+          "reason": "Actual AID dispatch target"
+        }
+      ],
+      "kernal": [
+        {
+          "address": 26083,
+          "bytes_hex": "4c4365",
+          "reason": "Actual AID dispatch target"
+        },
+        {
+          "address": 26086,
+          "bytes_hex": "4c4965",
+          "reason": "Actual AID dispatch target"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "name": "save-fast9-passive8",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--device",
+        "9",
+        "--passive",
+        "8",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-fast9-passive8"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "fast",
+        "mode_address": 26089,
+        "actual_mode": 255,
+        "expected_mode": 255,
+        "boot_device": 9,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c3d65",
+            "actual_hex": "4c3d65",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c3765",
+            "actual_hex": "4c3765",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-fast9-passive8\\result.json",
+      "proof_sha256": "6b8f976e0b94672a2195b9829c320b12479d1133cff1ee21479df5758b2371df",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 72.90599999998813
+    },
+    {
+      "name": "save-fast8",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-fast8"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "fast",
+        "mode_address": 26089,
+        "actual_mode": 255,
+        "expected_mode": 255,
+        "boot_device": 8,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c3d65",
+            "actual_hex": "4c3d65",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c3765",
+            "actual_hex": "4c3765",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-fast8\\result.json",
+      "proof_sha256": "65daa343222c24107b2503ee53614da2c724c5aecdb50bf77f21f3f19551e440",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 78.32799999997951
+    },
+    {
+      "name": "save-ar6-fast8",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--cartridge",
+        "C:\\C64\\Tools\\Action_Replay\\Action_Replay_V6.0_6.0_1989_PAL.crt",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-fast8"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "fast",
+        "mode_address": 26089,
+        "actual_mode": 255,
+        "expected_mode": 255,
+        "boot_device": 8,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c3d65",
+            "actual_hex": "4c3d65",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c3765",
+            "actual_hex": "4c3765",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-fast8\\result.json",
+      "proof_sha256": "77e4643f8815b900734e94424fece590ea2c4443bc40f4c1fcfb9b0da6d86504",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 37.703000000008615
+    },
+    {
+      "name": "save-ar6-kernal8",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--cartridge",
+        "C:\\C64\\Tools\\Action_Replay\\Action_Replay_V6.0_6.0_1989_PAL.crt",
+        "--settings",
+        "8",
+        "--expect-mode",
+        "kernal",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-kernal8"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "kernal",
+        "mode_address": 26089,
+        "actual_mode": 0,
+        "expected_mode": 0,
+        "boot_device": 8,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c4365",
+            "actual_hex": "4c4365",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c4965",
+            "actual_hex": "4c4965",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-kernal8\\result.json",
+      "proof_sha256": "9e1b1f0886c50f873a9c55947cbd4785f26112d7a74e4d951728e00d65dc4b2d",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 52.14100000000326
+    },
+    {
+      "name": "save-kernal9-passive8",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--settings",
+        "8",
+        "--expect-mode",
+        "kernal",
+        "--device",
+        "9",
+        "--passive",
+        "8",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-kernal9-passive8"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "kernal",
+        "mode_address": 26089,
+        "actual_mode": 0,
+        "expected_mode": 0,
+        "boot_device": 9,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c4365",
+            "actual_hex": "4c4365",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c4965",
+            "actual_hex": "4c4965",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-kernal9-passive8\\result.json",
+      "proof_sha256": "ba26e4c7809d9d6514ed253116e4f8666fe6fe7576310e5889637491e919f69e",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 125.48500000001513
+    },
+    {
+      "name": "save-protected8",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--write-protect",
+        "--save-error-ui",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-protected8"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "fast",
+        "mode_address": 26089,
+        "actual_mode": 255,
+        "expected_mode": 255,
+        "boot_device": 8,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c3d65",
+            "actual_hex": "4c3d65",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c3765",
+            "actual_hex": "4c3765",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-protected8\\result.json",
+      "proof_sha256": "8ae53a03aa6082de575345bbab85310faaa25d95e924597094311670b2324548",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 41.10899999999674
+    },
+    {
+      "name": "save-ar6-cold-reload",
+      "group": "saves",
+      "status": "pass",
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "C:\\C64\\Source\\Crack_Katakis\\tools\\qualify_game_devices.py",
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-fast8\\working-copy.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--cartridge",
+        "C:\\C64\\Tools\\Action_Replay\\Action_Replay_V6.0_6.0_1989_PAL.crt",
+        "--expected-highscore-file",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\actual-ar6-saved-hi.prg",
+        "--folder",
+        "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-cold-reload"
+      ],
+      "exit_code": 0,
+      "runtime_check": {
+        "kind": "krill",
+        "logical_mode": "fast",
+        "mode_address": 26089,
+        "actual_mode": 255,
+        "expected_mode": 255,
+        "boot_device": 8,
+        "runtime_signatures": [
+          {
+            "name": "Runtime selection bytes",
+            "address": 26083,
+            "expected_hex": "4c3d65",
+            "actual_hex": "4c3d65",
+            "exact": true
+          },
+          {
+            "name": "Runtime selection bytes",
+            "address": 26086,
+            "expected_hex": "4c3765",
+            "actual_hex": "4c3765",
+            "exact": true
+          }
+        ],
+        "actual_runtime_selection_verified": true
+      },
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-cold-reload\\result.json",
+      "proof_sha256": "0534753d31d1d2efa21069bf308b617c45dc4ada254b6e76dfb9440a959d5681",
+      "native_status": "first level byte exact; native gameplay sampled",
+      "host_elapsed_seconds_for_progress_only": 22.76600000000326
+    }
+  ],
+  "planned_cases": [
+    {
+      "name": "save-fast8",
+      "script": "tools/qualify_game_devices.py",
+      "args": [
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture"
+      ],
+      "group": "saves",
+      "folder": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-fast8",
+      "report": "result.json",
+      "expected_mode": "fast"
+    },
+    {
+      "name": "save-fast9-passive8",
+      "script": "tools/qualify_game_devices.py",
+      "args": [
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--device",
+        "9",
+        "--passive",
+        "8"
+      ],
+      "group": "saves",
+      "folder": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-fast9-passive8",
+      "report": "result.json",
+      "expected_mode": "fast"
+    },
+    {
+      "name": "save-kernal9-passive8",
+      "script": "tools/qualify_game_devices.py",
+      "args": [
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--settings",
+        "8",
+        "--expect-mode",
+        "kernal",
+        "--device",
+        "9",
+        "--passive",
+        "8"
+      ],
+      "group": "saves",
+      "folder": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-kernal9-passive8",
+      "report": "result.json",
+      "expected_mode": "kernal"
+    },
+    {
+      "name": "save-ar6-fast8",
+      "script": "tools/qualify_game_devices.py",
+      "args": [
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--cartridge",
+        "C:\\C64\\Tools\\Action_Replay\\Action_Replay_V6.0_6.0_1989_PAL.crt"
+      ],
+      "group": "saves",
+      "folder": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-fast8",
+      "report": "result.json",
+      "expected_mode": "fast"
+    },
+    {
+      "name": "save-ar6-kernal8",
+      "script": "tools/qualify_game_devices.py",
+      "args": [
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--cartridge",
+        "C:\\C64\\Tools\\Action_Replay\\Action_Replay_V6.0_6.0_1989_PAL.crt",
+        "--settings",
+        "8",
+        "--expect-mode",
+        "kernal"
+      ],
+      "group": "saves",
+      "folder": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-ar6-kernal8",
+      "report": "result.json",
+      "expected_mode": "kernal"
+    },
+    {
+      "name": "save-protected8",
+      "script": "tools/qualify_game_devices.py",
+      "args": [
+        "--image",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\katakis-auto.d64",
+        "--manifest",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\frozen-loader-init-v044-final-02\\manifest-auto.json",
+        "--save-fixture",
+        "--write-protect",
+        "--save-error-ui"
+      ],
+      "group": "saves",
+      "folder": "C:\\C64\\Source\\Crack_Katakis\\tests\\loader-init-v044-final-02-saves\\save-protected8",
+      "report": "result.json",
+      "expected_mode": "fast"
+    }
+  ],
+  "physical_sd2iec_tested": false,
+  "natural_untrained_all_level_playthrough": false,
+  "source_image_unchanged": true
+}

@@ -1,0 +1,798 @@
+{
+  "version": "0.4.4",
+  "edition": "Original Rainbow Arts Katakis only",
+  "status": "Targeted loader-init/RR and trainer-start emulator-qualified patch; older matrices remain inherited; physical hardware pending",
+  "d64": {
+    "file": "Katakis_Ultimate_v0.4.4-preview.d64",
+    "sha256": "759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea",
+    "bytes": 174848,
+    "used_blocks": 655,
+    "free_blocks": 9
+  },
+  "d81": {
+    "file": "Katakis_Ultimate_v0.4.4-preview.d81",
+    "sha256": "24befa8a6f680cb08d248ec68e1276eb42624d544aecd559dbf342d934740d57",
+    "bytes": 819200
+  },
+  "backend": {
+    "kind": "krill",
+    "mode_address": 26089,
+    "mode_values": {
+      "fast": 255,
+      "kernal": 0
+    },
+    "boot_device_address": 26091,
+    "save_result_address": 26108,
+    "runtime_signatures": {
+      "fast": [
+        {
+          "address": 26083,
+          "bytes_hex": "4c3d65",
+          "reason": "Actual AID dispatch target"
+        },
+        {
+          "address": 26086,
+          "bytes_hex": "4c3765",
+          "reason": "Actual AID dispatch target"
+        }
+      ],
+      "kernal": [
+        {
+          "address": 26083,
+          "bytes_hex": "4c4365",
+          "reason": "Actual AID dispatch target"
+        },
+        {
+          "address": 26086,
+          "bytes_hex": "4c4965",
+          "reason": "Actual AID dispatch target"
+        }
+      ]
+    }
+  },
+  "loader": "Loader by Krill: r194 + matching bundled Dali; native 1541/1571/1581, standard KERNAL load/save compatibility path",
+  "qualification_summary": {
+    "path": "tests/loader-init-v044-final-02/SUMMARY.json",
+    "sha256": "2513474e683fffce2a3c2c00d2c483adb74c0f94b1a13533f8854c1847c86be0",
+    "scope": "Fresh targeted trainer-start input, release guards, SHOW intro and named compatibility histories"
+  },
+  "inherited_v043_menu_qualification": {
+    "path": "tests/menu-start-v043-final/SUMMARY.json",
+    "sha256": "5d238681dcee89f1334c3713da42b61b6e2b088c9f67a0ff19ba70e3a635d634",
+    "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479",
+    "manifest_sha256": "5380f5b5cacb4c997e9c6ec0b42295d142c11dd9e31fc3db1d723490bd0cd86e",
+    "cases": 9,
+    "rerun_on_patch_release": false
+  },
+  "current_save_qualification": {
+    "path": "tests/loader-init-v044-final-02-saves/SUMMARY.json",
+    "sha256": "5df8f0f9d19249590cf2fa7be186d904441fb60ea3f35947d8afd5cc3acf380c",
+    "cases": 7,
+    "scope": "Fresh seven declared score/caller save fixtures including AR6 active hooks, drive9, protected recovery and actual cold score reload; not naturally earned score entry"
+  },
+  "menu_irq_stop_cause": {
+    "path": "analysis/ntsc-score-stop-cause-v044-mounted/result.json",
+    "sha256": "1b1fe91e3db4f898cb42d81cb0c650278fa5690abfbf2d66b481ccc4262ae4f9",
+    "scope": "Actual failed engineering-image snapshot/IRQ race cause; separate from final-image qualification"
+  },
+  "loader_init_cpu_proof": {
+    "path": "analysis/loader-init-v044-cpu/proof.json",
+    "sha256": "261101662d793889ccd996cdb17bf27fcead4f53c298d7921623250171851414",
+    "reproducer": "analysis/loader-init-v044-cpu/verify.py",
+    "reproducer_sha256": "dba902ab2c4cef64e5973c0561b0158e38f3f474140bd8c5d90a6a7295f8941a"
+  },
+  "rr_rom_included": false,
+  "rr_snapshot_scope": "RR-specific VSF files omitted because VICE embeds external cartridge ROM; hashes listed in RR-SNAPSHOT-OMISSIONS.json",
+  "loader_init_rr_qualification": {
+    "path": "analysis/loader-init-v044-rr-final/SUMMARY.json",
+    "sha256": "f03981f852c9476a254e77e7a9a98e9a83270f6bcedd7d59a524fd8ebf371fb8",
+    "cases": 5,
+    "save_cases": 2,
+    "scope": "Fresh Retro Replay 3.8Q cold AUTO/KERNAL, loader-policy histories and actual R/Y reset save/readback; input-only emulator tests"
+  },
+  "inherited_v042_ending_qualification": {
+    "path": "tests/ending-controls-v042-final-02/SUMMARY.json",
+    "sha256": "70ce0e822b637be61b5aefc57e7a048c65d32f591e29f1edd6da0d4275a21104",
+    "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133",
+    "manifest_sha256": "090865df017825132830bfcae3786bbc64fa87aaa229dd713204541056ef2fd4",
+    "cases": 7,
+    "rerun_on_patch_release": false,
+    "scope": "Released v0.4.2 ending-only seven-case baseline"
+  },
+  "inherited_ending_evidence": [
+    {
+      "path": "tests/ending-controls-v042-final-02/pal8-port2/result.json",
+      "sha256": "79ebbebb8e13a88e65ae4d6df03c367b7d7e81c7264096782d00c17f775c9daf",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    },
+    {
+      "path": "tests/ending-controls-v042-final-02/pal8-port1/result.json",
+      "sha256": "9dd22273028c13bf5421f26724f3aa3578b2a109785d52fd1bf2357a724c4ba0",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    },
+    {
+      "path": "tests/ending-controls-v042-final-02/pal8-space/result.json",
+      "sha256": "cf0d943159284bca0c70037e524348ac7e796caa642b187ef2450e47cd0d9240",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    },
+    {
+      "path": "tests/ending-controls-v042-final-02/ntsc8-space/result.json",
+      "sha256": "6f85c87bac8b9861dc526def32c17b0cdb2dff52413fed18632dfaa4f4971c24",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    },
+    {
+      "path": "tests/ending-controls-v042-final-02/ntsc8-port2/result.json",
+      "sha256": "6cd404af1bbd0bcc74c245b9cfa60f061240a6559286529e296e575f8bbfdb7f",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    },
+    {
+      "path": "tests/ending-controls-v042-final-02/1581-port2/result.json",
+      "sha256": "4e3c1ceb239ae759956dd3ce27ec3eb2d91cf1a1addac2150d8c8bed8c76986e",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    },
+    {
+      "path": "tests/ending-controls-v042-final-02/kernal9-space/result.json",
+      "sha256": "5f42a430be809d79ba8a84c9db3d25d09755c6a84dc46f469ac52c0360a46972",
+      "status": "pass",
+      "image_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133"
+    }
+  ],
+  "menu_start_diff": {
+    "path": "analysis/loader-init-v044-final-02-diff.json",
+    "sha256": "702546ca47b21a7bc7ea0ee45be1fa121fc8d77adbd5ced0f46a1d871932324d"
+  },
+  "frontend_cpu_proof": {
+    "path": "analysis/frontend-v044-cpu/proof.json",
+    "sha256": "bd88b63c2e434cf6b78cd94d7f7487e45362f180403905cffd1571628fb0c0a9",
+    "reproducer": "analysis/frontend-v044-cpu/verify.py",
+    "reproducer_sha256": "ece4aabc1058469aad09c23e25b523e58c4f44745ae1c9ae177cdb1296c851ce",
+    "scope": "Current emitted frontend CPU fixture, distinct from native input/history qualification"
+  },
+  "trainer_start_inputs": [
+    "Return",
+    "Space",
+    "joystick-port-1 fire",
+    "joystick-port-2 fire"
+  ],
+  "menu_start_score_fixture_scope": "D64 cases use declared private file1F seeds for V/reset-cancel; clean D81 keeps defaults; no naturally earned name entry claim",
+  "inherited_v041_intro_qualification": {
+    "path": "tests/intro-controls-v041-final/SUMMARY.json",
+    "sha256": "feebc51505f97f15b209bea355b328b2b05b993d7d16ffc1e3baea72b479b73c",
+    "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d",
+    "manifest_sha256": "eda108d715a2a56effe16f4a0afb5482a4853ca5636be571011cfc89b5fad321",
+    "cases": 7,
+    "rerun_on_patch_release": false,
+    "scope": "Released v0.4.1 intro-only seven-case baseline"
+  },
+  "inherited_intro_evidence": [
+    {
+      "path": "tests/intro-controls-v041-final/pal8-port2/result.json",
+      "sha256": "6d61b2f7e1dc07c6066af5f0605acd4374dbe2f803348cd2d88641edfb6f994f",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    },
+    {
+      "path": "tests/intro-controls-v041-final/pal8-port1/result.json",
+      "sha256": "45a6db5587ae29b3ee67a3663e5364f32cbbaea4244207949f12463e01471048",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    },
+    {
+      "path": "tests/intro-controls-v041-final/pal8-space/result.json",
+      "sha256": "af0c051c8acdf87eb26c4ffa033420223eb2e5db7bcc15b65de6bb6ce027af5a",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    },
+    {
+      "path": "tests/intro-controls-v041-final/ntsc8-space/result.json",
+      "sha256": "b0806ecdb395e5aaa712dbde7388893a9d6c6e35f1f61d6b8f23f12f849fb340",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    },
+    {
+      "path": "tests/intro-controls-v041-final/ntsc8-port2/result.json",
+      "sha256": "524f2e7de33af64812d1b3b3b153302b11296f128f1f376bbae569396bdc27c7",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    },
+    {
+      "path": "tests/intro-controls-v041-final/1581-port2/result.json",
+      "sha256": "c3d4175e572960d629995f01bbf0f3b5421dd63046ce67a36c16bbf9683d87cd",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    },
+    {
+      "path": "tests/intro-controls-v041-final/kernal9-space/result.json",
+      "sha256": "aa5aee1908a36a00113bdd0f8601b5dd0b0e53429cf25b7882c5faf06488eb6d",
+      "status": "pass",
+      "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d"
+    }
+  ],
+  "ending_controls_diff": {
+    "path": "analysis/ending-controls-v042-final-diff.json",
+    "sha256": "729d0395802bf8ff08bc0ec5c090e33f65c9489c76ee1843b5b52d7b8e05c902"
+  },
+  "ending_cpu_proof": {
+    "path": "analysis/ending-controls-cpu/proof.json",
+    "sha256": "50b7ba77f1c23c9e6818f6635bc5b5eedffdff9a7c4b44a2d7d8629bfe544e32",
+    "reproducer": "analysis/ending-controls-cpu.py",
+    "reproducer_sha256": "1ff01daca047e5c79e06cc2a79d63f2f3f5f62bb94bc46c1aaf56b9e52cf10f3",
+    "inherited_baseline_version": "0.4.2",
+    "inherited_baseline_disk_sha256": "9985a337a409a6f8de0c9b7b1d5ca2518f64876d4535b91846dae467e04c5133",
+    "scope": "Retained ending CPU helper fixture; current logical ending bytes remain identical"
+  },
+  "current_ending_cache_cpu_proof": {
+    "path": "analysis/loader-init-v044-final-02-cache-cpu.json",
+    "sha256": "d808c6a7bb67468730d2b5d3931b0a9f001c6006ff8cf3be1a2fd45f2a83a9d8",
+    "scope": "Actual current packed1B/resident decoder/cached menu routine fixture; no native timing claim"
+  },
+  "current_startup_ending_observation": {
+    "path": "analysis/loader-init-v044-final-02-transition/result.json",
+    "sha256": "2f61507bb795649b2901a71ad89c2f7e24afd1a6779ba3a29aed4ac2b4f2b14d",
+    "scope": "Fresh current PAL8 cold menu/E-preview/default port2 cached return, zero disk I/O and exact returned pixels; no new level-loader benchmark"
+  },
+  "ending_exit_inputs": [
+    "Space",
+    "joystick-port-1 fire",
+    "joystick-port-2 fire"
+  ],
+  "ending_score_fixture_scope": "D64 ending cases use declared private score-file seeds; D81 keeps clean defaults; no naturally earned name-entry claim",
+  "inherited_v04_qualification": {
+    "path": "tests/streamline-v04-final/SUMMARY.json",
+    "sha256": "4cdc624ba1a6cee37955e1cf5cd35c1e2977295c888da9c335682d3b6c5dce62",
+    "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36",
+    "manifest_sha256": "a68cb79536eefc8a2a98853d5f07396e659a3930e91ff1c43c07704adeab7650",
+    "cases": 29,
+    "full_matrix_rerun_on_patch_release": false,
+    "scope": "Released v0.4 29-case baseline; retained under its original image hash"
+  },
+  "intro_controls_diff": {
+    "path": "analysis/intro-controls-v041-final-diff.json",
+    "sha256": "67d370750b6962841e6248dd772b7aed004e5cb82f4b0e9d0bd65f7a335f5e33"
+  },
+  "intro_cpu_proof": {
+    "path": "analysis/intro-controls-cpu/proof.json",
+    "sha256": "aacf19e034da80e5f5ee47e79494b56e798edaac3bb96cb990266d8b45f2ef6a",
+    "reproducer": "analysis/intro-controls-cpu.py",
+    "reproducer_sha256": "37f90488217dc53353666bb1046da3ad0ecea6b5d5fcdc9302e31007d7312043",
+    "cpu_cases": 65699,
+    "inherited_baseline_version": "0.4.1",
+    "inherited_baseline_disk_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d",
+    "scope": "Retained intro CPU helper fixture; seven native intro cases remain inherited v0.4.1 evidence"
+  },
+  "intro_exit_inputs": [
+    "Space",
+    "joystick-port-1 fire",
+    "joystick-port-2 fire"
+  ],
+  "frontend_display_label": "V0.4.4",
+  "inherited_evidence": [
+    {
+      "path": "tests/streamline-v04-final-game/compiled-options-proof.json",
+      "sha256": "0539779c1901bf71e1aca9bedd264027b59f34387eba2bc038f48d2a05d8e81d",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/hotkeys/probe.json",
+      "sha256": "6c20a4fd07104e4105594afc8f7989914d167be164f87b58d073cebd0d2ef661",
+      "status": "first-level resources exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-1571/qualification.json",
+      "sha256": "7a9143ab1410bbee877bf0355b2903d01bde8424c9cbe0e9120fd15e18c729c6",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-1581/qualification.json",
+      "sha256": "9a03d88267e624a9e2d69398ae0506bd7fb73e0536861a1fd734ae334b00c219",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-fast8/qualification.json",
+      "sha256": "db8e272ea86781e21e2d1de5f6292fd77519f23387248e3dc034bf346d6ae8b6",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-fast9-passive8/qualification.json",
+      "sha256": "8ea4eaef46f6c870cdaf3f05f259345bca7ffdfdcc7b1104dc83348ec4538598",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-kernal8/qualification.json",
+      "sha256": "8a15eab66f1a936f9051aad9768c8d1231b21055da95e913b119b2c68d511c11",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-kernal9-passive8/qualification.json",
+      "sha256": "99c4df2cdb81623e0e98ebc543594ca72b9c0d81027fecea7dfbf3476a68fad2",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/levels-ntsc8/qualification.json",
+      "sha256": "7cfa366e6dde2755be80552eba9c5589ba2ef5d6f9d5026a169be24d25c8a603",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-mode-history-8/result.json",
+      "sha256": "dc189b822dba73a939b8a42bbdb0325f53cef760168cb633bfef6c73ce00c0ad",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-mode-history-9-passive8/result.json",
+      "sha256": "50f3b3fed691a4f5226fe3070541694fa1a5d2134d3ec16e859061859bdb0c92",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-mode-history-ntsc8/result.json",
+      "sha256": "9c36a6b0c4bccd96ecaf8f3d272f749c4bb0393257329c2b9c4495ddee712cb9",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-reset-8/result.json",
+      "sha256": "0b08cc2976f470fdd39ab6112eb98799f76ba0e4da877091f3f34a32c98e3b33",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-reset-9-passive8/result.json",
+      "sha256": "c6334049d9548c29754017463a25e579a1c998ac9d1a4a6524cac51383589191",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-reset-protected-8/result.json",
+      "sha256": "063f0844269830d3777c3cccf977d4791a368a90cb1926678ab68fa5ecc3e259",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-reset-protected-9-passive8/result.json",
+      "sha256": "0b5b3ab7525acd26c86728153db6c6dbf44d16c315146042ab08ddced00655ae",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-view-ending-8/result.json",
+      "sha256": "418ecf6a3edf4a7053338a0575cff9ef2974984e2c6d2726d1d27e0ac51668f5",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-view-ending-9-passive8/result.json",
+      "sha256": "58f65d4d3af8919d33a93e1b396dd80de92d46ead166c9c2a8d2a5989c42f63d",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-menus-02/menu-view-ending-ntsc8/result.json",
+      "sha256": "c31c17e56d64b0c0897a2b18560410a44fdcf5ef1a9f0d55470afdbcff371e62",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/native-satellite-onehit/probe.json",
+      "sha256": "4aa87bdae43fab502b482153b915e1d809eaf01d2155e24cefd45b3cfbeea4a4",
+      "status": "first-level resources exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/natural-f3/probe.json",
+      "sha256": "2336348022912c5e311fae56cff9c461b91d6f9fcc56cd88305c723ded9798e9",
+      "status": "natural F3 P2 handoff and HUD verified",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/natural-f5/probe.json",
+      "sha256": "63b7e40d4efc3f50d122a3a972014383244875588b74ac2de64e94ed0fa647e1",
+      "status": "natural F5 teamwork startup and gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-ar6-cold-reload/result.json",
+      "sha256": "9f5392b5ae70f33880efac8578d71811ca5258801baf63b62edfe316430513ad",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-ar6-fast8/result.json",
+      "sha256": "0ce6905d0a421940349c2922c92d3f343be8597ebc8e637d157a8a10810b0795",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-ar6-kernal8/result.json",
+      "sha256": "c04cc6fea767e16ae3ecd3e3434b3a10196c45894e2a110ff267b677c38362e1",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-fast8/result.json",
+      "sha256": "69a34790c28200f0259423721079d8d11c8666bc96ee8d4cf02f7983ba2f549b",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-fast9-passive8/result.json",
+      "sha256": "b3fd0aba197a3e4ca5e872bb050fe7c7b4a072e431b5f05ef6d770f122404fcd",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-kernal9-passive8/result.json",
+      "sha256": "67c36b10cf3884e7c8bbe730da1a31befb4982b81dc6fe1cfe46d1a4fc87ce00",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-final-game/save-protected8/result.json",
+      "sha256": "ef9fe28fa61c971e76132d319341279929074f1d1ca19ee9a3e8a571421af9fb",
+      "status": "first level byte exact; native gameplay sampled",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-03-critical-history8/result.json",
+      "sha256": "456c64cba2f57138a589f1e319b0777275b09a49f4e45bf68f54c2cc1987ef9b",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-03-critical-auto-kernal8/result.json",
+      "sha256": "9900a188e118c5abc5d68d09db82653cd11eb513b2f22294cd82c86ce96806dd",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    },
+    {
+      "path": "tests/streamline-v04-03-critical-auto-kernal9/result.json",
+      "sha256": "044f918fcbc035fb362afece2b209841237dff9cd33c25fd617f11ac03523b33",
+      "status": "pass",
+      "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "tests/loader-init-v044-final-02/pal8-space/result.json",
+      "sha256": "d0b5ef04235dd3e8ef80e93b054b62ca7c7a855abfd851c3f1059a55531324a7",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/pal8-return/result.json",
+      "sha256": "dde59c56dad1caaed6107db9f3086cc942e7f4d8a7a6053cfd053c0630dc30b0",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/pal8-port1/result.json",
+      "sha256": "34f1455db663de3033d5198f8bcc020d643a6f4c53dc91df4dafa9d998867170",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/pal8-port2/result.json",
+      "sha256": "0b27584c3193dfa40fd2de6f77e770703b868189fd84c3d0421be5ff70c142d5",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/ntsc8-space/result.json",
+      "sha256": "a22b89955a4ad9d135a1d05450d62be6530be99a35290072029362d9232ebf13",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/ntsc8-port2/result.json",
+      "sha256": "1840a37a68d144aff8cd54c5ac300d779a1b907ff7fe896ed42e2fa9c898ce7b",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/kernal9-space/result.json",
+      "sha256": "ddc5fd6ef99db2ff37dfaaf1225f554cdf156328c408426ffaaa31beaca80ce2",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/kernal9-return/result.json",
+      "sha256": "627b0bcaede2e4515560ff877ff856242e411b92f3aa9c901717bfd79c0f80d0",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02/1581-port2/result.json",
+      "sha256": "b41d38b76e6be45154e68c871cf8945cd2f159a6573c6e3abea673b8943b0c68",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/rr-cold-auto/result.json",
+      "sha256": "fbcfc66356997c78d105752e0ce8787cff17b874a7abe323c4e6e7a29310be3e",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/rr-cold-kernal/result.json",
+      "sha256": "c2f2a18cbd2e71ae0c653c90ef9b198890a46e6c9277f8da3837ee29d2db5a2b",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/rr-kernal-auto/result.json",
+      "sha256": "92b6a4810f96549fe94dfb1bf03237d673de069236d1b1bf76d5a1cf298c8aef",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/nocart-cold-auto/result.json",
+      "sha256": "8985c85c325535ddbc6144032e6a4ed8ef8302948a0c4b579bce0ed8aec75f48",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/rr-auto-kernal/result.json",
+      "sha256": "8051ec9baed076f9a4e0b1fef66cbf6f344bb64a7d6c5b022b4568e4691dba15",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/rr-save-auto/result.json",
+      "sha256": "2f997e3bf4ac115a8a71d6e481b510c477e2a56af6904956c6237e1e5259c49e",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-rr/rr-save-kernal/result.json",
+      "sha256": "65a10417cb4a2a14cd42d286b0741b2e2357318d091f42ed7794036f10f1abdc",
+      "status": "pass"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-fast9-passive8/result.json",
+      "sha256": "6b8f976e0b94672a2195b9829c320b12479d1133cff1ee21479df5758b2371df",
+      "status": "first level byte exact; native gameplay sampled"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-fast8/result.json",
+      "sha256": "65daa343222c24107b2503ee53614da2c724c5aecdb50bf77f21f3f19551e440",
+      "status": "first level byte exact; native gameplay sampled"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-ar6-fast8/result.json",
+      "sha256": "77e4643f8815b900734e94424fece590ea2c4443bc40f4c1fcfb9b0da6d86504",
+      "status": "first level byte exact; native gameplay sampled"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-ar6-kernal8/result.json",
+      "sha256": "9e1b1f0886c50f873a9c55947cbd4785f26112d7a74e4d951728e00d65dc4b2d",
+      "status": "first level byte exact; native gameplay sampled"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-kernal9-passive8/result.json",
+      "sha256": "ba26e4c7809d9d6514ed253116e4f8666fe6fe7576310e5889637491e919f69e",
+      "status": "first level byte exact; native gameplay sampled"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-protected8/result.json",
+      "sha256": "8ae53a03aa6082de575345bbab85310faaa25d95e924597094311670b2324548",
+      "status": "first level byte exact; native gameplay sampled"
+    },
+    {
+      "path": "tests/loader-init-v044-final-02-saves/save-ar6-cold-reload/result.json",
+      "sha256": "0534753d31d1d2efa21069bf308b617c45dc4ada254b6e76dfb9440a959d5681",
+      "status": "first level byte exact; native gameplay sampled"
+    }
+  ],
+  "inherited_menu_evidence": [
+    {
+      "path": "tests/menu-start-v043-final/pal8-return/result.json",
+      "sha256": "e3b94ecec9536db991d8834dd5ae078101dbef723d4968261fd840b1b1ec3b8f",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/pal8-port1/result.json",
+      "sha256": "2658ac84399a8b2b503375180d88db5b6d464b68334b5c63c5ee03bf212b1a0a",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/pal8-space/result.json",
+      "sha256": "51b03963b3e53741602cbb5ac5a52534cd4b98fb290f01d54365b6ffe121389b",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/pal8-port2/result.json",
+      "sha256": "bbc1bb9bd37ddfedd0cdb3d84aa67d64a21e2e280ef4bd6ac090ba7d9ee50a4a",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/ntsc8-port2/result.json",
+      "sha256": "816063e4c79b70e042d130f143e44b2a0c6f9407e3e6cda49c7ce31fdc9f9d26",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/ntsc8-space/result.json",
+      "sha256": "9aa4e4ba6c205ea25a6e98e3138ef046c43b9cec400167b842c13d57835993b0",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/1581-port2/result.json",
+      "sha256": "efb813f21441ffbe350b4b0aed09b38eba805de26c9f336c67b8e5303a1b0a7b",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/kernal9-space/result.json",
+      "sha256": "2c44f86c2d134a9300dbccdf348a9b8074f3352ff6ceb7310a4ccd78c0e6d978",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    },
+    {
+      "path": "tests/menu-start-v043-final/kernal9-return/result.json",
+      "sha256": "b81249aa3f4d8d9046bb75963b6efa26c0311d1d633161e955db9f2cacd7f38e",
+      "status": "pass",
+      "image_sha256": "2237f9534664e8c1e36a9040fd58f74c78189d067aedf7ab2fe26642adce8479"
+    }
+  ],
+  "inherited_rr_baselines": [
+    {
+      "path": "analysis/start-delay-v043-screenshot-rr38q-F7/result.json",
+      "sha256": "ba00581bec8ace674c1f8406cb4d4b223284010c3d974f7055fb393a8abaa5a9",
+      "status": "pass"
+    },
+    {
+      "path": "analysis/start-delay-v043-screenshot-nocart/result.json",
+      "sha256": "f2af2940b2384ee7846c74b0ad9f219b680b67a8674afac079627ea688bbfede",
+      "status": "pass"
+    },
+    {
+      "path": "analysis/start-delay-v043-screenshot-COMPARISON.json",
+      "sha256": "f548e747286b83814aaefdb383fe2535c99fed20b40d03f68ca093d038bfaf93",
+      "status": "comparison-only"
+    }
+  ],
+  "clean_rebuild": {
+    "byte_identical": true,
+    "path": "build/clean-loader-init-v044-final-02"
+  },
+  "original_capture_rebuild": "build/source-rebuild-v044",
+  "actual_level_pair_comparison": {
+    "scope": "Actual integrated twelve level-pair requests; three fresh PAL 1541 device8 campaigns, master ON, no immunity",
+    "cold_install_included": false,
+    "host_time_used": false,
+    "same_24_decoded_level_outputs": true,
+    "covert_v02_median_cycles": 65310958,
+    "krill_v04_median_cycles": 23486483,
+    "covert_v02_pal_seconds": 66.28885113189776,
+    "krill_v04_pal_seconds": 23.838143289811295,
+    "speed_ratio_covert_over_krill": 2.780789188402538,
+    "loading_time_reduction_percent": 64.03898561708434,
+    "universally_fastest_or_hardware_certified": false,
+    "reports": [
+      {
+        "path": "analysis/game-load-measurement/covert-v02-02/result.json",
+        "sha256": "ccc9361f123a4bd86e0a709314cacd619303bad7e1c67a7ef9aff023a9230c57"
+      },
+      {
+        "path": "analysis/game-load-measurement/streamline-v04-final-03/result.json",
+        "sha256": "fd97f3ce0df4e4a44a9f01941b63ebd61700f266f4c2b3f54f1c8984941679c5"
+      }
+    ],
+    "inherited_baseline_version": "0.4",
+    "inherited_baseline_disk_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36",
+    "fresh_measurement_of_patch_release": false,
+    "patch_release_version": "0.4.4",
+    "patch_release_disk_sha256": "759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea"
+  },
+  "startup_and_ending_comparison": {
+    "scope": "Actual PAL1541 device8 BASIC boot/RUN to trainer and E-preview/final-fire return; emulated clocks",
+    "previous_version": "0.3",
+    "current_version": "0.4",
+    "previous_disk_sha256": "8ce3b285e201ea5192dba586a81a0a9e2c538239f8e005f6761951ef1b1f5d2f",
+    "current_disk_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36",
+    "old_run_to_menu_pal_seconds": 25.054371082204682,
+    "new_run_to_menu_pal_seconds": 1.7668586995355484,
+    "old_initial_load_to_menu_pal_seconds": 35.826192999123066,
+    "new_initial_load_to_menu_pal_seconds": 27.528861768813538,
+    "new_run_to_menu_visible_upper_bound_pal_seconds": 1.8026364935528922,
+    "new_initial_load_to_menu_visible_upper_bound_pal_seconds": 27.56463956283088,
+    "current_cold_loads": [
+      {
+        "name": "*",
+        "api": "kernal",
+        "device": 8,
+        "secondary": 1,
+        "entry_clock": 2188458,
+        "return_pc": 57720,
+        "return_clock": 27551107,
+        "cycles": 25362649,
+        "pal_seconds": 25.742400898048004
+      }
+    ],
+    "current_ending_preview_loads": [
+      {
+        "name": "1B",
+        "api": "backend-packed",
+        "device": 8,
+        "secondary": null,
+        "entry_clock": 30700320,
+        "return_pc": 25753,
+        "return_clock": 33944330,
+        "cycles": 3244010,
+        "pal_seconds": 3.2925821722043587
+      }
+    ],
+    "ending_preview_to_entry_pal_seconds": 4.665146237292539,
+    "ending_return": {
+      "disk_call_hits": {
+        "kernal": 0,
+        "backend-raw": 0,
+        "backend-packed": 0
+      },
+      "disk_requests": [],
+      "menu_ready": true,
+      "menu_visible": true,
+      "options_exact": true,
+      "scores_exact": true,
+      "same_pixels_as_cold_menu": true,
+      "cold_menu_png_sha256": "79e5c5f1b929c3a0f1145d2eeaf74fb89c510c0d1f7d61c4218b64b8e4df0505",
+      "returned_menu_png_sha256": "79e5c5f1b929c3a0f1145d2eeaf74fb89c510c0d1f7d61c4218b64b8e4df0505",
+      "pal_seconds_to_ready": 0.45168830588846665,
+      "pal_seconds_to_visible_upper_bound": 0.48351379551138396,
+      "start_clock": 83867557,
+      "ready_clock": 84312582,
+      "visible_clock": 84343938,
+      "boot_device_exact": true
+    },
+    "physical_hardware_certified": false,
+    "visible_observation": "Complete post-draw scanout upper bound, not first-pixel latency",
+    "reports": [
+      {
+        "path": "analysis/startup-v03-ending-01/result.json",
+        "sha256": "38471ec3c64de6f02159d3e9cd3811d90d7884bce8a25545c736f1fbc79c122c"
+      },
+      {
+        "path": "analysis/startup-v04-final/result.json",
+        "sha256": "221a6950ff18635e7467b33a2039ccfc8a1b480fc98c7a89fea48e45ff314719"
+      },
+      {
+        "path": "analysis/ending-v04-final-full-cpu.json",
+        "sha256": "460f907440ecc312fbf62eaba6ab62a37b3df1d2351fd3ec47fc2e3dc0cef32d"
+      }
+    ],
+    "inherited_baseline_version": "0.4",
+    "inherited_baseline_disk_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36",
+    "fresh_measurement_of_patch_release": false,
+    "patch_release_version": "0.4.4",
+    "patch_release_disk_sha256": "759137a383a1f79eba743cc8404e345c3ed450bd603ac72f74f997ec426d3cea"
+  },
+  "onefile_startup": true,
+  "lazy_highscore_load": true,
+  "lazy_loader_initialization": true,
+  "ending_return_disk_reads": 0,
+  "original_resource_streams": 28,
+  "original_payload_bytes": 271586,
+  "original_only": true,
+  "other_crack_implementation_inputs": false,
+  "vice_included": false,
+  "physical_sd2iec_tested": false,
+  "historical_benchmark_scope": "648-file selection retains preview v0.1 standalone loader fixtures; never current game qualification",
+  "limitations": [
+    "The v0.4 full29/v0.4.1 intro7/v0.4.2 ending7/v0.4.3 menu9 matrices remain inherited on their original hashes; fresh menu-start cases are listed separately",
+    "Twelve level-pair benchmark retains the v0.4 disk hash; current RR startup timing is separately measured",
+    "Physical C64/drives/SD2IEC firmware and cartridge freeze/resume remain untested",
+    "All-level progression uses actual trainer F1 and original completion, not twelve natural boss victories",
+    "Score/caller save fixtures are declared; naturally earned name entry remains an independent test",
+    "Fresh v0.4.4 1581 case covers trainer start/SHOW intro/first-stage continuation; all-level 1581 belongs to inherited v0.4; saving is unqualified",
+    "Original NTSC field-driven gameplay cadence retained without PAL-speed normalization",
+    "Initial BASIC LOAD reads the complete bootstrap file1C; native installation and mutable score loading are deferred until needed",
+    "Original presentation begins after starting the game with SHOW selected; it is not executed over the trainer or unfinished memory setup",
+    "Warm loader-policy changes may reload the same bootstrap while preserving scores/settings under I/O; they are separate from cold one-file startup",
+    "Generic SD2IEC compatibility uses explicit KERNAL loading/saving; physical firmware testing remains pending"
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "codec": "Dali v0.3.5 --no-inplace, PRG inputs",
+  "dali_sha256": "7845c0809abd05193f1dffab6e7ba665a39355a2946846571f955e20ac1bac4a",
+  "scope": "Packing measurement only; depacker roundtrip and release layout not yet qualified",
+  "resources": [
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t04-s02.prg",
+      "source_sha256": "f844400aa618728feac33fd15366c2f855b695c4df58e0eabdbd84cc07057c9b",
+      "destination": "$a28c",
+      "payload_bytes": 5805,
+      "prg_bytes": 5807,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t04-s02.prg",
+      "packed_bytes": 3571,
+      "packed_sha256": "93241095321d36decef40f5ec1560223a5011396c629f5eb48ce21a2a3773fc6",
+      "dos_blocks": 15,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t04-s02.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t04-s02.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t09-s00.prg",
+      "source_sha256": "78a2231478ec8f867b6063a38c5db3ae9a2163d071b8c262154435ed1ae81e27",
+      "destination": "$e8c0",
+      "payload_bytes": 3008,
+      "prg_bytes": 3010,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t09-s00.prg",
+      "packed_bytes": 1486,
+      "packed_sha256": "abe930cce76bd809a0dfc355b413e0f85344d2b99167e986f9b347805885c0da",
+      "dos_blocks": 6,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t09-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t09-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t09-s17.prg",
+      "source_sha256": "4a0b555a16477ed048caccf83858c3a62fea9786e9e1c121767d07fe9c17ba5c",
+      "destination": "$6c00",
+      "payload_bytes": 21385,
+      "prg_bytes": 21387,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t09-s17.prg",
+      "packed_bytes": 11347,
+      "packed_sha256": "45a1b9305e5f007c33c2d3758ff00ad573ff4d87611e2bc06d16c37d2d5f251a",
+      "dos_blocks": 45,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t09-s17.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t09-s17.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t10-s01.prg",
+      "source_sha256": "21ff53745459b2e248af718eb92451c50f64c3f071b754609386648b185af522",
+      "destination": "$e8c0",
+      "payload_bytes": 3392,
+      "prg_bytes": 3394,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t10-s01.prg",
+      "packed_bytes": 1561,
+      "packed_sha256": "84ced57d6193f0ae2a395bda8e0c550d40715fb29f5f73f7fd7d7c0a3e4c92bb",
+      "dos_blocks": 7,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t10-s01.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t10-s01.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t11-s00.prg",
+      "source_sha256": "a1bbe0ca086ac8cf24acf5dddbff18822b381aec0f010c833b05e24f04d33863",
+      "destination": "$e8c0",
+      "payload_bytes": 5056,
+      "prg_bytes": 5058,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t11-s00.prg",
+      "packed_bytes": 2701,
+      "packed_sha256": "2a617bf4d4a1e4a0689877885087fac9a2ceb225eae3b9f0a2d2672357d9d292",
+      "dos_blocks": 11,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t11-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t11-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t12-s01.prg",
+      "source_sha256": "f9b3cc5981273813c1942b06887fd451aceb5ecce54f731afda61ffae33803a8",
+      "destination": "$e8c0",
+      "payload_bytes": 3392,
+      "prg_bytes": 3394,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t12-s01.prg",
+      "packed_bytes": 2102,
+      "packed_sha256": "7f13fad0418f44f32a18ab68cec0053c750b131b9d465f1e873d2ab3c6d191a0",
+      "dos_blocks": 9,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t12-s01.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t12-s01.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t14-s00.prg",
+      "source_sha256": "3a711e14c128675a3316ad499ae3a4e89e52d57c5da0238dc2bc4273eea6f0d9",
+      "destination": "$6800",
+      "payload_bytes": 12150,
+      "prg_bytes": 12152,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t14-s00.prg",
+      "packed_bytes": 6840,
+      "packed_sha256": "a6b7b6a43200e51662adfd9982d4cb0ba31a9d14c759e03a46b64e0339176a79",
+      "dos_blocks": 27,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t14-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t14-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t17-s00.prg",
+      "source_sha256": "0cc14167bf3251f987b6bc672f7692b720f677b93a2ec300bcdcd0f621d5665a",
+      "destination": "$6800",
+      "payload_bytes": 12028,
+      "prg_bytes": 12030,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t17-s00.prg",
+      "packed_bytes": 6938,
+      "packed_sha256": "6eded3228af2b64527cdb39037c27990690b9e727cd54697c5d0aa28bbb1faf6",
+      "dos_blocks": 28,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t17-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t17-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t19-s00.prg",
+      "source_sha256": "441dfca29adbef4d83f98f31c48aa4f56931a6380f58aaaf441469d46c8892c6",
+      "destination": "$6800",
+      "payload_bytes": 11220,
+      "prg_bytes": 11222,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t19-s00.prg",
+      "packed_bytes": 6740,
+      "packed_sha256": "4b15bd93aae8d4c7c2e37a8ea8902f8220115b3796ae0b1e900d173c5205f65e",
+      "dos_blocks": 27,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t19-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t19-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t21-s06.prg",
+      "source_sha256": "a868f0d567d3f9584aee4fcd4c1d3cd4de618f5c1b2eeb26659661c788db3f9e",
+      "destination": "$6800",
+      "payload_bytes": 11766,
+      "prg_bytes": 11768,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t21-s06.prg",
+      "packed_bytes": 6841,
+      "packed_sha256": "8a2aa8fe56661733786647e51a8b94ed4aaf7a200c45cf288bd2881749e1cd6b",
+      "dos_blocks": 27,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t21-s06.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t21-s06.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t24-s01.prg",
+      "source_sha256": "932b14a2755ec5e1098d93e1ea22cb0c30859f9c95b9dc0248f4756dd2b7bba4",
+      "destination": "$6800",
+      "payload_bytes": 11547,
+      "prg_bytes": 11549,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t24-s01.prg",
+      "packed_bytes": 6939,
+      "packed_sha256": "eb036bd9d0e74d8ead8f975e61c6d65b9c62b37ad65d8e79581492f1dbca4411",
+      "dos_blocks": 28,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t24-s01.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t24-s01.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t27-s00.prg",
+      "source_sha256": "a16d76d03a972e09adb7c323ad5041778f0553dcedbf023e1baee242c74fb41c",
+      "destination": "$e8c0",
+      "payload_bytes": 5312,
+      "prg_bytes": 5314,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t27-s00.prg",
+      "packed_bytes": 2811,
+      "packed_sha256": "9501eb0bf0a12232202973d370f2a4b34a9dc8a11e300b8e677907872a1e2710",
+      "dos_blocks": 12,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t27-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t27-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side1-all\\resource-t28-s06.prg",
+      "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+      "destination": "$0899",
+      "payload_bytes": 23655,
+      "prg_bytes": 23657,
+      "packed_path": "build\\packing-study\\side1-all\\resource-t28-s06.prg",
+      "packed_bytes": 14895,
+      "packed_sha256": "ee906b97c43c70bcbc2f8ebc031fcf30223bb9d54c4994d99a5a5f861cbe6ee4",
+      "dos_blocks": 59,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side1-all\\resource-t28-s06.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side1-all\\resource-t28-s06.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t04-s01.prg",
+      "source_sha256": "6c89455a7204b4413b669144b4a6fc48365484b43cf055f095a0459c3b8ed502",
+      "destination": "$e8c0",
+      "payload_bytes": 3072,
+      "prg_bytes": 3074,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t04-s01.prg",
+      "packed_bytes": 1081,
+      "packed_sha256": "3fedae57a0929bb02429ca22924ebd63b9f5e088fc8ffa533cb8fc0c5cab455a",
+      "dos_blocks": 5,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t04-s01.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t04-s01.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t05-s00.prg",
+      "source_sha256": "78e1bb0843f3f31db589dd4008605560006ce2478ca3e1dcb11c16e6eb038ff8",
+      "destination": "$e8c0",
+      "payload_bytes": 5824,
+      "prg_bytes": 5826,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t05-s00.prg",
+      "packed_bytes": 2968,
+      "packed_sha256": "3a7a224ee2c247ce532706cc3fed9e3ee890da2a8ab9d37f057780b58d2706ec",
+      "dos_blocks": 12,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t05-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t05-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t06-s00.prg",
+      "source_sha256": "93817e489e35db4bec3a6453bae22607e51e05ccb8b0510e9222ca5be6b3364c",
+      "destination": "$e8c0",
+      "payload_bytes": 3776,
+      "prg_bytes": 3778,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t06-s00.prg",
+      "packed_bytes": 2283,
+      "packed_sha256": "f2cbc9d0bce86a32ebe959b9a57c9b02c5b6d84d58491f98e1697a3737444b85",
+      "dos_blocks": 9,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t06-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t06-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t09-s00.prg",
+      "source_sha256": "75fae3c048b66bb1bc5bd669dc58ff631264c0ab2daa7e675e5e8d87e6fc6e15",
+      "destination": "$6800",
+      "payload_bytes": 12664,
+      "prg_bytes": 12666,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t09-s00.prg",
+      "packed_bytes": 7137,
+      "packed_sha256": "88eb90b30ac2639c7e3b4e8f09ff5f97223a340a912c2f2977e12c078654e98b",
+      "dos_blocks": 29,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t09-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t09-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t12-s06.prg",
+      "source_sha256": "4da8c81d27ec0021cb59d23bb1d0b348782c1f791abad1ce4363742ae1c458b0",
+      "destination": "$6800",
+      "payload_bytes": 12485,
+      "prg_bytes": 12487,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t12-s06.prg",
+      "packed_bytes": 7351,
+      "packed_sha256": "051255ed5cb227cf423cad042773ee355a0fa3e36c5afe14ab4729e6caedf045",
+      "dos_blocks": 29,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t12-s06.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t12-s06.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t14-s00.prg",
+      "source_sha256": "1dbbbfe36c748b69fffb727f9087c9e2e4ce292c51b22e6dd6931a44e7b66313",
+      "destination": "$6800",
+      "payload_bytes": 12033,
+      "prg_bytes": 12035,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t14-s00.prg",
+      "packed_bytes": 6651,
+      "packed_sha256": "8d6366c68300f71f4e95a1498279eb7d0feccaf6f078d60882e5e23e79db5a06",
+      "dos_blocks": 27,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t14-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t14-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t17-s00.prg",
+      "source_sha256": "7b46a67e7ecf8b8611c0ba214c2ec461fe2fac4f4f0bb64a006e69dc234d7799",
+      "destination": "$6800",
+      "payload_bytes": 12456,
+      "prg_bytes": 12458,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t17-s00.prg",
+      "packed_bytes": 7123,
+      "packed_sha256": "51ad84335cfb348e380e979e22e7b4d957f4afe2273e42ef2497daee9bccb9f2",
+      "dos_blocks": 29,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t17-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t17-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t17-s12.prg",
+      "source_sha256": "0654daea98459a8d7b580dc094004e26ae7251eb603e1de194ed6153f687f3ec",
+      "destination": "$73f9",
+      "payload_bytes": 18676,
+      "prg_bytes": 18678,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t17-s12.prg",
+      "packed_bytes": 7753,
+      "packed_sha256": "b7bfcea731045315dbc01725af8baa0867770bb1753b77e92d22a80f3dd1b6b5",
+      "dos_blocks": 31,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t17-s12.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t17-s12.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t19-s00.prg",
+      "source_sha256": "9dc135b43ce0e5304bfd57ddb0af75b3e220a4dd3a7b67ea965b9a3921bd1689",
+      "destination": "$6800",
+      "payload_bytes": 12800,
+      "prg_bytes": 12802,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t19-s00.prg",
+      "packed_bytes": 7280,
+      "packed_sha256": "28e3cb2bfa4fbb859b57b4b2941d8c0335f201f623fe92ce367143dd88179c91",
+      "dos_blocks": 29,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t19-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t19-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t22-s00.prg",
+      "source_sha256": "d561ec1398f536322d6ad72353ffe018b8c490a80da8e3de25a95bab37da57d4",
+      "destination": "$6800",
+      "payload_bytes": 12510,
+      "prg_bytes": 12512,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t22-s00.prg",
+      "packed_bytes": 6966,
+      "packed_sha256": "1cfa0d4451c8eb9ae4b092dfb072fa3243aa1edfbc49bb3e1fb599abc70f6afe",
+      "dos_blocks": 28,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t22-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t22-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t25-s00.prg",
+      "source_sha256": "7acc06326630a2aba5251b3db7e2200dd6058fe5b3cd14afd4d9cfe02f9472d7",
+      "destination": "$6800",
+      "payload_bytes": 12792,
+      "prg_bytes": 12794,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t25-s00.prg",
+      "packed_bytes": 6919,
+      "packed_sha256": "34d746369fa5fd3c5c61360b6b2a620134487ea60e041ed3bd937e1f25d50852",
+      "dos_blocks": 28,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t25-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t25-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t28-s00.prg",
+      "source_sha256": "1596f7b2d49799679009a6140faf1312f7034300e7ab26d6a22ae65787c39ac6",
+      "destination": "$e8c0",
+      "payload_bytes": 5312,
+      "prg_bytes": 5314,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t28-s00.prg",
+      "packed_bytes": 2194,
+      "packed_sha256": "aa41cefbdcfe4cb177edc3e79fef387bb46dd8e91c972e7bce7adf597775c852",
+      "dos_blocks": 9,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t28-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t28-s00.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t29-s04.prg",
+      "source_sha256": "a2f2b5eb0144f6bb28173fa7c8f46fed2435ed78fa3162429ce31d28b144bf79",
+      "destination": "$e8c0",
+      "payload_bytes": 4608,
+      "prg_bytes": 4610,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t29-s04.prg",
+      "packed_bytes": 2282,
+      "packed_sha256": "011b8132b86863797a212b5b9ec967e79ff231dad80d2a2d561aa1997c1e717d",
+      "dos_blocks": 9,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t29-s04.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t29-s04.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t30-s01.prg",
+      "source_sha256": "562c8d7bc989356fc63a9390646335e2463a0dab9ad368ed5108670418e0779c",
+      "destination": "$e8c0",
+      "payload_bytes": 5951,
+      "prg_bytes": 5953,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t30-s01.prg",
+      "packed_bytes": 2477,
+      "packed_sha256": "7f683b2afea3872572fa6926699d6400ec5921d570af7f7f9b5bfaf115b9a5ab",
+      "dos_blocks": 10,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t30-s01.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t30-s01.prg"
+      ]
+    },
+    {
+      "source": "analysis\\resource-extraction\\side2-all\\resource-t32-s00.prg",
+      "source_sha256": "cbe44a3b37ec96236d3f1b09bd0867a2370cdd67c23de38361ca6404b989b3b3",
+      "destination": "$e500",
+      "payload_bytes": 6911,
+      "prg_bytes": 6913,
+      "packed_path": "build\\packing-study\\side2-all\\resource-t32-s00.prg",
+      "packed_bytes": 3235,
+      "packed_sha256": "dddf7b8907dc73a77f37e69563698d52590d2d01b669ebf0e58e05100b08c51b",
+      "dos_blocks": 13,
+      "command": [
+        "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe",
+        "--no-inplace",
+        "-o",
+        "C:\\C64\\Source\\Crack_Katakis\\build\\packing-study\\side2-all\\resource-t32-s00.prg",
+        "C:\\C64\\Source\\Crack_Katakis\\analysis\\resource-extraction\\side2-all\\resource-t32-s00.prg"
+      ]
+    }
+  ],
+  "total_original_payload_bytes": 271586,
+  "total_packed_bytes": 148472,
+  "packed_resource_dos_blocks": 598,
+  "normal_35_track_file_budget": 664,
+  "blocks_left_before_boot_loader_menu_save": 66,
+  "executable_release": false,
+  "depacker_roundtrip_verified": false
+}

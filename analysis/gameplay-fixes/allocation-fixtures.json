@@ -1,0 +1,11 @@
+{
+  "default_patches": 6,
+  "explicit_speed_patches": 10,
+  "optional_by_default": true,
+  "rejected_invalid_allocations": [
+    "Speed marker and setter allocations must be supplied together",
+    "Speed marker and setter allocations must be supplied together",
+    "Speed helper overlaps another gameplay patch",
+    "Gameplay patches overlap"
+  ]
+}

@@ -1,0 +1,150 @@
+9270  20e392   JSR $92e3
+9273  9016     BCC $928b
+9275  203393   JSR $9333
+9278  9011     BCC $928b
+927a  20de92   JSR $92de
+927d  a200     LDX #$00
+927f  bd8c92   LDA $928c,X
+9282  9d0001   STA $0100,X
+9285  e8       INX
+9286  10f7     BPL $927f
+9288  4c0001   JMP $0100
+928b  60       RTS
+928c  78       SEI
+928d  a92f     LDA #$2f
+928f  8500     STA $00
+9291  a934     LDA #$34
+9293  8501     STA $01
+9295  a200     LDX #$00
+9297  8a       TXA
+9298  9d0002   STA $0200,X
+929b  9d0003   STA $0300,X
+929e  9d0004   STA $0400,X
+92a1  9d0005   STA $0500,X
+92a4  e8       INX
+92a5  d0f1     BNE $9298
+92a7  ae1701   LDX $0117
+92aa  e8       INX
+92ab  8e0e01   STX $010e
+92ae  e8       INX
+92af  8e1101   STX $0111
+92b2  e8       INX
+92b3  8e1401   STX $0114
+92b6  e8       INX
+92b7  8e1701   STX $0117
+92ba  e8       INX
+92bb  e002     CPX #$02
+92bd  f00d     BEQ $92cc
+92bf  d0d4     BNE $9295
+92c1  a200     LDX #$00
+92c3  9d00fe   STA $fe00,X
+92c6  9d00ff   STA $ff00,X
+92c9  e8       INX
+92ca  d0f7     BNE $92c3
+92cc  a937     LDA #$37
+92ce  8501     STA $01
+92d0  6cfcff   JMP ($fffc)
+92d3  22       ???
+92d4  202057   JSR $5720
+92d7  2d4d04   AND $044d
+92da  44       ???
+92db  452d     EOR $2d
+92dd  4da918   EOR $18a9
+92e0  4ce592   JMP $92e5
+92e3  a938     LDA #$38
+92e5  8db393   STA $93b3
+92e8  a000     LDY #$00
+92ea  a904     LDA #$04
+92ec  8cd592   STY $92d5
+92ef  8dd492   STA $92d4
+92f2  a9b3     LDA #$b3
+92f4  a093     LDY #$93
+92f6  85ae     STA $ae
+92f8  84af     STY $af
+92fa  a000     LDY #$00
+92fc  a96f     LDA #$6f
+92fe  207293   JSR $9372
+9301  a206     LDX #$06
+9303  bdd292   LDA $92d2,X
+9306  20a8ff   JSR $ffa8
+9309  ca       DEX
+930a  d0f7     BNE $9303
+930c  b1ae     LDA ($ae),Y
+930e  20a8ff   JSR $ffa8
+9311  c8       INY
+9312  d002     BNE $9316
+9314  e6af     INC $af
+9316  eed592   INC $92d5
+9319  d003     BNE $931e
+931b  eed492   INC $92d4
+931e  add492   LDA $92d4
+9321  c905     CMP #$05
+9323  f00b     BEQ $9330
+9325  e8       INX
+9326  e022     CPX #$22
+9328  d0e2     BNE $930c
+932a  20feed   JSR $edfe
+932d  4cfc92   JMP $92fc
+9330  20feed   JSR $edfe
+9333  a96f     LDA #$6f
+9335  207293   JSR $9372
+9338  a004     LDY #$04
+933a  b9d992   LDA $92d9,Y
+933d  20a8ff   JSR $ffa8
+9340  88       DEY
+9341  10f7     BPL $933a
+9343  20feed   JSR $edfe
+9346  adb393   LDA $93b3
+9349  c918     CMP #$18
+934b  f01f     BEQ $936c
+934d  78       SEI
+934e  a900     LDA #$00
+9350  208193   JSR $9381
+9353  c901     CMP #$01
+9355  d010     BNE $9367
+9357  a901     LDA #$01
+9359  208193   JSR $9381
+935c  c922     CMP #$22
+935e  900c     BCC $936c
+9360  c92d     CMP #$2d
+9362  b008     BCS $936c
+9364  58       CLI
+9365  18       CLC
+9366  60       RTS
+9367  a901     LDA #$01
+9369  208193   JSR $9381
+936c  58       CLI
+936d  38       SEC
+936e  60       RTS
+936f  58       CLI
+9370  38       SEC
+9371  60       RTS
+9372  48       PHA
+9373  a908     LDA #$08
+9375  200ced   JSR $ed0c
+9378  68       PLA
+9379  4cb9ed   JMP $edb9
+937c  a908     LDA #$08
+937e  4c09ed   JMP $ed09
+9381  48       PHA
+9382  a96f     LDA #$6f
+9384  207293   JSR $9372
+9387  a94d     LDA #$4d
+9389  20a8ff   JSR $ffa8
+938c  a92d     LDA #$2d
+938e  20a8ff   JSR $ffa8
+9391  a952     LDA #$52
+9393  20a8ff   JSR $ffa8
+9396  68       PLA
+9397  20a8ff   JSR $ffa8
+939a  a906     LDA #$06
+939c  20a8ff   JSR $ffa8
+939f  20aeff   JSR $ffae
+93a2  207c93   JSR $937c
+93a5  a96f     LDA #$6f
+93a7  2096ff   JSR $ff96
+93aa  20a5ff   JSR $ffa5
+93ad  48       PHA
+93ae  20abff   JSR $ffab
+93b1  68       PLA
+93b2  60       RTS

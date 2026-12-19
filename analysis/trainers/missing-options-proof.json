@@ -1,0 +1,3411 @@
+{
+  "status": "CPU fixtures passed",
+  "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "qualified_base_sha256": "fbfca399c70415d3601132b9831732924d26179b2c449af54f1ca38662555ff6",
+  "options": {
+    "schema_version": 1,
+    "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+    "phase": "disposable frontend; apply only when master and corresponding option bit are on",
+    "proposed_flags": {
+      "address": 26107,
+      "always_start_satellite_mask": 1,
+      "one_hit_bosses_mask": 2
+    },
+    "satellite_patches": [
+      {
+        "role": "game-core-low",
+        "address": 5478,
+        "original_hex": "a9008529852a8d00d08531853285338534",
+        "before_hex": "a9008529852a8d00d08531853285338534",
+        "after_hex": "a90085318534a90185332061354c3d15ea",
+        "bytes": 17,
+        "reason": "At the ordinary no-pod respawn fallback, reset the original fallback direction scratch/pod-flight latch, grant original base satellite type1, rebuild its original cache, and continue original attached-pod setup. Existing legitimate restored pod types keep their ordinary path; Keep and Maximum Gear compose without overlap."
+      }
+    ],
+    "one_hit_boss_patches": [
+      {
+        "role": "game-core-low",
+        "address": 23730,
+        "original_hex": "38ad98",
+        "before_hex": "38ad98",
+        "after_hex": "4cc35c",
+        "bytes": 3,
+        "reason": "After original collision and weak-row guards accept a normal player shot, use the original boss-defeat request rather than subtracting HP."
+      },
+      {
+        "role": "game-core-low",
+        "address": 23819,
+        "original_hex": "ad7949",
+        "before_hex": "ad7949",
+        "after_hex": "4c285d",
+        "bytes": 3,
+        "reason": "After original power-shot collision and weak-row guards, request the original boss defeat."
+      },
+      {
+        "role": "game-core-low",
+        "address": 23867,
+        "original_hex": "38ad98",
+        "before_hex": "38ad98",
+        "after_hex": "4c4b5d",
+        "bytes": 3,
+        "reason": "After original missile collision and weak-row guards, request the original boss defeat; retain its preceding missile-impact effect."
+      }
+    ],
+    "extra_resident_bytes": 0,
+    "extra_resident_state_bytes": 0,
+    "semantics": {
+      "satellite": "Base original type1 at every otherwise empty spawn. Ordinary retained pods still restore; Keep preserves collected types when selected, Maximum Gear remains dominant. Other gear/speed/missile/shield defaults are unchanged.",
+      "bosses": "One actual player projectile contact accepted by the original damage/weak-row logic requests the original defeat. No hit, invulnerable/wrong row, empty space and scenery do not trigger it. F3 immediate defeat remains a separate hotkey."
+    },
+    "precedence": "No byte overlap with Keep or Maximum Gear. Maximum Gear bypasses the fallback entirely and selects type4; Keep selects whether stronger collected pods survive death.",
+    "status": "Original-derived; see analysis/trainers/missing-options-proof.json and MISSING-OPTIONS.md for qualification"
+  },
+  "gates": {
+    "cases": 8,
+    "failures": 0,
+    "master_off_entire_ram_unchanged": true
+  },
+  "satellite_original_first_pickup": {
+    "original_first_pickup_type": 1,
+    "first_pickup_presence": 128,
+    "original_cache_exact": true
+  },
+  "satellite": {
+    "cases": 3360,
+    "failures": 0,
+    "base_fallback_cases": 912,
+    "existing_restore_or_max_cases": 2448,
+    "original_valid_pod_oracle_ram_exact_except_unused_stack_residue": true,
+    "other_upgrades_unchanged": true,
+    "level01_examples": [
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 0,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 1,
+        "player": 1,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "swap",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": false,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 2
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": true,
+        "pod_after": 1
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": false,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 0,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 1,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 2,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 3,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "new-game",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "own-death",
+        "fallback": false,
+        "pod_after": 4
+      },
+      {
+        "mode": 128,
+        "player": 0,
+        "keep": true,
+        "max": true,
+        "pod_before": 4,
+        "phase": "level",
+        "fallback": false,
+        "pod_after": 4
+      }
+    ]
+  },
+  "bosses": {
+    "cases": 816,
+    "failures": 0,
+    "all12_levels": true,
+    "descriptor_count": 17,
+    "accepted_hit_defeats": 96,
+    "nonkills": 720,
+    "all_source_hp_and_weak_rows_read_via_original_initializer": true,
+    "no_contact_wrong_row_and_nonprojectile_do_not_kill": true,
+    "original_defeat_initialization_reached": true,
+    "rows": [
+      {
+        "level": "level01-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 2,
+        "hp": 150,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level01-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 2,
+        "hp": 150,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level01-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 2,
+        "hp": 150,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level02-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 3,
+        "hp": 211,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level02-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 3,
+        "hp": 211,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level02-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 3,
+        "hp": 211,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level03-main",
+        "descriptor": 0,
+        "rows": 9,
+        "weak_row": 5,
+        "hp": 356,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level03-main",
+        "descriptor": 0,
+        "rows": 9,
+        "weak_row": 5,
+        "hp": 356,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level03-main",
+        "descriptor": 0,
+        "rows": 9,
+        "weak_row": 5,
+        "hp": 356,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level04-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 6,
+        "hp": 256,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level04-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 6,
+        "hp": 256,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level04-main",
+        "descriptor": 0,
+        "rows": 13,
+        "weak_row": 6,
+        "hp": 256,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level05-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 4,
+        "hp": 467,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level05-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 4,
+        "hp": 467,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level05-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 4,
+        "hp": 467,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 211,
+        "hp": 54227,
+        "weapon": "normal",
+        "accepted_hit": false,
+        "defeat_requested": false
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 211,
+        "hp": 54227,
+        "weapon": "power",
+        "accepted_hit": false,
+        "defeat_requested": false
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 211,
+        "hp": 54227,
+        "weapon": "missile",
+        "accepted_hit": false,
+        "defeat_requested": false
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 1,
+        "rows": 13,
+        "weak_row": 10,
+        "hp": 1536,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 1,
+        "rows": 13,
+        "weak_row": 10,
+        "hp": 1536,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 1,
+        "rows": 13,
+        "weak_row": 10,
+        "hp": 1536,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 2,
+        "rows": 10,
+        "weak_row": 5,
+        "hp": 400,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 2,
+        "rows": 10,
+        "weak_row": 5,
+        "hp": 400,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level06-main",
+        "descriptor": 2,
+        "rows": 10,
+        "weak_row": 5,
+        "hp": 400,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level07-main",
+        "descriptor": 0,
+        "rows": 11,
+        "weak_row": 4,
+        "hp": 723,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level07-main",
+        "descriptor": 0,
+        "rows": 11,
+        "weak_row": 4,
+        "hp": 723,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level07-main",
+        "descriptor": 0,
+        "rows": 11,
+        "weak_row": 4,
+        "hp": 723,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level08-main",
+        "descriptor": 0,
+        "rows": 15,
+        "weak_row": 8,
+        "hp": 692,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level08-main",
+        "descriptor": 0,
+        "rows": 15,
+        "weak_row": 8,
+        "hp": 692,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level08-main",
+        "descriptor": 0,
+        "rows": 15,
+        "weak_row": 8,
+        "hp": 692,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level08-main",
+        "descriptor": 1,
+        "rows": 8,
+        "weak_row": 4,
+        "hp": 582,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level08-main",
+        "descriptor": 1,
+        "rows": 8,
+        "weak_row": 4,
+        "hp": 582,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level08-main",
+        "descriptor": 1,
+        "rows": 8,
+        "weak_row": 4,
+        "hp": 582,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level09-main",
+        "descriptor": 0,
+        "rows": 7,
+        "weak_row": 4,
+        "hp": 562,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level09-main",
+        "descriptor": 0,
+        "rows": 7,
+        "weak_row": 4,
+        "hp": 562,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level09-main",
+        "descriptor": 0,
+        "rows": 7,
+        "weak_row": 4,
+        "hp": 562,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level09-main",
+        "descriptor": 1,
+        "rows": 7,
+        "weak_row": 3,
+        "hp": 355,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level09-main",
+        "descriptor": 1,
+        "rows": 7,
+        "weak_row": 3,
+        "hp": 355,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level09-main",
+        "descriptor": 1,
+        "rows": 7,
+        "weak_row": 3,
+        "hp": 355,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level10-main",
+        "descriptor": 0,
+        "rows": 7,
+        "weak_row": 3,
+        "hp": 306,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level10-main",
+        "descriptor": 0,
+        "rows": 7,
+        "weak_row": 3,
+        "hp": 306,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level10-main",
+        "descriptor": 0,
+        "rows": 7,
+        "weak_row": 3,
+        "hp": 306,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level10-main",
+        "descriptor": 1,
+        "rows": 18,
+        "weak_row": 2,
+        "hp": 1024,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level10-main",
+        "descriptor": 1,
+        "rows": 18,
+        "weak_row": 2,
+        "hp": 1024,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level10-main",
+        "descriptor": 1,
+        "rows": 18,
+        "weak_row": 2,
+        "hp": 1024,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level11-main",
+        "descriptor": 0,
+        "rows": 10,
+        "weak_row": 5,
+        "hp": 1024,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level11-main",
+        "descriptor": 0,
+        "rows": 10,
+        "weak_row": 5,
+        "hp": 1024,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level11-main",
+        "descriptor": 0,
+        "rows": 10,
+        "weak_row": 5,
+        "hp": 1024,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level12-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 6,
+        "hp": 1536,
+        "weapon": "normal",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level12-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 6,
+        "hp": 1536,
+        "weapon": "power",
+        "accepted_hit": true,
+        "defeat_requested": true
+      },
+      {
+        "level": "level12-main",
+        "descriptor": 0,
+        "rows": 18,
+        "weak_row": 6,
+        "hp": 1536,
+        "weapon": "missile",
+        "accepted_hit": true,
+        "defeat_requested": true
+      }
+    ]
+  },
+  "original_files_unchanged": true,
+  "limits": [
+    "Stopped CPU state/routine fixtures; physical hardware and integrated native gameplay remain separate gates.",
+    "The boss option retains original weak-row/invulnerable-body rules; it requires an accepted projectile hit."
+  ]
+}

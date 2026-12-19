@@ -1,0 +1,110 @@
+{
+  "status": "pass",
+  "scope": "Native original-sequence routine fixture from retained input-driven v0.2 states; one declared opcode-operand edit, no PC/register fixtures; not native Krill integration.",
+  "cases": [
+    {
+      "role": "game-core-high",
+      "snapshot": "analysis\\native\\v02-mode-final-ar6-save-01\\game-entry.vsf",
+      "snapshot_sha256": "a31b222fbe46e82e0928774d6f435ad1456a6a3e82e0ad8debc94a2f5f5561ca",
+      "original_and_patch": [
+        {
+          "patched": false,
+          "write_A": 192,
+          "registers": {
+            "PC": 27723,
+            "A": 52,
+            "X": 0,
+            "Y": 0,
+            "SP": 253,
+            "00": 47,
+            "01": 54,
+            "FL": 53,
+            "LIN": 226,
+            "CYC": 54
+          },
+          "cia2_dd00_read": 192,
+          "cia2_ddra": 63,
+          "ram_sha256": "16f329c6e1ce71f47f185338b1b669f9d771f5a45018a03253a9b7169f111484"
+        },
+        {
+          "patched": true,
+          "write_A": 0,
+          "registers": {
+            "PC": 27723,
+            "A": 52,
+            "X": 0,
+            "Y": 0,
+            "SP": 253,
+            "00": 47,
+            "01": 54,
+            "FL": 53,
+            "LIN": 226,
+            "CYC": 54
+          },
+          "cia2_dd00_read": 192,
+          "cia2_ddra": 63,
+          "ram_sha256": "db454b88f5dad53aee6f60dbda879264392f49faedeef434087c5d907929ba8e"
+        }
+      ],
+      "after_continuation_CPU_state_and_raster_identical": true,
+      "canonical_written_value": 0,
+      "original_snapshot_unchanged": true
+    },
+    {
+      "role": "game-core-low",
+      "snapshot": "analysis\\native\\v02-mode-final-ar6-save-01\\level01-loaded.vsf",
+      "snapshot_sha256": "6bbf31be34b143bd63607d9574a90f8c89ca95328e5473d7fa0120d11edceacd",
+      "original_and_patch": [
+        {
+          "patched": false,
+          "write_A": 192,
+          "registers": {
+            "PC": 5231,
+            "A": 48,
+            "X": 0,
+            "Y": 0,
+            "SP": 253,
+            "00": 47,
+            "01": 54,
+            "FL": 52,
+            "LIN": 297,
+            "CYC": 34
+          },
+          "cia2_dd00_read": 192,
+          "cia2_ddra": 63,
+          "ram_sha256": "3512d481ffb4f541be2fd7f9ef946afb5f648d820a423b62959e12786e03eac6"
+        },
+        {
+          "patched": true,
+          "write_A": 0,
+          "registers": {
+            "PC": 5231,
+            "A": 48,
+            "X": 0,
+            "Y": 0,
+            "SP": 253,
+            "00": 47,
+            "01": 54,
+            "FL": 52,
+            "LIN": 297,
+            "CYC": 34
+          },
+          "cia2_dd00_read": 192,
+          "cia2_ddra": 63,
+          "ram_sha256": "54b110dabba33fd659eb714880570aa5bb4bf740a1281a40da688c52d2d346b7"
+        }
+      ],
+      "after_continuation_CPU_state_and_raster_identical": true,
+      "canonical_written_value": 0,
+      "original_snapshot_unchanged": true
+    }
+  ],
+  "closure": {
+    "owned_pid": 40660,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source_sha256": "ef77bf0b4d14a34a310fe4654d23cf3ede58459b205cb9f8cbab2edb8c14a99f",
+  "phase": "disposable frontend; apply only when master and corresponding option bit are on",
+  "proposed_flags": {
+    "address": 26107,
+    "always_start_satellite_mask": 1,
+    "one_hit_bosses_mask": 2
+  },
+  "satellite_patches": [
+    {
+      "role": "game-core-low",
+      "address": 5478,
+      "original_hex": "a9008529852a8d00d08531853285338534",
+      "before_hex": "a9008529852a8d00d08531853285338534",
+      "after_hex": "a90085318534a90185332061354c3d15ea",
+      "bytes": 17,
+      "reason": "At the ordinary no-pod respawn fallback, reset the original fallback direction scratch/pod-flight latch, grant original base satellite type1, rebuild its original cache, and continue original attached-pod setup. Existing legitimate restored pod types keep their ordinary path; Keep and Maximum Gear compose without overlap."
+    }
+  ],
+  "one_hit_boss_patches": [
+    {
+      "role": "game-core-low",
+      "address": 23730,
+      "original_hex": "38ad98",
+      "before_hex": "38ad98",
+      "after_hex": "4cc35c",
+      "bytes": 3,
+      "reason": "After original collision and weak-row guards accept a normal player shot, use the original boss-defeat request rather than subtracting HP."
+    },
+    {
+      "role": "game-core-low",
+      "address": 23819,
+      "original_hex": "ad7949",
+      "before_hex": "ad7949",
+      "after_hex": "4c285d",
+      "bytes": 3,
+      "reason": "After original power-shot collision and weak-row guards, request the original boss defeat."
+    },
+    {
+      "role": "game-core-low",
+      "address": 23867,
+      "original_hex": "38ad98",
+      "before_hex": "38ad98",
+      "after_hex": "4c4b5d",
+      "bytes": 3,
+      "reason": "After original missile collision and weak-row guards, request the original boss defeat; retain its preceding missile-impact effect."
+    }
+  ],
+  "extra_resident_bytes": 0,
+  "extra_resident_state_bytes": 0,
+  "semantics": {
+    "satellite": "Base original type1 at every otherwise empty spawn. Ordinary retained pods still restore; Keep preserves collected types when selected, Maximum Gear remains dominant. Other gear/speed/missile/shield defaults are unchanged.",
+    "bosses": "One actual player projectile contact accepted by the original damage/weak-row logic requests the original defeat. No hit, invulnerable/wrong row, empty space and scenery do not trigger it. F3 immediate defeat remains a separate hotkey."
+  },
+  "precedence": "No byte overlap with Keep or Maximum Gear. Maximum Gear bypasses the fallback entirely and selects type4; Keep selects whether stronger collected pods survive death.",
+  "status": "Original-derived; see analysis/trainers/missing-options-proof.json and MISSING-OPTIONS.md for qualification"
+}

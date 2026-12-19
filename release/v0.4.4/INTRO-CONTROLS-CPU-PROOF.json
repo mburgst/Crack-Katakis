@@ -1,0 +1,575 @@
+{
+  "status": "pass",
+  "scope": "CPU proof of the emitted original-derived intro input helper.\n\nThis does not emulate raster IRQ timing or replace native intro qualification.\n",
+  "original_intro_sha256": "f844400aa618728feac33fd15366c2f855b695c4df58e0eabdbd84cc07057c9b",
+  "accepted_v04_intro_sha256": "47fe71b1cdd0b47e125ed83cd321f85a8d09716ee4cb7586cc15ec8526eca866",
+  "patched_intro_sha256": "c4f9363acef30bfe39c90619ec4cfba8828d2169712ff911e88f60c2780868f7",
+  "helper_sha256": "7ea7ed7a742b5c799506fca889adcf3870af89f7cd2bde14e751ea921ba54b2f",
+  "cpu_cases": 65699,
+  "exhaustive_pin_pairs": 65536,
+  "flag_combinations": 16,
+  "poll_cycles": [
+    28,
+    29
+  ],
+  "all_X_Y_SP_and_C_I_D_V_preserved": true,
+  "no_CIA_VIC_SID_or_ZP_writes": true,
+  "single_keys": [
+    {
+      "row": 0,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "exit": true
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "exit": false
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "exit": false
+    }
+  ],
+  "joystick_directions": [
+    {
+      "port": 1,
+      "mask": 0,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 1,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 2,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 3,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 4,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 5,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 6,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 7,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 8,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 9,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 10,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 11,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 12,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 13,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 14,
+      "exit": false
+    },
+    {
+      "port": 1,
+      "mask": 15,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 0,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 1,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 2,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 3,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 4,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 5,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 6,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 7,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 8,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 9,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 10,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 11,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 12,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 13,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 14,
+      "exit": false
+    },
+    {
+      "port": 2,
+      "mask": 15,
+      "exit": false
+    }
+  ],
+  "physical_scope": "Single keyboard keys and bare joystick direction combinations use canonical CIA state; arbitrary simultaneous switch-network ghost combinations are hardware behavior",
+  "patch_recipe": {
+    "schema_version": 1,
+    "source_sha256": "f844400aa618728feac33fd15366c2f855b695c4df58e0eabdbd84cc07057c9b",
+    "input_intro_sha256": "47fe71b1cdd0b47e125ed83cd321f85a8d09716ee4cb7586cc15ec8526eca866",
+    "patches": [
+      {
+        "role": "intro",
+        "address": 41698,
+        "bytes": 9,
+        "before_hex": "000000000000000000",
+        "after_hex": "ad00dc2d01dc291060",
+        "original_before_hex": "58a2fb9aaea203e886",
+        "reason": "Presentation-only input helper in the removed original loader: read PA4/PB4 without changing CIA latches, DDRs, interrupt state, X or Y."
+      },
+      {
+        "role": "intro",
+        "address": 45769,
+        "bytes": 5,
+        "before_hex": "ad01dc2910",
+        "after_hex": "20e2a2eaea",
+        "original_before_hex": "ad01dc2910",
+        "reason": "Keep the original PB4/Space/port1 exit and add port2 PA4; preserve the original BNE poll and raster-aligned cleanup addresses."
+      }
+    ],
+    "source_base": 41612,
+    "source_poll": 45769,
+    "runtime_poll": 51066,
+    "helper_address": 41698,
+    "helper_end_exclusive": 41707,
+    "helper_return_address": 41706,
+    "poll_after_jsr": 51069,
+    "original_branch": 51071,
+    "original_exit": 51073,
+    "helper_assembly": [
+      "LDA $DC00",
+      "AND $DC01",
+      "AND #$10",
+      "RTS"
+    ],
+    "helper_return": {
+      "no_exit": 16,
+      "exit": 0,
+      "condition": "Z=1 for Space or either fire"
+    },
+    "preserved": [
+      "X",
+      "Y",
+      "C",
+      "V",
+      "D",
+      "I",
+      "CIA1 PRA/PRB/DDRA/DDRB",
+      "all CIA timers/ICRs",
+      "VIC",
+      "SID"
+    ],
+    "extra_memory_bytes": 0,
+    "helper_bytes": 9,
+    "changed_poll_bytes": 5,
+    "poll_extra_cycles": 20,
+    "cia_handoff": {
+      "pra": 127,
+      "prb": 0,
+      "ddra": 255,
+      "ddrb": 0,
+      "meaning": "Existing keyboard row7 selection makes Space share PB4 with original port1 fire; PA4 stays high unless port2 fire is grounded"
+    },
+    "limitation": "Normal C64 keyboard/joystick electrical matrix ghost combinations remain hardware behavior; no claim of arbitrary simultaneous-key ghost suppression",
+    "references": [
+      "https://bitsavers.org/components/mosTechnology/_dataBooks/1982_MOS_Technology_Data_Catalog.pdf",
+      "Authenticated original copy/poll bytes and five native v0.4 CIA1 snapshot module observations"
+    ]
+  }
+}

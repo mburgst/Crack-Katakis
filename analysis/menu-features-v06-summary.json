@@ -1,0 +1,166 @@
+{
+  "scope": "Final v06 native menu, original score records, write/readback and original ending return qualification",
+  "disk_sha256": "6032f8aa3e85ef64d374baf609929e80d10bfd6faccde1e088e98031468d7ba8",
+  "harness": "tools/qualify_menu_features.py",
+  "harness_sha256": "075b20467b7a9e911139d74a33536d62d656f67fcc9c30b9ac4dd0ced92f89a0",
+  "cases": [
+    {
+      "folder": "analysis\\native\\v06-menu-reset-device8-01",
+      "scenario": "reset",
+      "machine": "pal",
+      "device": 8,
+      "passive": null,
+      "valid_score_file_seeded": true,
+      "write_protected": false,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "745bf1581ba16859311ffd50095c58706220c6381346ededc912fb4fadf3c896",
+      "process_closed": true
+    },
+    {
+      "folder": "analysis\\native\\v06-menu-reset-device9-passive8-01",
+      "scenario": "reset",
+      "machine": "pal",
+      "device": 9,
+      "passive": 8,
+      "valid_score_file_seeded": true,
+      "write_protected": false,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "8b63c5b789420fa58e6807c8b0d130b8995720c79bdd95c196931aeb4350ddc3",
+      "process_closed": true
+    },
+    {
+      "folder": "analysis\\native\\v06-menu-reset-protected-device8-01",
+      "scenario": "reset-protected",
+      "machine": "pal",
+      "device": 8,
+      "passive": null,
+      "valid_score_file_seeded": true,
+      "write_protected": true,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "657af1359af639ce9a9a56d684e7dbf141a90da57fc9e76123ca37d121de6c7a",
+      "process_closed": true
+    },
+    {
+      "folder": "analysis\\native\\v06-menu-reset-protected-device9-passive8-01",
+      "scenario": "reset-protected",
+      "machine": "pal",
+      "device": 9,
+      "passive": 8,
+      "valid_score_file_seeded": true,
+      "write_protected": true,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "reset_result_and_score_ram_correct": true,
+        "native_save_and_readback_returned_to_ui": true,
+        "expected_reset_status_message_visible": true,
+        "reset_result_acknowledgement_returns_to_menu": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "5d1b6206b0f227ca0d48be77e8e3218dd065c9f6dd3407d57cc87c93c3245c94",
+      "process_closed": true
+    },
+    {
+      "folder": "analysis\\native\\v06-menu-view-ending-device8-01",
+      "scenario": "view-cancel-ending",
+      "machine": "pal",
+      "device": 8,
+      "passive": null,
+      "valid_score_file_seeded": false,
+      "write_protected": false,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "show_all_ten_original_records_exact": true,
+        "cancel_preserves_score_ram_and_entire_disk": true,
+        "preview_ending_resource_byte_exact": true,
+        "ending_original_fire_reloads_menu_and_preserves_options": true,
+        "restart_master_off_restores_untrained_code_and_clears_option_flags": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "567ea52dc1f7ffd8e0217f59acd9239834c59c588b7211cadb9e855f3fc1f2e2",
+      "process_closed": true
+    },
+    {
+      "folder": "analysis\\native\\v06-menu-view-ending-device9-passive8-01",
+      "scenario": "view-cancel-ending",
+      "machine": "pal",
+      "device": 9,
+      "passive": 8,
+      "valid_score_file_seeded": false,
+      "write_protected": false,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "show_all_ten_original_records_exact": true,
+        "cancel_preserves_score_ram_and_entire_disk": true,
+        "preview_ending_resource_byte_exact": true,
+        "ending_original_fire_reloads_menu_and_preserves_options": true,
+        "restart_master_off_restores_untrained_code_and_clears_option_flags": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "0e011d9345efd2c770625a8d29660f4156d0358b88543639e89b641ac551d374",
+      "process_closed": true
+    },
+    {
+      "folder": "analysis\\native\\v06-menu-view-ending-ntsc-device8-01",
+      "scenario": "view-cancel-ending",
+      "machine": "ntsc",
+      "device": 8,
+      "passive": null,
+      "valid_score_file_seeded": false,
+      "write_protected": false,
+      "checks": {
+        "boot_device_and_score_payload_exact": true,
+        "show_all_ten_original_records_exact": true,
+        "cancel_preserves_score_ram_and_entire_disk": true,
+        "preview_ending_resource_byte_exact": true,
+        "ending_original_fire_reloads_menu_and_preserves_options": true,
+        "restart_master_off_restores_untrained_code_and_clears_option_flags": true,
+        "other_files_unchanged": true,
+        "disk_score_file_exact_expected": true,
+        "disk_unchanged_when_not_writing": true,
+        "process_closed": true
+      },
+      "result_sha256": "d879186374704f75fdf1ef486e51856fafac74d0c8c5d185bdfc5655b5fa58d9",
+      "process_closed": true
+    }
+  ],
+  "status": "pass"
+}

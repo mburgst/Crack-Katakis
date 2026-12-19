@@ -1,0 +1,74 @@
+{
+  "status": "pass",
+  "image_sha256": "639c3a85faa9851c24215460fc3853818d1ce4d399dc9ad1eca694abd5bc6b36",
+  "manifest_sha256": "a68cb79536eefc8a2a98853d5f07396e659a3930e91ff1c43c07704adeab7650",
+  "summary": "tests/streamline-v04-final-menus-02/SUMMARY.json",
+  "summary_sha256": "898f6bb12b477837716f66215f94d6528523a0ab167cfafbb60db3b18654d8fe",
+  "native_cases": 10,
+  "total_checks": 144,
+  "all_native_closures_normal": true,
+  "cases": [
+    {
+      "name": "menu-view-ending-8",
+      "checks": 20,
+      "proof_sha256": "418ecf6a3edf4a7053338a0575cff9ef2974984e2c6d2726d1d27e0ac51668f5"
+    },
+    {
+      "name": "menu-mode-history-8",
+      "checks": 12,
+      "proof_sha256": "dc189b822dba73a939b8a42bbdb0325f53cef760168cb633bfef6c73ce00c0ad"
+    },
+    {
+      "name": "menu-view-ending-9-passive8",
+      "checks": 20,
+      "proof_sha256": "58f65d4d3af8919d33a93e1b396dd80de92d46ead166c9c2a8d2a5989c42f63d"
+    },
+    {
+      "name": "menu-view-ending-ntsc8",
+      "checks": 20,
+      "proof_sha256": "c31c17e56d64b0c0897a2b18560410a44fdcf5ef1a9f0d55470afdbcff371e62"
+    },
+    {
+      "name": "menu-mode-history-9-passive8",
+      "checks": 12,
+      "proof_sha256": "50f3b3fed691a4f5226fe3070541694fa1a5d2134d3ec16e859061859bdb0c92"
+    },
+    {
+      "name": "menu-reset-8",
+      "checks": 12,
+      "proof_sha256": "0b08cc2976f470fdd39ab6112eb98799f76ba0e4da877091f3f34a32c98e3b33"
+    },
+    {
+      "name": "menu-reset-protected-8",
+      "checks": 12,
+      "proof_sha256": "063f0844269830d3777c3cccf977d4791a368a90cb1926678ab68fa5ecc3e259"
+    },
+    {
+      "name": "menu-reset-9-passive8",
+      "checks": 12,
+      "proof_sha256": "c6334049d9548c29754017463a25e579a1c998ac9d1a4a6524cac51383589191"
+    },
+    {
+      "name": "menu-mode-history-ntsc8",
+      "checks": 12,
+      "proof_sha256": "9c36a6b0c4bccd96ecaf8f3d272f749c4bb0393257329c2b9c4495ddee712cb9"
+    },
+    {
+      "name": "menu-reset-protected-9-passive8",
+      "checks": 12,
+      "proof_sha256": "0b5b3ab7525acd26c86728153db6c6dbf44d16c315146042ab08ddced00655ae"
+    }
+  ],
+  "supplemental_auto_to_kernal": [
+    {
+      "path": "tests/streamline-v04-03-critical-auto-kernal8/result.json",
+      "sha256": "9900a188e118c5abc5d68d09db82653cd11eb513b2f22294cd82c86ce96806dd",
+      "checks": 12
+    },
+    {
+      "path": "tests/streamline-v04-03-critical-auto-kernal9/result.json",
+      "sha256": "044f918fcbc035fb362afece2b209841237dff9cd33c25fd617f11ac03523b33",
+      "checks": 12
+    }
+  ]
+}

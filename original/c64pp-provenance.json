@@ -1,0 +1,40 @@
+{
+  "retrieved_date": "2026-10-26",
+  "collection": "https://archive.org/details/C64_Preservation_Project_10th_Anniversary_Collection",
+  "source_claim": "Original C64 Preservation Project raw captures, 2015 anniversary collection",
+  "qualification": "acquired; NBZ expansion, sector audit and native boot still required",
+  "files": [
+    {
+      "path": "original\\c64pp\\katakis_s1[rainbow_arts_1988](r1)(!).nbz",
+      "url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Frainbow_arts_early%2Fkatakis_s1%5Brainbow_arts_1988%5D%28r1%29%28%21%29.nbz",
+      "bytes": 156242,
+      "sha256": "51de1e8bd47dc4586dfefeaa2b8e7e70c6e90a2cfc1ec79b73c6da949d9d3a47",
+      "sha1": "434e78c8ce40497e77166eae61c7aec84c040aeb",
+      "crc32": "9a42a835"
+    },
+    {
+      "path": "original\\c64pp\\katakis_s1[rainbow_arts_1988](r1)(alt).nbz",
+      "url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Frainbow_arts_early%2Fkatakis_s1%5Brainbow_arts_1988%5D%28r1%29%28alt%29.nbz",
+      "bytes": 167029,
+      "sha256": "2df0ac5b70e2fccc13e9747cf3954a87369abd560256709dc96e1ff699499f8d",
+      "sha1": "71d7e3d9ac0929a41df9f45bb808f6b274bbe447",
+      "crc32": "a13c68b6"
+    },
+    {
+      "path": "original\\c64pp\\katakis_s2[rainbow_arts_1988](r1)(!).nbz",
+      "url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Frainbow_arts_early%2Fkatakis_s2%5Brainbow_arts_1988%5D%28r1%29%28%21%29.nbz",
+      "bytes": 146257,
+      "sha256": "63c27f39e52d050be85d7e57976d83f2bb5a9d2763932649be3d91e9cc42dfca",
+      "sha1": "835802f1e91de8ccb99ebd89fa74d8835afe6c45",
+      "crc32": "09aa1db2"
+    },
+    {
+      "path": "original\\c64pp\\katakis_s2[rainbow_arts_1988](r1)(alt).nbz",
+      "url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection.zip/c64pp%2Frainbow_arts_early%2Fkatakis_s2%5Brainbow_arts_1988%5D%28r1%29%28alt%29.nbz",
+      "bytes": 156818,
+      "sha256": "412d2f39d79729249c835721951115b64d0f76e1c0e81f60700b37403b0e477d",
+      "sha1": "f524ae196400d43747b76577d3f25004d3c4acb8",
+      "crc32": "77e34df2"
+    }
+  ]
+}

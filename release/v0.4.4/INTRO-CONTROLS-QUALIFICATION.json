@@ -1,0 +1,231 @@
+{
+  "status": "pass",
+  "image": "C:\\C64\\Source\\Crack_Katakis\\build\\intro-controls-v041-01\\katakis-auto.d64",
+  "image_sha256": "bb21428d5214c927272d5277bc292e42bee4770a15cd5251bb8825b34767916d",
+  "manifest_sha256": "eda108d715a2a56effe16f4a0afb5482a4853ca5636be571011cfc89b5fad321",
+  "cases": [
+    {
+      "name": "pal8-port2",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\pal8-port2\\result.json",
+      "proof_sha256": "6d61b2f7e1dc07c6066af5f0605acd4374dbe2f803348cd2d88641edfb6f994f",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 21880,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-port1",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\pal8-port1\\result.json",
+      "proof_sha256": "45a6db5587ae29b3ee67a3663e5364f32cbbaea4244207949f12463e01471048",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 2968,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "pal8-space",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\pal8-space\\result.json",
+      "proof_sha256": "af0c051c8acdf87eb26c4ffa033420223eb2e5db7bcc15b65de6bb6ce027af5a",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 29552,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "ntsc8-space",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\ntsc8-space\\result.json",
+      "proof_sha256": "b0806ecdb395e5aaa712dbde7388893a9d6c6e35f1f61d6b8f23f12f849fb340",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 42568,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "ntsc8-port2",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\ntsc8-port2\\result.json",
+      "proof_sha256": "524f2e7de33af64812d1b3b3b153302b11296f128f1f376bbae569396bdc27c7",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 14396,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "1581-port2",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\1581-port2\\result.json",
+      "proof_sha256": "c3d4175e572960d629995f01bbf0f3b5421dd63046ce67a36c16bbf9683d87cd",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 21500,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "name": "kernal9-space",
+      "status": "pass",
+      "evidence": "C:\\C64\\Source\\Crack_Katakis\\tests\\intro-controls-v041-final\\kernal9-space\\result.json",
+      "proof_sha256": "aa5aee1908a36a00113bdd0f8601b5dd0b0e53429cf25b7882c5faf06488eb6d",
+      "checks": {
+        "actual_show_intro_boot": true,
+        "minimal_intro_helper_reads_cia_without_writes": true,
+        "neutral_nonspace_and_directions_do_not_exit": true,
+        "released_negative_inputs_restore_cia_state": true,
+        "original_intro_irq_remains_active": true,
+        "original_intro_vic_updates_remain_active": true,
+        "original_intro_display_remains_enabled": true,
+        "held_selected_control_accepted_and_poll_state_preserved": true,
+        "input_released_and_intro_exits_once": true,
+        "selected_backend_and_high_core_exact": true,
+        "original_title_F1_and_both_level01_resources_exact": true,
+        "ordinary_gameplay_continues_without_extra_intro_exit": true,
+        "private_media_unchanged": true,
+        "source_image_unchanged": true,
+        "owned_process_closed_normally": true
+      },
+      "closure": {
+        "owned_pid": 17068,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    }
+  ],
+  "scope": "Native, input-only qualification of the original intro's exit controls.\n\nEvery case really boots, selects SHOW, waits in the original presentation,\nrejects neutral/non-Space/direction-only input, and exits with one selected\ncontrol. No C64 RAM/register or return-stack fixtures are injected. The matrix\nuses private media and owns/closes only its VICE processes.\n",
+  "game_ram_writes": false,
+  "game_register_writes": false,
+  "physical_hardware_tested": false,
+  "source_image_unchanged": true,
+  "all_owned_processes_closed_normally": true
+}

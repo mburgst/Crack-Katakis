@@ -1,0 +1,18 @@
+[
+  {
+    "name": "v2",
+    "commit": {
+      "sha": "d2c69657b6d220a96e8d0f97f9d659d50d005e5a",
+      "url": "https://api.github.com/repos/cadaver/c64loader/commits/d2c69657b6d220a96e8d0f97f9d659d50d005e5a"
+    },
+    "protected": false
+  },
+  {
+    "name": "v3",
+    "commit": {
+      "sha": "a844829c0154dd6ba753ff9ab117ea2ae18cd5e9",
+      "url": "https://api.github.com/repos/cadaver/c64loader/commits/a844829c0154dd6ba753ff9ab117ea2ae18cd5e9"
+    },
+    "protected": false
+  }
+]

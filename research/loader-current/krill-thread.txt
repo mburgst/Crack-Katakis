@@ -1,0 +1,226 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="revisit-after" content="7 Days">
+<meta http-equiv="Expires" content="Mon, 26 Oct 2026 18:19:05 +0100">
+<meta property="og:url" content="https://csdb.dk/forums/?roomid=12&topicid=167963" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://csdb.dk/gfx/csdb-fb-logo.gif" />
+<meta property="og:title" content="CSDb" />
+<meta property="og:description" content="CSDb" />
+<meta property="og:site_name" content="Commodore 64 Scene Database" />
+<meta property="fb:app_id" content="242739940239451" />
+ <link rel="alternate" type="application/rss+xml" title="CSDb - List of RSS-feeds on CSDb" href="https://csdb.dk/rss/index.php">
+ <link rel="alternate" type="application/rss+xml" title="CSDb - Latest Forum Posts" href="http://feeds2.feedburner.com/Csdb-LatestForumPosts">
+ <link rel="alternate" type="application/rss+xml" title="CSDb - Latest Releases" href="http://feeds2.feedburner.com/Csdb-LatestReleases">
+ <link rel="alternate" type="application/rss+xml" title="CSDb - C64 Scene News" href="https://csdb.dk/rss/scenenews.php">
+ <link rel="alternate" type="application/rss+xml" title="CSDb - Latest Additions, Releases" href="https://csdb.dk/rss/latestadditions.php?type=release">
+ <link rel="alternate" type="application/rss+xml" title="CSDb - Latest User Comments" href="https://csdb.dk/rss/latestcomments.php">
+ <link rel="alternate" type="application/rss+xml" title="CSDb - Upcoming Events" href="https://csdb.dk/rss/upcomingevents.php">
+<!-- 26/10-2026 18:14.05 - 1854695552 -->
+<link rel="stylesheet" type="text/css" href="/csdb.css">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/csdb.xml" title="CSDb" />
+
+<title>[CSDb] - User Forums - Release id #226124 : Krill's Loader, Repository Version 194</title>
+<script type="text/javascript">
+function getreason(link,text) {
+	reason=prompt(text,'');
+	if (reason!=null) link.href=link.href+'&reason='+reason;
+	else return false;
+}
+</script>
+
+<!-- Begin Cookie Consent plugin by Silktide - http://silktide.com/cookieconsent -->
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/1.0.10/cookieconsent.min.js"></script>
+<script type="text/javascript">
+  window.cookieconsent_options = {"message":"We use cookies for advertising purposes. These are shared with 3rd parties. When using this site you accept these conditions.","dismiss":"OK!","learnMore":"More info","link":"/cookies.php","theme":"dark-bottom"};
+</script>
+<!-- End Cookie Consent plugin -->
+</head>
+<body class="csdb_forums" bgcolor="#2b354e" background="/gfx/csdb_bgcolor.gif" text="#ffffff" link="#7474fc" vlink="#7474fc" alink="white">
+<table bgcolor="#000000" border="0" cellspacing="0" cellpadding="0" width="97%" align="center">
+<tr><td colspan="3">
+<table bgcolor="#000000" border="0" cellspacing="0" cellpadding="0" width="100%" align="center">
+<tr><td colspan="2" background="/gfx/csdb_topgfx.jpg" valign="bottom" style="background-repeat: no-repeat;">
+<table cellspacing="0" cellpadding="0" width="100%"><tr valign="bottom"><td>
+<a href="/login.php"><img src="/gfx/menu-login.gif" border=0 width=65 height=13 alt="Log in"></a><a href="/register/"><img src="/gfx/menu-register.gif" border=0 width=65 height=13 alt="Register an account"></a><a href="/browse.php"><img src="/gfx/menu-browse.gif" border=0 width=65 height=13 alt="Browse CSDb"></a><a href="/help.php"><img src="/gfx/menu-help.gif" border=0 width=65 height=13 alt="Help &amp; documentation"></a><a href="/stats/"><img src="/gfx/menu-statistics.gif" border=0 width=65 height=13 alt="Facts &amp; Statistics"></a><a href="/forums/"><img src="/gfx/menu-forums.gif" border=0 width=65 height=13 alt="The forums"></a><a href="/rss/availablefeeds.php"><img src="/gfx/menu-rss.gif" border=0 width=65 height=13 alt="Available RSS-feeds on CSDb"></a><a href="/donate.php"><img src="/gfx/menu-donate.gif" border=0 width=65 height=13 alt="Support CSDb"></a></td><td>
+<a href="https://csdb.dk/" target="_top"><img src="/gfx/csdb-logo.gif" width=109 height=55 alt="Commodore 64 Scene Database" title="Commodore 64 Scene Database" border=0 align=right></a>
+</td></tr></table>
+
+</td></tr>
+<tr bgcolor="#3d6ab7">
+<td colspan=2 align=left valign=top>
+<table cellspacing=0 cellpadding=0 border=0 width="100%">
+<tr><td width=5>&nbsp;</td><td nowrap><font size=1 color="#303030">Welcome to our latest new user <b>Donovan</b> ! (Registered 2026-10-25)</font></td><td nowrap align="right"><font color="#222222" size="-2">
+	
+You are not logged in&nbsp;-&nbsp;<a href="/?nap=1" style="color: #222222">nap</a></font></td>
+</tr>
+</table>
+</td></tr>
+<tr><td height="1" bgcolor="#000000"></td></tr>
+<tr>
+<td valign="top" width="100%">
+<!-- ----- START MAIN CONTENT ----- --><table cellspacing=0 cellpadding=0 width="100%" border=0 style="margin-left: 5; margin-right: 5; padding-right: 5;">
+<tr valign="top" align="left"><td>
+
+
+<table width="99%"><tr><td><font size=6>CSDb User Forums</font></td></tr></table><br><br>
+<table width="99%"><tr><td><a href="/forums/">Forums</a> &gt; <a href="/forums/?roomid=12">CSDb Entries</a> &gt; <b>Release id #226124 : Krill's Loader, Repository Version 194</b><br>
+
+<form action="/forums/?roomid=12&topicid=167963" method="post">
+<input type="hidden" name="action" value="changenotify">
+<table cellspacing="0" cellpadding="1" width="100%"><tr bgcolor="#888888"><td width="100%">
+<table cellspacing="1" cellpadding="3" width="100%">
+<tr valign=top bgcolor="#3e3e3e"><td><table cellspacing="0" cellpadding="0"><tr><td><img src="/gfx/icon-post.gif" width=18 height=20></td><td nowrap><font size="1"><a name="167963"><font color=#c4c4c4>2024-10-01</font> <font color=#898989>14:58</font></a></font></td></tr></table></td><td align="center"></td></tr><tr valign="top" bgcolor="#000000"><td nowrap><b><a href="/scener/?id=8104" target=_blank>Krill</a></b><br><font size="1"><br>Registered: Apr 2002<br>Posts: 3386</font></td><td><font color=#bebebe>
+<font color=#ffffff><b><a href="/release/?id=226124">Release id #226124 : Krill's Loader, Repository Version 194</a></b></font><br><br>A new version is coming asap.<br />
+<br />
+Apart from the bugfixes (and slightly smaller memory footprint), it will come with these new features:<br />
+<br />
+- support for proper operation of track/sector display hardware mods<br />
+- dirload call to load the directory as a raw binary file<br />
+- native CMD HD support<br />
+<br />
+What else would be on YOUR wishlist? =)</font></td></tr>
+<tr bgcolor="#000000"><td colspan="2" align="center"></td></tr>
+<tr valign=top bgcolor="#3e3e3e"><td><table cellspacing="0" cellpadding="0"><tr><td><img src="/gfx/icon-post.gif" width=18 height=20></td><td nowrap><font size="1"><a name="167972"><font color=#c4c4c4>2024-10-01</font> <font color=#898989>16:39</font></a></font></td></tr></table></td><td align="center"></td></tr><tr valign="top" bgcolor="#000000"><td nowrap><b><a href="/scener/?id=572" target=_blank>chatGPZ</a></b><br><font size="1"><br>Registered: Dec 2001<br>Posts: 12094</font></td><td><font color=#bebebe>
+<a href="//?id="></a>can it load a file by index yet? ie not require a full filename, but use sth like lda #$42 to load &quot;42*&quot;?</font></td></tr>
+<tr valign=top bgcolor="#3e3e3e"><td><table cellspacing="0" cellpadding="0"><tr><td><img src="/gfx/icon-post.gif" width=18 height=20></td><td nowrap><font size="1"><a name="167974"><font color=#c4c4c4>2024-10-01</font> <font color=#898989>17:29</font></a></font></td></tr></table></td><td align="center"></td></tr><tr valign="top" bgcolor="#000000"><td nowrap><b><a href="/scener/?id=8104" target=_blank>Krill</a></b><br><font size="1"><br>Registered: Apr 2002<br>Posts: 3386</font></td><td><font color=#bebebe>
+<a href="//?id="></a><font color="#7c7c7c" size="1">Quoting chatGPZ<blockquote><i>can it load a file by index yet? ie not require a full filename, but use sth like lda #$42 to load &quot;42*&quot;?</i></blockquote></font>Sort of. If you set FILENAME_MAXLENGTH to 2, e.g., any filename characters beyond these two are ignored. If that's what you mean?</font></td></tr>
+<tr valign=top bgcolor="#3e3e3e"><td><table cellspacing="0" cellpadding="0"><tr><td><img src="/gfx/icon-post.gif" width=18 height=20></td><td nowrap><font size="1"><a name="168769"><font color=#c4c4c4>2024-11-24</font> <font color=#898989>22:02</font></a></font></td></tr></table></td><td align="center"></td></tr><tr valign="top" bgcolor="#000000"><td nowrap><b><a href="/scener/?id=8104" target=_blank>Krill</a></b><br><font size="1"><br>Registered: Apr 2002<br>Posts: 3386</font></td><td><font color=#bebebe>
+<a href="//?id="></a>Fixed all the known bugs, now working on a new feature to load files via a directory image in C-64 memory (loaded with the new dirload call).<br />
+<br />
+Idea is to avoid seeks to the directory track if you REALLY need the speed (and have a somewhat random file-access order), while remaining compatible with the bigger non-1541 drives. :)<br />
+<br />
+For a future release, i added &quot;multi-drive loading support&quot; to the list, to reduce or avoid disk-juggling (not so important for demos, but probably quite handy for games and diskmags). Just had an idea how to squeeze it in, but it's a complex procedure.</font></td></tr>
+<tr valign=top bgcolor="#3e3e3e"><td><table cellspacing="0" cellpadding="0"><tr><td><img src="/gfx/icon-post.gif" width=18 height=20></td><td nowrap><font size="1"><a name="170838"><font color=#c4c4c4>2025-04-10</font> <font color=#898989>11:45</font></a></font></td></tr></table></td><td align="center"></td></tr><tr valign="top" bgcolor="#000000"><td nowrap><b><a href="/scener/?id=8104" target=_blank>Krill</a></b><br><font size="1"><br>Registered: Apr 2002<br>Posts: 3386</font></td><td><font color=#bebebe>
+<a href="//?id="></a>Runnable new loader version beta build that comes with a world-first (sort of) fullscreen effect: <a href="/release/?id=251674">Gratuitous Alternative Fishbomb Intro</a> =)</font></td></tr>
+</table></td></tr></table><table width="100%"><tr><td align="left"><a href="?roomid=12&topicid=167963">Refresh</a></td><td align="right">Subscribe to this thread: <a type="application/RSS+xml" href="/rss/latestforumposts.php?topicid=167963"><img border="0" src="/gfx/rss.gif"></a></td></tr></table><br><center>You need to be logged in to post in the forum.<br></td></tr></table><br><form method="get" action="/forums/">
+<!--<table><tr><td>-->
+<b><u>Search the forum:</u></b><br>
+Search&nbsp;
+<select name="searchforumid">
+<option value="">All forums</option>
+<option value="11">C64 Coding</option><option value="14">C64 Composing</option><option value="13">C64 Pixeling</option><option value="10">C64 Productions</option><option value="4">CSDb Bug Reports</option><option value="15">CSDb Development</option><option value="7">CSDb Discussions</option><option value="12">CSDb Entries</option><option value="5">CSDb Feedback</option><option value="8">CSDb Info</option><option value="16">CSDb moderators</option><option value="6">CSDb Questions</option><option value="17">Messages to moderators</option><option value="9">Requests</option></select>
+&nbsp;for&nbsp;<input type="text" size="25" name="forumsearch" value="">&nbsp;
+in&nbsp;<select name="searchforumwhere"><option value="1">Writer & text</option><option value="2">Text</option><option value="3">Writer</option></select>&nbsp;
+<input type=image src="/gfx/button-go.gif" width=24 height=18 border=0>
+<!--</td></tr></table>-->
+</form>
+<br>
+<font size=1 color=#8c8c8c>All times are CET.</font>
+
+
+
+</td></tr>
+</table>
+<!-- ----- END MAIN CONTENT ----- -->
+</td><td valign=top align=right>
+<!-- ----- START SEARCHBAR ----- -->
+<table border=0 cellspacing=0 cellpadding=0 width=122>
+<tr bgcolor="#7474fc"><td width=4><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=center><a name="searchcsdb"></a><b>Search CSDb</b></td></tr>
+<tr bgcolor="#100098"><form name="searchform" action="/search/"><td background="/gfx/c64l-vl.gif"><img src="/gfx/c64l-vl.gif" width="4" height=4></td><td align="left" nowrap width="118">
+<table cellspacing=2 cellpadding=0 border=0><tr><td align="left" nowrap>
+<select name="seinsel" class="in1">
+<option value="all" SELECTED>All</option>
+<option value="releases">Releases</option>
+<option value="groups">Groups</option>
+<option value="sceners">Sceners</option>
+<option value="events">Events</option>
+<option value="bbs">BBS</option>
+<option value="sids">SIDs</option>
+<option value="">-------</option>
+<option value="forum">Forum</option>
+<option value="comments">Comments</option>
+</select></td></tr><tr><td nowrap>
+<input type="text" name="search" size="14" style="margin: 0;" class="in1" value=""><input type=image src="/gfx/button-correct.gif" width=14 height=14 border=0 hspace=1 value="Go" name="Go"></td></tr><tr><td nowrap>
+<font size=1><a href="/search/advanced.php">Advanced</a></font>
+</td></tr></form></table></td></tr>
+<tr bgcolor="#7474fc"><td><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=center><b>Users Online</b></td></tr><tr bgcolor="#100098"><td background="/gfx/c64l-vl.gif"><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=left>
+<table cellpadding=4><tr><td nowrap>
+<a href="/scener/?id=8372">Bacchus/FairLight</a><br>
+<a href="/scener/?id=25645">Dr. TerrorZ</a><br>
+<a href="/scener/?id=3660">Higgie/Kraze/Slackers</a><br>
+<a href="/scener/?id=12931">psych</a><br>
+<a href="/scener/?id=1688">aegis</a><br>
+<a href="/scener/?id=35326">Frostbyte/Artline De..</a><br>
+<a href="/scener/?id=39106">AArt1256/Otomata Lab..</a><br>
+<a href="/scener/?id=1213">Grue/Extend</a><br>
+<a href="/scener/?id=11313">Didi/Laxity</a><br>
+<a href="/scener/?id=19113">Curt Cool</a><br>
+<a href="/scener/?id=4096">Murphy/Exceed</a><br>
+<a href="/scener/?id=4823">Thunder.Bird/HF/MYD!..</a><br>
+<a href="/scener/?id=39099">REBEL 1/HF ⭐ 7</a><br>
+<a href="/scener/?id=24">kbs/Pht/Lxt</a><br>
+<font color="#7474fc">Guests online: 1170</font><br></td></tr></table></td></tr>
+<tr bgcolor="#7474fc"><td><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=center><b><a href="/toplist.php?type=release&amp;subtype=%281%29"><font color="#ffffff">Top Demos</font></a></b></td></tr><tr bgcolor="#100098"><td background="/gfx/c64l-vl.gif"><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=left><table cellpadding=4><tr><td nowrap>1 <a href="/release/?id=262146">The Lab</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+2 <a href="/release/?id=232976">Next Level</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+3 <a href="/release/?id=259070">The Hat</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+4 <a href="/release/?id=242855">13:37</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+5 <a href="/release/?id=232966">Mojo</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+6 <a href="/release/?id=72550">Edge of Disgrace</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+7 <a href="/release/?id=249805">Codeboys &amp; Endians</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+8 <a href="/release/?id=262169">Next Round</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+9 <a href="/release/?id=112378">Coma Light 13</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+10 <a href="/release/?id=259056">Aloft</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+</td></tr></table></td></tr>
+<tr bgcolor="#7474fc"><td><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=center><b><a href="/toplist.php?type=release&amp;subtype=%282%29"><font color="#ffffff">Top onefile Demos</font></a></b></td></tr><tr bgcolor="#100098"><td background="/gfx/c64l-vl.gif"><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=left><table cellpadding=4><tr><td nowrap>1 <a href="/release/?id=264782">Subway Arts</a>&nbsp;&nbsp;<font size=1>(9.8)</font><br>
+2 <a href="/release/?id=249713">Nine</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+3 <a href="/release/?id=242834">Layers</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+4 <a href="/release/?id=262145">Rodents in the Attic</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+5 <a href="/release/?id=265183">Alicja</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+6 <a href="/release/?id=262216">Robot - Not Human</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+7 <a href="/release/?id=197429">Copper Booze</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+8 <a href="/release/?id=235952">Rainbow Connection</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+9 <a href="/release/?id=230558">Party Elk 2</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+10 <a href="/release/?id=237734">Cubic Dream</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+</td></tr></table></td></tr>
+<tr bgcolor="#7474fc"><td><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=center><b><a href="/toplist.php?type=group"><font color="#ffffff">Top Groups</font></a></b></td></tr><tr bgcolor="#100098"><td background="/gfx/c64l-vl.gif"><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=left>
+<table cellpadding=4><tr><td nowrap>1 <a href="/group/?id=8937">Performers</a>&nbsp;&nbsp;<font size=1>(9.4)</font><br>
+2 <a href="/group/?id=505">Booze Design</a>&nbsp;&nbsp;<font size=1>(9.4)</font><br>
+3 <a href="/group/?id=7">Oxyron</a>&nbsp;&nbsp;<font size=1>(9.3)</font><br>
+4 <a href="/group/?id=2310">Censor Design</a>&nbsp;&nbsp;<font size=1>(9.3)</font><br>
+5 <a href="/group/?id=238">Crest</a>&nbsp;&nbsp;<font size=1>(9.3)</font><br>
+</td></tr></table></td></tr>
+<tr bgcolor="#7474fc"><td><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=center><b><a href="/toplist.php?type=scener&amp;subtype=%287%29"><font color="#ffffff">Top Musicians</font></a></b></td></tr><tr bgcolor="#100098"><td background="/gfx/c64l-vl.gif"><img src="/gfx/c64l-vl.gif" width=4 height=4></td><td align=left>
+<table cellpadding=4><tr><td nowrap>
+1 <a href="/scener/?id=23279">LMan</a>&nbsp;&nbsp;<font size=1>(9.7)</font><br>
+2 <a href="/scener/?id=8131">Rob Hubbard</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+3 <a href="/scener/?id=30573">Mibri</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+4 <a href="/scener/?id=8050">Jeroen Tel</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+5 <a href="/scener/?id=10025">Linus</a>&nbsp;&nbsp;<font size=1>(9.6)</font><br>
+</td></tr></table></td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr bgcolor="#100098"><td height=4 width=4><img src="/gfx/c64l-bl.gif" width=4 height=4></td><td height=4 width=4 background="/gfx/c64l-hb.gif"><img src="/gfx/c64l-hb.gif" width=4 height=4></td></tr>
+</table><br>
+<!-- ----- END SEARCHBAR ----- -->
+
+</td></tr></table>
+</td></tr>
+<tr><td background="/gfx/csdb_bottomfade.gif" height=13><img src="/gfx/csdb_bottomfade.gif"></td></tr>
+</table>
+
+
+<center><font size="1" color="#7474fc"><a href="/">Home</a> - <a href="/disclaimer.php">Disclaimer</a></font></center>
+<center><font color="#000000"><font size=1>Copyright &copy; No Name 2001-2026<br>
+</font></font></center>
+</font>
+<div align="right"><font size="1" color="#000000">Page generated in: 0.06 sec.</font></div>
+
+</body></html>

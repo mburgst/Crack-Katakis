@@ -1,0 +1,149 @@
+{
+  "sha": "5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "node_id": "C_kwDOA1ThqdoAKDVhMzk2NGI1MzM2NTYzMzJjMTJjYzA5MDRmMmNlOTJmNDQ0OTljNmY",
+  "commit": {
+    "author": {
+      "name": "Tobias Bindhammer",
+      "email": "tobias.bindhammer@uni-ulm.de",
+      "date": "2026-09-10T10:32:29Z"
+    },
+    "committer": {
+      "name": "Tobias Bindhammer",
+      "email": "tobias.bindhammer@uni-ulm.de",
+      "date": "2026-09-10T10:32:29Z"
+    },
+    "message": "add support for vc20 as well",
+    "tree": {
+      "sha": "a6663b4c0dfabe32ea39e7e605bf5b0ff842ce0c",
+      "url": "https://api.github.com/repos/bboxy/bitfire/git/trees/a6663b4c0dfabe32ea39e7e605bf5b0ff842ce0c"
+    },
+    "url": "https://api.github.com/repos/bboxy/bitfire/git/commits/5a3964b533656332c12cc0904f2ce92f44499c6f",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/bboxy/bitfire/commits/5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "html_url": "https://github.com/bboxy/bitfire/commit/5a3964b533656332c12cc0904f2ce92f44499c6f",
+  "comments_url": "https://api.github.com/repos/bboxy/bitfire/commits/5a3964b533656332c12cc0904f2ce92f44499c6f/comments",
+  "author": {
+    "login": "bboxy",
+    "id": 17510154,
+    "node_id": "MDQ6VXNlcjE3NTEwMTU0",
+    "avatar_url": "https://avatars.githubusercontent.com/u/17510154?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/bboxy",
+    "html_url": "https://github.com/bboxy",
+    "followers_url": "https://api.github.com/users/bboxy/followers",
+    "following_url": "https://api.github.com/users/bboxy/following{/other_user}",
+    "gists_url": "https://api.github.com/users/bboxy/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/bboxy/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/bboxy/subscriptions",
+    "organizations_url": "https://api.github.com/users/bboxy/orgs",
+    "repos_url": "https://api.github.com/users/bboxy/repos",
+    "events_url": "https://api.github.com/users/bboxy/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/bboxy/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "bboxy",
+    "id": 17510154,
+    "node_id": "MDQ6VXNlcjE3NTEwMTU0",
+    "avatar_url": "https://avatars.githubusercontent.com/u/17510154?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/bboxy",
+    "html_url": "https://github.com/bboxy",
+    "followers_url": "https://api.github.com/users/bboxy/followers",
+    "following_url": "https://api.github.com/users/bboxy/following{/other_user}",
+    "gists_url": "https://api.github.com/users/bboxy/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/bboxy/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/bboxy/subscriptions",
+    "organizations_url": "https://api.github.com/users/bboxy/orgs",
+    "repos_url": "https://api.github.com/users/bboxy/repos",
+    "events_url": "https://api.github.com/users/bboxy/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/bboxy/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "065c66881265b51b10596a89369a22ecbd3d9106",
+      "url": "https://api.github.com/repos/bboxy/bitfire/commits/065c66881265b51b10596a89369a22ecbd3d9106",
+      "html_url": "https://github.com/bboxy/bitfire/commit/065c66881265b51b10596a89369a22ecbd3d9106"
+    }
+  ],
+  "stats": {
+    "total": 463,
+    "additions": 442,
+    "deletions": 21
+  },
+  "files": [
+    {
+      "sha": "b4f8102068f633aec3c0f08cfa8fd91bf13a8526",
+      "filename": "packer/dali/Makefile",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6,
+      "changes": 13,
+      "blob_url": "https://github.com/bboxy/bitfire/blob/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2FMakefile",
+      "raw_url": "https://github.com/bboxy/bitfire/raw/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2FMakefile",
+      "contents_url": "https://api.github.com/repos/bboxy/bitfire/contents/packer%2Fdali%2FMakefile?ref=5a3964b533656332c12cc0904f2ce92f44499c6f",
+      "patch": "@@ -48,7 +48,7 @@ all: dali\n #\n #dali: dali.o $(DALI_OBJS)\n \n-dali: dali.c $(SALVADOR_SRC) sfx.h\n+dali: dali.c $(SALVADOR_SRC) sfx.h Makefile\n \t@echo \"Building dali...\"\n \t$(VR)$(CC) dali.c $(SALVADOR_SRC) $(DALI_CFLAGS) -o $@\n ifdef win\n@@ -65,7 +65,7 @@ testfile.lz: ../../benchmark/files/b dali\n example.prg: example.asm dali dzx0_dali.asm testfile.lz\n \t$(VR)$(ACME) $(ACME_OPTS) -o $@ $<\n \n-sfx.h: sfx.asm sfx_plus4.asm\n+sfx.h: sfx.asm sfx_plus4.asm Makefile\n \t@echo \"Creating sfx.h...\"\n \t$(VR)$(ACME) $(ACME_OPTS) -DSFX_EFFECT=1 -DSFX_SMALL=1 -o $(basename $@) $<\n \t$(VR)echo 'static const char decruncher_small_effect[] = {' > $@\n@@ -91,14 +91,15 @@ sfx.h: sfx.asm sfx_plus4.asm\n \t$(VR)hexdump -ve '1/1 \"0x%.2x,\"' $(basename $@) | sed -e 's/,$$/+/g' -e 's/.\\{50\\}/&+/g' | tr -s '+' '\\n' | sed 's/^/&    /g' >> $@\n \t$(VR)echo '};' >> $@\n \n-\t$(VR)$(ACME) $(ACME_OPTS) -DSFX_SMALL=1 -o $(basename $@) sfx_plus4.asm\n-\t$(VR)echo 'static const char decruncher_plus4_small[] = {' >> $@\n+\t$(VR)$(ACME) $(ACME_OPTS) -DSFX_FAST=1 -o $(basename $@) sfx_plus4.asm\n+\t$(VR)echo 'static const char decruncher_plus4[] = {' >> $@\n \t@#create a hexdump, add a marker (+) where lines are truncated (each 50 chars = 8 bytes per line), substitute marker (+) with newline (use tr here, as bsd-sed fails on \\n), add identation to each line\n \t$(VR)hexdump -ve '1/1 \"0x%.2x,\"' $(basename $@) | sed -e 's/,$$/+/g' -e 's/.\\{50\\}/&+/g' | tr -s '+' '\\n' | sed 's/^/&    /g' >> $@\n \t$(VR)echo '};' >> $@\n+\t@rm $(basename $@)\n \n-\t$(VR)$(ACME) $(ACME_OPTS) -DSFX_FAST=1 -o $(basename $@) sfx_plus4.asm\n-\t$(VR)echo 'static const char decruncher_plus4[] = {' >> $@\n+\t$(VR)$(ACME) $(ACME_OPTS) -DSFX_FAST=1 -o $(basename $@) sfx_vc20.asm\n+\t$(VR)echo 'static const char decruncher_vc20[] = {' >> $@\n \t@#create a hexdump, add a marker (+) where lines are truncated (each 50 chars = 8 bytes per line), substitute marker (+) with newline (use tr here, as bsd-sed fails on \\n), add identation to each line\n \t$(VR)hexdump -ve '1/1 \"0x%.2x,\"' $(basename $@) | sed -e 's/,$$/+/g' -e 's/.\\{50\\}/&+/g' | tr -s '+' '\\n' | sed 's/^/&    /g' >> $@\n \t$(VR)echo '};' >> $@"
+    },
+    {
+      "sha": "86972f59e2355de56581558cb89e1eb58f85c260",
+      "filename": "packer/dali/dali.c",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 13,
+      "changes": 56,
+      "blob_url": "https://github.com/bboxy/bitfire/blob/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fdali.c",
+      "raw_url": "https://github.com/bboxy/bitfire/raw/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fdali.c",
+      "contents_url": "https://api.github.com/repos/bboxy/bitfire/contents/packer%2Fdali%2Fdali.c?ref=5a3964b533656332c12cc0904f2ce92f44499c6f",
+      "patch": "@@ -29,6 +29,7 @@\n \n #define SFX_C64\t\t\t1\n #define SFX_PLUS4\t\t2\n+#define SFX_VC20\t\t3\n \n //include salvador and rename main\n #define main salvador_main\n@@ -395,23 +396,31 @@ void write_reencoded_stream(ctx* ctx) {\n                 }\n             }\n         } else if (ctx->sfx == SFX_PLUS4) {\n-            if (ctx->sfx_small) {\n-                sfx_code_version = decruncher_plus4_small;\n-                sfx_size = sizeof(decruncher_plus4_small);\n-            } else {\n+            //if (ctx->sfx_small) {\n+            //    sfx_code_version = decruncher_plus4_small;\n+            //    sfx_size = sizeof(decruncher_plus4_small);\n+            //} else {\n                 sfx_code_version = decruncher_plus4;\n                 sfx_size = sizeof(decruncher_plus4);\n-            }\n+            //}\n+        } else if (ctx->sfx == SFX_VC20) {\n+            //if (ctx->sfx_small) {\n+            //    sfx_code_version = decruncher_plus4_small;\n+            //    sfx_size = sizeof(decruncher_plus4_small);\n+            //} else {\n+                sfx_code_version = decruncher_vc20;\n+                sfx_size = sizeof(decruncher_vc20);\n+            //}\n         }\n \n+\n         /* copy over to change values in code */\n         sfx_code = (unsigned char *)malloc(sfx_size);\n         memcpy (sfx_code, sfx_code_version, sfx_size);\n \n         sfx_size -= DALI_VARS_SIZE;\n \n         /* fetch vars from binary */\n-        dali_load_addr = get_var(sfx_code, 0);\n         dali_sfx_src = get_var(sfx_code, sfx_size + POS_DALI_SFX_SRC);\n         dali_src = get_var(sfx_code, sfx_size + POS_DALI_SRC);\n         dali_dst = get_var(sfx_code, sfx_size + POS_DALI_DST);\n@@ -424,11 +433,12 @@ void write_reencoded_stream(ctx* ctx) {\n         dali_stub_size = get_var(sfx_code, sfx_size + POS_DALI_STUB_SIZE);\n         dali_init_size = get_var(sfx_code, sfx_size + POS_DALI_INIT_SIZE);\n         dali_sfx_data = get_var(sfx_code, sfx_size + POS_DALI_SFX_DATA);\n-        //dali_load_addr = get_var(sfx_code, 0);\n         //dali_effect_code = get_var(sfx_code, var_dali_effect_code);\n \n         if (ctx->cbm_relocate_sfx_addr >= 0) {\n             dali_load_addr = ctx->cbm_relocate_sfx_addr;\n+        } else {\n+            dali_load_addr = get_var(sfx_code, 0);\n         }\n \n         sfx_code_start = sfx_code + 2;\n@@ -454,8 +464,8 @@ void write_reencoded_stream(ctx* ctx) {\n         sfx_code[dali_dst + 1] = ctx->cbm_orig_addr >> 8;\n \n         /* setup compressed data src */\n-        sfx_code[dali_src + 0] =  ((dali_max_mem & 0xff00) + 0x100 - ctx->reencoded_index) & 0xff;\n-        sfx_code[dali_src + 1] = (((dali_max_mem & 0xff00) + 0x100 - ctx->reencoded_index) >> 8) & 0xff;\n+        sfx_code[dali_src + 0] = ((dali_max_mem & 0xff00) + 0x100 - ctx->reencoded_index) & 0xff;\n+        sfx_code[dali_src + 1] = ((dali_max_mem & 0xff00) + 0x100 - ctx->reencoded_index) >> 8;\n \n         /* setup compressed data end */\n         sfx_code[dali_data_end + 0] = dali_data_end_addr & 0xff;\n@@ -843,13 +853,20 @@ int main(int argc, char *argv[]) {\n             } else if (!strcmp(argv[i], \"--cli\")) {\n                 ctx.sfx_cli = TRUE;\n             } else if (!strcmp(argv[i], \"--sfx\")) {\n+                if (ctx.sfx) fprintf(stderr, \"Error: Multiple sfx-types given %s\\n\", argv[i]);\n                 ctx.sfx_addr = read_number(argv[i + 1], argv[i], 65536);\n                 i++;\n                 ctx.sfx = SFX_C64;\n             } else if (!strcmp(argv[i], \"--sfx_plus4\")) {\n+                if (ctx.sfx) fprintf(stderr, \"Error: Multiple sfx-types given %s\\n\", argv[i]);\n                 ctx.sfx_addr = read_number(argv[i + 1], argv[i], 65536);\n                 i++;\n                 ctx.sfx = SFX_PLUS4;\n+            } else if (!strcmp(argv[i], \"--sfx_vc20\")) {\n+                if (ctx.sfx) fprintf(stderr, \"Error: Multiple sfx-types given %s\\n\", argv[i]);\n+                ctx.sfx_addr = read_number(argv[i + 1], argv[i], 65536);\n+                i++;\n+                ctx.sfx = SFX_VC20;\n             } else if (!strcmp(argv[i], \"-o\")) {\n                 i++;\n                 ctx.output_name = argv[i];\n@@ -874,10 +891,11 @@ int main(int argc, char *argv[]) {\n                         \"  -o [filename]               Set output filename.\\n\"\n                         \"  --sfx [num]                 Create a c64 compatible sfx-executable.\\n\"\n                         \"  --sfx_plus4 [num]           Create a plus4 compatible sfx-executable.\\n\"\n-                        \"  --01 [num]                  Set 01 to [num] after sfx.\\n\"\n-                        \"  --cli [num]                 Do a CLI after sfx, default is SEI.\\n\"\n-                        \"  --small                     Use a very small depacker that fits into zeropage, but --01 and --cli are ignored and it trashes zeropage (!)\\n\"\n-                        \"  --effect                    A very simple decrunch effect is applied\\n\"\n+                        \"  --sfx_vc20 [num]            Create a vc20 compatible sfx-executable.\\n\"\n+                        \"  --01 [num]                  Set 01 to [num] after sfx. (c64 sfx only)\\n\"\n+                        \"  --cli [num]                 Do a CLI after sfx, default is SEI. (c64 sfx only)\\n\"\n+                        \"  --effect                    A very simple decrunch effect is applied. (c64 sfx only)\\n\"\n+                        \"  --small                     Use a very small depacker that fits into zeropage, but --01 and --cli are ignored and it trashes zeropage (!) (c64 sfx only)\\n\"\n                         \"  --inplace                   Explicitely enable inplace-decompression (overwrites default).\\n\"\n                         \"  --no-inplace                Explicitely disable inplace-decompression (overwrites default).\\n\"\n                         \"  --binfile                   Input file is a raw binary without load-address.\\n\"\n@@ -909,6 +927,18 @@ int main(int argc, char *argv[]) {\n     if (!ctx.sfx && ctx.sfx_01 >= 0) {\n         fprintf(stderr, \"Info: No sfx, ignoring --01 option\\n\");\n     }\n+    if (ctx.sfx > SFX_C64 && ctx.sfx_01 >= 0) {\n+        fprintf(stderr, \"Info: ignoring --01 option for plus4/vc20 sfx\\n\");\n+    }\n+    if (ctx.sfx > SFX_C64 && ctx.sfx_cli) {\n+        fprintf(stderr, \"Info: ignoring --cli option for plus4/vc20 sfx\\n\");\n+    }\n+    if (ctx.sfx > SFX_C64 && ctx.sfx_small) {\n+        fprintf(stderr, \"Info: ignoring --small option for plus4/vc20 sfx\\n\");\n+    }\n+    if (ctx.sfx > SFX_C64 && ctx.sfx_effect) {\n+        fprintf(stderr, \"Info: ignoring --effect option for plus4/vc20 sfx\\n\");\n+    }\n     if (!ctx.sfx && ctx.sfx_cli) {\n         fprintf(stderr, \"Info: No sfx, ignoring --cli option\\n\");\n     }"
+    },
+    {
+      "sha": "6ab8907320c1a46e0816fdf452099b728e8341ee",
+      "filename": "packer/dali/sfx.asm",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/bboxy/bitfire/blob/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fsfx.asm",
+      "raw_url": "https://github.com/bboxy/bitfire/raw/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fsfx.asm",
+      "contents_url": "https://api.github.com/repos/bboxy/bitfire/contents/packer%2Fdali%2Fsfx.asm?ref=5a3964b533656332c12cc0904f2ce92f44499c6f",
+      "patch": "@@ -64,7 +64,7 @@ BITS_LEFT\t\t= 1\n \r\n !ifdef SFX_FAST {\r\n \t\t;full zp code will be copied, but later less bytes will be copied back\r\n-\t\tldx #<($100 + (.depacker_end - .restore_end))\r\n+\t\tldx #<(.depacker_end - .restore_end)\r\n \t\ttxs\r\n \r\n }\r"
+    },
+    {
+      "sha": "5f747a9576b57cb176d9aeb109d6a79deade3838",
+      "filename": "packer/dali/sfx_plus4.asm",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/bboxy/bitfire/blob/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fsfx_plus4.asm",
+      "raw_url": "https://github.com/bboxy/bitfire/raw/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fsfx_plus4.asm",
+      "contents_url": "https://api.github.com/repos/bboxy/bitfire/contents/packer%2Fdali%2Fsfx_plus4.asm?ref=5a3964b533656332c12cc0904f2ce92f44499c6f",
+      "patch": "@@ -64,7 +64,7 @@ BITS_LEFT\t\t= 1\n \t\tsta $ff3f\r\n !ifdef SFX_FAST {\r\n \t\t;full zp code will be copied, but later less bytes will be copied back\r\n-\t\tldx #<($100 + (.depacker_end - .restore_end))\r\n+\t\tldx #<(.depacker_end - .restore_end)\r\n \t\ttxs\r\n \r\n }\r"
+    },
+    {
+      "sha": "c9de9f0ac231e6aa3c6178177fda04403060497d",
+      "filename": "packer/dali/sfx_vc20.asm",
+      "status": "added",
+      "additions": 390,
+      "deletions": 0,
+      "changes": 390,
+      "blob_url": "https://github.com/bboxy/bitfire/blob/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fsfx_vc20.asm",
+      "raw_url": "https://github.com/bboxy/bitfire/raw/5a3964b533656332c12cc0904f2ce92f44499c6f/packer%2Fdali%2Fsfx_vc20.asm",
+      "contents_url": "https://api.github.com/repos/bboxy/bitfire/contents/packer%2Fdali%2Fsfx_vc20.asm?ref=5a3964b533656332c12cc0904f2ce92f44499c6f",
+      "patch": "@@ -0,0 +1,390 @@\n+;\r\n+; (c) Copyright 2021 by Tobias Bindhammer. All rights reserved.\r\n+;\r\n+; Redistribution and use in source and binary forms, with or without\r\n+; modification, are permitted provided that the following conditions are met:\r\n+;     * Redistributions of source code must retain the above copyright\r\n+;       notice, this list of conditions and the following disclaimer.\r\n+;     * Redistributions in binary form must reproduce the above copyright\r\n+;       notice, this list of conditions and the following disclaimer in the\r\n+;       documentation and/or other materials provided with the distribution.\r\n+;     * The name of its author may not be used to endorse or promote products\r\n+;       derived from this software without specific prior written permission.\r\n+;\r\n+; THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\r\n+; ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\r\n+; WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\r\n+; DISCLAIMED. IN NO EVENT SHALL <COPYRIGHT HOLDER> BE LIABLE FOR ANY\r\n+; DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\r\n+; (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\r\n+; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND\r\n+; ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\r\n+; (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\r\n+; SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\r\n+;\r\n+\r\n+!cpu 6510\r\n+\r\n+MAX_MEM\t\t\t= $7fff\r\n+\r\n+BITS_LEFT\t\t= 1\r\n+\r\n+.depacker_dst\t\t= $02\r\n+\r\n+!macro get_lz_bit {\r\n+\t!if BITS_LEFT = 1 {\r\n+\t\tasl <lz_bits\r\n+\t} else {\r\n+\t\tlsr <lz_bits\r\n+\t}\r\n+}\r\n+\r\n+!macro set_lz_bit_marker {\r\n+\t!if BITS_LEFT = 1 {\r\n+\t\trol\r\n+\t} else {\r\n+\t\tror\r\n+\t}\r\n+}\r\n+\r\n+\t\t* = $1201\r\n+.dali_code_start\r\n+.dali_init_start\r\n+.stub_start\r\n+                !byte $0b,$12\r\n+\t\t!word 1264\r\n+\t\t!byte $9e\r\n+\t\t!text \"4621\"\r\n+\t\t!byte $00,$00,$00\r\n+.stub_end\r\n+\r\n+\t\t;/!\\ ATTENTION, the depacker just fits into ZP this way, if it gets larger, the copy routine will overwrite $00, as it is a 8-bit address sta\r\n+\t\tsei\r\n+!ifdef SFX_FAST {\r\n+\t\t;full zp code will be copied, but later less bytes will be copied back\r\n+\t\tldx #<(.depacker_end - .restore_end)\r\n+\t\ttxs\r\n+\r\n+}\r\n+\t\tldy #.depacker_end - .depacker_start\r\n+-\r\n+!ifdef SFX_FAST {\r\n+\t\tpha\t\t\t\t;saved zp to stack down to $02\r\n+\t\tlax <.depacker_dst - 1,y\t;saves a byte, 2 byte compared to lda $0000,y\r\n+}\r\n+sfx_src = * + 1\r\n+\t\tldx .depacker_code - 1,y\r\n+\t\tstx <.depacker_dst - 1,y\r\n+\t\tdey\r\n+\t\tbne -\r\n+\t\tjam\r\n+                jmp .depack\r\n+\r\n+\t\t;------------------\r\n+\t\t;depacker starts here\r\n+\t\t;------------------\r\n+.dali_init_end\r\n+.depacker_code\r\n+!pseudopc .depacker_dst {\r\n+.depacker_start\r\n+lz_bits\r\n+!if BITS_LEFT = 1 {\r\n+\t\t!byte $40\r\n+} else {\r\n+\t\t!byte $02\r\n+}\r\n+\r\n+.depack\r\n+-\t\t\t\t\t\t;copy data to end of ram ($ffff)\r\n+                dey\r\n+lz_data_end = * + 1\r\n+.src\t\tlda $beef,y\r\n+.dst\t\tsta MAX_MEM & $ff00,y\r\n+                tya\t\t\t\t;annoying, but need to copy from $ff ... $00\r\n+                bne -\r\n+\r\n+                dec <.src + 2\r\n+lz_data_size_hi = * + 1\r\n+                lda #$00\t\t\t;check for last page to copy\r\n+                dcp <.dst + 2\r\n+                bne -\r\n+\r\n+\t\t;ldy #$00\t\t\t;is already 0\r\n+\r\n+\t\t;------------------\r\n+\t\t;LITERAL\r\n+\t\t;------------------\r\n+.lz_start_over\r\n+\t\tlda #$01\t\t\t;we fall through this check on entry and start with literal\r\n+\t\t+get_lz_bit\r\n+!ifdef SFX_FAST {\r\n+\t\tbcc .literal\r\n+\t\tbcs .lz_new_offset\t\t;after each match check for another match or literal?\r\n+-                                                       ;lz_length as inline\r\n+\t\t+get_lz_bit                     ;fetch payload bit\r\n+\t\trol                             ;can also moved to front and executed once on start\r\n+.literal\r\n+\t\t+get_lz_bit\r\n+\t\tbcc -\r\n+\r\n+\t\tbne +\r\n+\t\tjsr lz_refill_bits\r\n++\r\n+\t\ttax\r\n+.lz_l_page_\r\n+} else {\r\n+\t\tbcs .lz_new_offset\t\t;after each match check for another match or literal?\r\n+.literal\r\n+\t\tjsr get_length\r\n+\t\ttax\r\n+\t\tbeq .lz_l_page\r\n+.lz_l_page_\r\n+}\r\n+cp_literal\r\n+lz_src = * + 1\r\n+\t\tlda $beef,y\t\t\t;looks expensive, but is cheaper than loop\r\n+\t\tsta (lz_dst),y\r\n+                inc <lz_src + 0\r\n+                bne +\r\n+                inc <lz_src + 1\r\n++\r\n+                inc <lz_dst + 0\r\n+                bne +\r\n+                inc <lz_dst + 1\r\n++\r\n+\t\tdex\r\n+\t\tbne cp_literal\r\n+\t\tlda <lz_len_hi\r\n+\t\tbne .lz_l_page\t\t\t;happens very seldom\r\n+\r\n+\t\t;------------------\r\n+\t\t;NEW OR OLD OFFSET\r\n+\t\t;------------------\r\n+\r\n+\t\trol\t\t\t\t;A = 0, C = 1 -> same as lda #$01\r\n+\t\t+get_lz_bit\r\n+\t\tbcs .lz_new_offset\t\t;either match with new offset or old offset\r\n+\r\n+\t\t;------------------\r\n+\t\t;DO MATCH\r\n+\t\t;------------------\r\n+.lz_match\r\n+\t\tjsr get_length\r\n+!ifdef SFX_FAST {\r\n+\t\tsbc #$01\t\t\t;saves the sec and iny later on, if it results in a = $ff, no problem, we branch with the beq later on\r\n+\t\tsec\r\n+} else {\r\n+.lz_m_page_\r\n+\t\tsbc #$01\t\t\t;saves the sec and iny later on, if it results in a = $ff, no problem, we branch with the beq later on\r\n+\t\tbcs .lz_match_\r\n+\t\tdcp <lz_len_hi\t\t\t;as a = $ff this will decrement <lz_len_hi and set carry again in any case\r\n+}\r\n+.lz_match_\r\n+\t\teor #$ff\r\n+\t\ttay\r\n+!ifdef SFX_FAST {\r\n+.lz_m_page_\r\n+}\r\n+\t\teor #$ff\t\t\t;restore A\r\n+.lz_match__\t\t\t\t\t;entry from new_offset handling\r\n+\t\tadc <lz_dst + 0\r\n+\t\tsta <lz_dst + 0\r\n+!ifdef SFX_FAST {\r\n+\t\tbcs .lz_clc\t\t\t;/!\\ branch happens less than fall through, only in case of branch carry needs to be cleared :-(\r\n+\t\tdec <lz_dst + 1\r\n+} else {\r\n+\t\tbcs +\r\n+\t\tdec <lz_dst + 1\r\n++\r\n+\t\tclc\r\n+}\r\n+.lz_clc_\r\n+.lz_offset_lo = * + 1\r\n+\t\tsbc #$00\r\n+\t\tsta <.lz_msrcr + 0\r\n+\t\tlda <lz_dst + 1\r\n+.lz_offset_hi = * + 1\r\n+\t\tsbc #$00\r\n+\t\tsta <.lz_msrcr + 1\r\n+.cp_match\r\n+.lz_msrcr = * + 1\r\n+\t\tlda $beef,y\r\n+lz_dst = * + 1\r\n+\t\tsta $4000,y\r\n+\t\tiny\r\n+\t\tbne .cp_match\r\n+\t\tinc <lz_dst + 1\r\n+\r\n+lz_len_hi = * + 1\r\n+\t\tlda #$00\t\t\t;check for more loop runs\r\n+\t\tbeq .lz_start_over\r\n+!ifdef SFX_FAST {\r\n+.lz_l_page\r\n+.lz_m_page\r\n+\t\tdec <lz_len_hi\r\n+\t\ttxa\r\n+\t\tbeq .lz_l_page_\r\n+\t\ttya\r\n+\t\tbeq .lz_m_page_\r\n+\r\n+.lz_clc\r\n+\t\tclc\r\n+\t\tbcc .lz_clc_\r\n+} else {\r\n+\t\ttya\r\n+\t\tbeq .lz_m_page_\r\n+.lz_l_page\r\n+\t\tdec <lz_len_hi\r\n+\t\tbcs cp_literal\r\n+}\r\n+\t\t;------------------\r\n+\t\t;FETCH A NEW OFFSET\r\n+\t\t;------------------\r\n+\r\n+!ifdef SFX_FAST {\r\n+-\t\t\t\t\t\t;get_length as inline\r\n+\t\t+get_lz_bit\t\t\t;fetch payload bit\r\n+\t\trol\t\t\t\t;can also moved to front and executed once on start\r\n+.lz_new_offset\r\n+\t\t+get_lz_bit\r\n+\t\tbcc -\r\n++\r\n+\t\tbne +\r\n+\t\tjsr lz_refill_bits\r\n+\t\tbeq lz_eof\t\t\t;underflow. must have been 0\r\n++\r\n+\t\tsbc #$01\r\n+} else {\r\n+.lz_new_offset\r\n+\t\tjsr get_length\r\n+\t\tsbc #$01\r\n+\t\tbcc lz_eof\t\t\t;underflow. must have been 0\r\n+}\r\n+\r\n+\t\tlsr\r\n+\t\tsta <.lz_offset_hi\t\t;hibyte of offset\r\n+\r\n+\t\tlda (lz_src),y\t\t\t;fetch another byte directly\r\n+\t\tror\r\n+\t\tsta <.lz_offset_lo\r\n+\r\n+\t\tinc <lz_src + 0\r\n+\t\tbne +\r\n+\t\tinc <lz_src + 1\r\n++\r\n+\t\tlda #$01\r\n+!ifdef SFX_FAST {\r\n+\t\tldy #$fe\r\n+\t\tbcs .lz_match__\t\t\t;length = 2 ^ $ff, do it the very short way :-)\r\n+-\r\n+\t\t+get_lz_bit\t\t\t;fetch first payload bit\r\n+\r\n+\t\trol\t\t\t\t;can also moved to front and executed once on start\r\n+\t\t+get_lz_bit\r\n+\t\tbcc -\r\n+\t\tbne .lz_match_\r\n+\t\tldy #$00\r\n+\t\tjsr lz_refill_bits\t\t;fetch remaining bits\r\n+\t\tbne .lz_match_\r\n+\t\tinc <lz_len_hi\r\n+} else {\r\n+\t\tjsr .get_length_bt\r\n+}\r\n+\t\tbcs .lz_match_\r\n+\r\n+lz_refill_bits\r\n+\t\ttax\r\n+\t\tlda (lz_src),y\r\n+\t\t+set_lz_bit_marker\r\n+\t\tsta <lz_bits\r\n+\t\tinc <lz_src + 0\r\n+\t\tbne +\r\n+\t\tinc <lz_src + 1\r\n++\r\n+\t\ttxa\r\n+\t\tbcs .end_bit_16\r\n+\r\n+\t\t;fetch up to 8 bits first, if first byte overflows, stash away byte and fetch more bits as MSB\r\n+.lz_get_loop\r\n+\t\t+get_lz_bit\t\t\t;fetch payload bit\r\n+.get_length_\r\n+\t\trol\t\t\t\t;can also moved to front and executed once on start\r\n+\t\tbcs .get_length_16\t\t;first 1 drops out from lowbyte, need to extend to 16 bit, unfortunatedly this does not work with inverted numbers\r\n+get_length\r\n+\t\t+get_lz_bit\r\n+.get_length_bt\r\n+\t\tbcc .lz_get_loop\r\n+\t\tbeq lz_refill_bits\r\n+\t\trts\r\n+\r\n+.get_length_16\r\n+\t\tpha\t\t\t\t;save LSB\r\n+\t\ttya\t\t\t\t;start with MSB = 1\r\n+\t\tjsr .get_length_\t\t;get up to 7 more bits\r\n+\t\tsta <lz_len_hi\t\t\t;save MSB\r\n+\t\tpla\t\t\t\t;restore LSB\r\n+!ifdef SFX_FAST {\r\n+\t\tbne .end_bit_16\r\n+\t\tdec <lz_len_hi\r\n+\t\ttya\r\n+}\r\n+.end_bit_16\r\n+\t\trts\r\n+lz_eof\r\n+\t\t;------------------\r\n+\t\t;exit code for sfx only\r\n+\t\t;------------------\r\n+\r\n+!ifdef SFX_FAST {\r\n+.restore_end\r\n+-\r\n+\t\tpla\r\n+\t\ttsx\r\n+\t\tsta <(.depacker_dst - ($100 - (.restore_end - .depacker_start))),x\r\n+\t\tbne -\r\n+\t\tpha\t\t\t\t;end up with SP = $ff, let's be nice :-)\r\n+}\r\n+lz_sfx_addr = * + 1\r\n+\t\tjmp $0000\r\n+.depacker_end\r\n+}\r\n+.sfx_data\r\n+\r\n+!ifdef .second_pass {\t\t\t\t;emmit warnings only once in second pass\r\n+!ifdef SFX_FAST {\r\n+!warn \"zp saved/restored up to: \",.restore_end - .depacker_dst\r\n+}\r\n+!warn \"sfx zp size: \", .depacker_end - .depacker_start\r\n+!warn \"sfx size: \", * - .dali_init_start\r\n+}\r\n+.second_pass\r\n+\r\n+.init_offset\t\t= .dali_code_start\r\n+.zp_code_offset\t\t= .depacker_dst - (.depacker_code - .dali_code_start)\r\n+.vars_start\r\n+!word sfx_src\t\t- .init_offset + 2\r\n+!word lz_src \t\t- .zp_code_offset + 2\r\n+!word lz_dst\t\t- .zp_code_offset + 2\r\n+!word lz_sfx_addr\t- .zp_code_offset + 2\r\n+!word lz_data_end\t- .zp_code_offset + 2\r\n+!word MAX_MEM\t\t\t\t\t;max_mem\r\n+!word lz_data_size_hi\t- .zp_code_offset + 2\r\n+!word $ffff\t\t\t\t\t;01 val -> not used here\r\n+!word $ffff\t\t\t\t\t;cli\r\n+!word $ffff\t\t\t\t\t;depack effect\r\n+!word .stub_end - .stub_start\t\t\t;stub size\r\n+!word .dali_init_end - .dali_init_start - 1\t;init code size\r\n+!word .sfx_data - .dali_code_start\t\t;start of compressed data \r\n+.vars_end\r\n+\r\n+;DALI_VARS_SIZE = .vars_end - .vars_start\r\n+;DALI_VARS = .vars_start - .dali_code_start\r\n+;DALI_SFX_SRC = DALI_VARS + 0\r\n+;DALI_SRC = DALI_VARS + 2\r\n+;DALI_DST = DALI_VARS + 4\r\n+;DALI_SFX_ADDR = DALI_VARS + 6\r\n+;DALI_DATA_END = DALI_VARS + 8\r\n+;DALI_DATA_SIZE_HI = DALI_VARS + 10\r\n+;DALI_01 = DALI_VARS + 12\r\n+;DALI_CLI = DALI_VARS + 14\r\n+;DALI_EFFECT_CODE = DALI_VARS + 16\r"
+    }
+  ]
+}

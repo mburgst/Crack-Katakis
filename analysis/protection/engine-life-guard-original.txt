@@ -1,0 +1,10 @@
+2897  ad0002   LDA $0200
+289a  d00a     BNE $28a6
+289c  add640   LDA $40d6
+289f  c905     CMP #$05
+28a1  9003     BCC $28a6
+28a3  4c834f   JMP $4f83
+28a6  bd3403   LDA $0334,X
+28a9  3011     BMI $28bc
+28ab  4a       LSR A
+28ac  18       CLC

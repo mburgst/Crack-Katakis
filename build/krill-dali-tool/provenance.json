@@ -1,0 +1,421 @@
+{
+  "codec": "Matching Dali from Krill r194 archive; not Dali035",
+  "source_archive_sha256": "c273980bb81eb5b16e6163869cec147fc76e27bdba6d03e8a3438b8251aa00f1",
+  "tool": "build\\krill-dali-tool\\dali-krill-r194.exe",
+  "tool_sha256": "4525c948e2c13c3c54a8583661cfd1065837b552d867f04bdbe26027a4a927f7",
+  "source_files": [
+    {
+      "path": "dali.c",
+      "sha256": "30c576a7136a5f4bc4eded092776482056259564e2254b8dfdd6cf1197386660"
+    },
+    {
+      "path": "depack.asm",
+      "sha256": "7a209504af49279e4173313ad65836f48819f91b8e4adf70cd7d3b87a5826f9b"
+    },
+    {
+      "path": "dzx0_dali.asm",
+      "sha256": "ff405ef1913b5900d38b82b2cc1ad0a50bf424c44aa50f3e775bc85c0f07620f"
+    },
+    {
+      "path": "dzx0_orig_zx0_v1.asm",
+      "sha256": "565f88024aa7e748dd21752f7248a9c81f70b3003614cc65bff02cda421428f6"
+    },
+    {
+      "path": "dzx0_orig_zx0_v2.asm",
+      "sha256": "07fba4bc0d2aecf58622b57b009f40acad4675f9863b7bac8956e7298627be57"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "cbbb486724901f468706ee20fa9a6558dcf3bfe82963fb63af2dfebe82fe44be"
+    },
+    {
+      "path": "salvador/asm/6502/zx0_6502.asm",
+      "sha256": "fb38c2285b589f7cf26a9211fe189dffc8bab845077306213a1512f6dc67e7c6"
+    },
+    {
+      "path": "salvador/asm/68000/unzx0_68000.S",
+      "sha256": "9cc996a82a14f4abd48c8dffd595c8a26012dafbff79a1c9410d0b7a0c82afa1"
+    },
+    {
+      "path": "salvador/asm/8088/unzx0_8088.S",
+      "sha256": "e480de4a90d22e6329cbc519afe26abaefc7398cc4e895e898eedba092dc1d76"
+    },
+    {
+      "path": "salvador/asm/HuC6280/unpack-zx0.asm",
+      "sha256": "8431b23870d64ff0d4fd62f9cfed5a1c9295e858514470b2bfdfce5987b79b6d"
+    },
+    {
+      "path": "salvador/asm/Z80/unzx0v1_fast.asm",
+      "sha256": "eba65c4f8ef973192be28bfb54a396decaa550aaaeff9612080fe159db225a5f"
+    },
+    {
+      "path": "salvador/LICENSE",
+      "sha256": "c24fe6b7157ec9f3a18a7280d89efa83f08db07df527eedcaabd7c4b3a02166b"
+    },
+    {
+      "path": "salvador/LICENSE.cc0.md",
+      "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c"
+    },
+    {
+      "path": "salvador/LICENSE.zlib.md",
+      "sha256": "1b1cfdab5da93c376de8ab3cab9dd87f40967d3096a037a7a0ed409928bd4b17"
+    },
+    {
+      "path": "salvador/Makefile",
+      "sha256": "f5dad6afe6a27a289f1bec245f16a303cd76c8f2287c42a881bd74ccd9d3b1b8"
+    },
+    {
+      "path": "salvador/README.md",
+      "sha256": "174a6bf26c2a5e9480d3cfbfcdb7990acfa68ba360928376700f4eded95d1f05"
+    },
+    {
+      "path": "salvador/src/expand.c",
+      "sha256": "2ede4289faa616b7f270e27ea8f43efca9ff7ad70a78a57d1f6372b9595ee850"
+    },
+    {
+      "path": "salvador/src/expand.h",
+      "sha256": "234ffbbfd07d7993e7cc53d884143d483f071c9ce39c61e42ba6fd4e021cf8b5"
+    },
+    {
+      "path": "salvador/src/format.h",
+      "sha256": "dfe0bc0d575ce88cf158e3aa9f98643f1a53166d8ee634556805baa3e29eb62d"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CHANGELOG.md",
+      "sha256": "a76ced1e5472f17ce88512f8de72b58b59ca3236488df20b1d08f640973dc30b"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CMakeLists.txt",
+      "sha256": "55014b596c7a63b85f2bba6d20668d52455e13486d081d3711d0b9e953287303"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CMakeModules/AppendCompilerFlags.cmake",
+      "sha256": "b62781f8321a1ec772985ca93e94efcf941ff363a8cef25beb67c8ac0468df45"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CMakeModules/CheckFunctionKeywords.cmake",
+      "sha256": "4685280e78c3d46a555442d0fd2c202c91d5c252cb1f433da3a11218268e3940"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CMakeModules/CheckLFS.cmake",
+      "sha256": "a7ca1c0a6429ced850ec20cfe4e2948c8e4cbe8b4315268871d8f3d99c9f817f"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CMakeModules/cmake_uninstall.cmake.in",
+      "sha256": "23f659ade124665d40e26435aae92149ff06806c037e58f0312c189c19124055"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/CMakeModules/ProjectCPack.cmake",
+      "sha256": "b2a266116fbe5ad6b22b3b394c967843dcedce1ad966818f39bc32f08fdeda23"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/examples/bwt.c",
+      "sha256": "094346385a946a279d3f75a567bf3283932cfa2549e710caf54b6d59e7892d16"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/examples/CMakeLists.txt",
+      "sha256": "75d820ce09217b803917f7c768aa81b8b0f6b819e014e536fffc9aed887e0850"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/examples/mksary.c",
+      "sha256": "2b2c4bb9f6621df0e7848311683f66022f599cf5450e5ecf8149bc823b15d450"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/examples/sasearch.c",
+      "sha256": "53227afe095abcae31b75192b564d92494d28b2813942901ec27d137e5fbfb6a"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/examples/suftest.c",
+      "sha256": "293a60c5d0a22c0e4a40f520e42bbd092d0fe37ac229d132325113cffa62a2c9"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/examples/unbwt.c",
+      "sha256": "85fef2337580ecaca0141907901770111e5c2a444750594bea3f30c75f7fc6dd"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/CMakeLists.txt",
+      "sha256": "02aa90a0e0055a41a1b5dc9bf0c59a362704685c750b895641e339b12a43ac74"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/config.h.cmake",
+      "sha256": "e9e6e74e5eceacddcc13880e54f577ff686abcd7e932c970f88ddda159937a89"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/divsufsort.h",
+      "sha256": "8b0ba08b4a2b06253024df208b0c45b15cbb083273c9f1ee20c9f5d7aba3161a"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/divsufsort.h.cmake",
+      "sha256": "437f8fab366989ad23db798f62eb63c6662e725055eabf3e4922cd5dc722c866"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/divsufsort_config.h",
+      "sha256": "7ae328cac17b7f193c6e8284f9bc6374dcbbaba690c636614b8eba5ed6a3de0e"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/divsufsort_private.h",
+      "sha256": "4ac37ea540cb1682a8362709e00f78f67cfd83fd12b140559449563fd2a1a273"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/include/lfs.h.cmake",
+      "sha256": "fd5d085ff2a5eb225b06ac397afaab9070ff507689709391d7358b57a16012d1"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/lib/CMakeLists.txt",
+      "sha256": "fd0b61bf04f73e207434b36aadef10a66b7f75a86e59fc301160cc4c9c3f96dc"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/lib/divsufsort.c",
+      "sha256": "7df2d478b5da5b772798ebbe4c5abeb0dcf210d8ff8274f8b4ab266641150ab9"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/lib/divsufsort_utils.c",
+      "sha256": "1f876ae8d6b32d9110428c969b828e9853e4b5b1ad9b14e1ea84b313b6f7f07b"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/lib/sssort.c",
+      "sha256": "4f37772021a9c5286c51f0494412e6f2d0b52caf1e22a059edcb2833178f9eb5"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/lib/trsort.c",
+      "sha256": "96d37fa16f07544ab23f2629adaa490decbccef3a1dd221e204f19fcb15d20c9"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/LICENSE",
+      "sha256": "29f948fde0da0929ee6ed6bf82a96114b992d54a5d906c77a42473df520da764"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/pkgconfig/CMakeLists.txt",
+      "sha256": "080a5e28122e023785ab2e6c801b050f923ba83e878d81a9c4fa853b5b7ccbc4"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/pkgconfig/libdivsufsort.pc.cmake",
+      "sha256": "2a345ffd99e4541a07a4e819f05ddaf9a2d12b5a42bb41bbd5a837744767d78b"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/README.md",
+      "sha256": "8e6200adb60e1de6a65ac2eda06980a5c6ee74084ab706cd605cadddf7b52d7a"
+    },
+    {
+      "path": "salvador/src/libdivsufsort/VERSION.cmake",
+      "sha256": "accc0453512b541983693c9591c4cc9bdcfba381e64cc24072f34597f4b4bd8f"
+    },
+    {
+      "path": "salvador/src/libsalvador.h",
+      "sha256": "c4a46880442334d696ce5e5bd2432ae9fff0d9a25ce86cabf9f7e9bd555cca4b"
+    },
+    {
+      "path": "salvador/src/matchfinder.c",
+      "sha256": "fbf74ffc19ca08af73eaffe36770e1cbd84410ffaa4ff56deea2a8b8f989258b"
+    },
+    {
+      "path": "salvador/src/matchfinder.h",
+      "sha256": "88f376bc3dee0f7c118cbdf16ac1d892b6c7bab9e9dc773b0807b38f8bc04706"
+    },
+    {
+      "path": "salvador/src/salvador.c",
+      "sha256": "2cce9c72900726c5767e9d63d8288a0c2d8798d98bb888cdc61ff4b8b4c7ef87"
+    },
+    {
+      "path": "salvador/src/shrink.c",
+      "sha256": "a033461cc40677c613df14fe4e22299db96b9d8baad669eb6d06eac7f6914126"
+    },
+    {
+      "path": "salvador/src/shrink.h",
+      "sha256": "bb1f098c3207393bed4c953109ae009396ae618c709f948b925f7dbe3c4a243f"
+    },
+    {
+      "path": "salvador/VS2019/salvador.sln",
+      "sha256": "01d39ecd41568930473a23886b4e775245953423741d2fc45e13dd65559c240d"
+    },
+    {
+      "path": "salvador/VS2019/salvador.vcxproj",
+      "sha256": "1242cad058239fb76729417d813ede5de52a1ffffde405323f69b73cc9378e20"
+    },
+    {
+      "path": "salvador/VS2019/salvador.vcxproj.filters",
+      "sha256": "5deca869c59c367c996c493694fee4dcc8815b832a29ba1542ab33979fb42359"
+    },
+    {
+      "path": "salvador/VS2019/salvador.vcxproj.user",
+      "sha256": "352521919fb7670ff29fad6f31e7368d02b3dbe8a0fd7a40eb221efd86f44037"
+    },
+    {
+      "path": "sfx.asm",
+      "sha256": "600186b225a335bb656b704d7cd9e04f0474512b1599a4224a478dcc877c7fc1"
+    },
+    {
+      "path": "sfx_fast.asm",
+      "sha256": "87488c89ab3012a0b725e59f768e22dd80519ab6f5ea42d5295380932d2bdae9"
+    },
+    {
+      "path": "sfx_small.asm",
+      "sha256": "a299b03e64c3b371cd75ed6ed580e551049ec28fa92151b777ea8e56deeaa109"
+    },
+    {
+      "path": "testfile.lz",
+      "sha256": "37cadaf2226aabcd42adfcf69e0dd9f8062db3241e7f190f29a0dacb9b68760e"
+    }
+  ],
+  "source_edits": [],
+  "compiler_defines": [
+    "main=salvador_main for salvador.c only; equivalent to upstream objcopy rename"
+  ],
+  "gcc_sha256": "70325d325c126905fc04c5bc57727969f4529173a139c129e3ff92b7adc2941e",
+  "acme_sha256": "10ba0a336aa00023a0a75025e24a7db04dc04cddee1e853bdad99246e635b8cd",
+  "commands": [
+    [
+      "C:\\C64\\Tools\\acme\\acme.exe",
+      "-f",
+      "cbm",
+      "-l",
+      "sfx_small.labels",
+      "-o",
+      "sfx_small.prg",
+      "sfx.asm"
+    ],
+    [
+      "C:\\C64\\Tools\\acme\\acme.exe",
+      "-f",
+      "cbm",
+      "-l",
+      "sfx_fast.labels",
+      "-o",
+      "sfx_fast.prg",
+      "-DSFX_FAST=1",
+      "sfx.asm"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-Dmain=salvador_main",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\salvador.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-0.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\expand.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-1.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\matchfinder.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-2.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\shrink.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-3.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\lib\\divsufsort.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-4.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\lib\\divsufsort_utils.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-5.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\lib\\sssort.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-6.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-O3",
+      "-fomit-frame-pointer",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\include",
+      "-I",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src",
+      "-c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador\\src\\libdivsufsort\\lib\\trsort.c",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-7.o"
+    ],
+    [
+      "C:\\msys64\\ucrt64\\bin\\gcc.exe",
+      "-std=gnu99",
+      "-Os",
+      "-static",
+      "-static-libgcc",
+      "-o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\dali-krill-r194.exe",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\dali.c",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-0.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-1.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-2.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-3.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-4.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-5.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-6.o",
+      "C:\\C64\\Source\\Crack_Katakis\\build\\krill-dali-tool\\work\\salvador-7.o"
+    ]
+  ],
+  "pristine_sources_unchanged": true
+}
