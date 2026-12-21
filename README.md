@@ -33,6 +33,18 @@ high scores, E previews the ending.
 In game (master on): F1 skips the level, F3 triggers the boss defeat, F5 destroys
 ordinary enemies, F7 pauses.
 
+### New menu (v0.4.4-newmenu)
+
+`release/v0.4.4-newmenu/Katakis_Ultimate_v0.4.4-newmenu.d64` replaces the text menu
+with the shared TrainerMenuKit screen (`TrainerMenu/katakis_menu.json`). Same options,
+same keys; cursor/joystick also work, trainers are greyed while the master is off.
+V/R/E/H open the score, reset, ending and help screens, RETURN goes back to the menu.
+After the ending the boot file is reloaded once (the kit lives at `$B000`, outside the
+ending's menu cache), all choices and scores are kept. Build:
+`python tools/build_game_kit.py` (output `build/game-kit`), test:
+`python TrainerMenu/test_kit_menu.py` (hidden VICE, PAL and NTSC: hotkeys, scores,
+ending return, options in `$65F2-$65FE`, game start). Disk 659 blocks, 5 free.
+
 ### Fixes
 
 Player 2 lives display and high-score eligibility, pod graphics after restore, the
