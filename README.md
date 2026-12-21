@@ -39,11 +39,14 @@ ordinary enemies, F7 pauses.
 with the shared TrainerMenuKit screen (`TrainerMenu/katakis_menu.json`). Same options,
 same keys; cursor/joystick also work, trainers are greyed while the master is off.
 V/R/E/H open the score, reset, ending and help screens, RETURN goes back to the menu.
-After the ending the boot file is reloaded once (the kit lives at `$B000`, outside the
-ending's menu cache), all choices and scores are kept. Build:
+After a completed game the ending's final fire restarts the game like the original
+(which asked for side A and restarted), with the same options and no menu. Only the
+menu's E preview returns to the menu: the boot file is reloaded once (the kit lives
+at `$B000`, outside the ending's menu cache), all choices and scores are kept. Build:
 `python tools/build_game_kit.py` (output `build/game-kit`), test:
 `python TrainerMenu/test_kit_menu.py` (hidden VICE, PAL and NTSC: hotkeys, scores,
-ending return, options in `$65F2-$65FE`, game start). Disk 659 blocks, 5 free.
+ending return to the menu and the original restart after a completed game, options in
+`$65F2-$65FE`, game start). Disk 659 blocks, 5 free.
 
 ### Fixes
 

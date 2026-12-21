@@ -1,8 +1,10 @@
 """Headless VICE check of the Katakis TrainerMenuKit menu (PAL/NTSC, 1541 true drive).
 
-Cold menu, hotkeys, score dialog and return, ending return (the real final-fire
-continuation at $83B5) with the warm bootstrap reload back into the kit with
-all values kept, then start: options in $65F2-$65FE and the original intro.
+Cold menu, hotkeys, score dialog and return, E-preview ending return (the real
+final-fire continuation at $83B5) with the warm bootstrap reload back into the
+kit with all values kept, then start: options in $65F2-$65FE and the game.
+Variant -completed: after a completed game the ending's final fire restarts
+the game like the original (no menu), options kept.
 """
 from pathlib import Path
 import json, re, sys
@@ -29,7 +31,7 @@ def dasm_symbols():
     return out
 
 
-def run(machine, disk=DISK, tag=''):
+def run(machine, disk=DISK, tag='', completed=False):
     out = HERE / 'test-runs' / (machine + tag)
     out.mkdir(parents=True, exist_ok=True)
     k, f = kit_labels(), dasm_symbols()
@@ -84,8 +86,23 @@ def run(machine, disk=DISK, tag=''):
         v.resume_until(0x73f9, timeout=180)
         for _ in range(30):
             v.run_instructions(60000)
+        if completed:
+            v.write(0x6707, b'\x01')   # as after a game started from the menu
         v.set_registers(PC=0x83b5)   # the ending's final-fire continuation
         v.resume_until(f['FrontendReenter'], timeout=60)
+        if completed:
+            # Original behaviour: final fire restarts the game, no menu.
+            hit = v.resume_until_any([k['tm_frame'], 0x64c7], timeout=240)
+            pc = v.registers()['PC']
+            check('completed game: ending restarts the game without the menu', pc == 0x64c7, hex(pc))
+            opts = list(v.memory(0x65f2, 0x65fe))
+            check('options kept for the restarted game', opts[0] == 1 and opts[1] == 1 and opts[5] == 2 and opts[9] & 1 and opts[12] == 1, [hex(x) for x in opts])
+            for _ in range(200):
+                v.run_instructions(60000)
+            v.screenshot(out / '04-restarted-game.png')
+            res['passed'] = all(c['ok'] for c in res['checks'])
+            (out / 'result.json').write_text(json.dumps(res, indent=1))
+            return res['passed']
         v.resume_until(k['tm_frame'], timeout=180)
         frames(20)
         v.screenshot(out / '04-menu-after-ending.png')
@@ -104,6 +121,6 @@ def run(machine, disk=DISK, tag=''):
 
 if __name__ == '__main__':
     machines = sys.argv[1:] or ['pal', 'ntsc']
-    ok = all([run(m) for m in machines])
+    ok = all([run(m) for m in machines] + [run(m, tag='-completed', completed=True) for m in machines])
     print('ALL PASSED' if ok else 'FAILED')
     sys.exit(0 if ok else 1)

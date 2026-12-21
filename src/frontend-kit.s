@@ -122,15 +122,26 @@ WarmNotMenu:    jsr ShowLoading
                 jmp StartGameAction
 WarmResumeEnding:
                 jmp PreviewEndingAction
-; The ending restored only this $C000 block from its cache. Reload the one
-; bootstrap file (scores and options kept by the warm path) for the kit menu.
+; The ending restored only this $C000 block from its cache.
+; After a completed game, behave like the original: its final fire restarts
+; the game from side A. Here: a new game with the kept options (intro as set),
+; no menu. After the menu's E preview, return to the menu: reload the one
+; bootstrap file (scores and options kept by the warm path) for the kit.
 FrontendReenterActual:
                 sei
                 cld
                 ldx #$ff
                 txs
                 jsr MenuScreen
-                jsr EnsureHighscores
+                lda PendingAction
+                cmp #2
+                beq ReenterMenu
+                lda #$0b
+                sta $d011
+                lda #1
+                sta PendingAction
+                jmp StartGameAction
+ReenterMenu:    jsr EnsureHighscores
                 lda #3
                 sta PendingAction
                 jmp ReloadWarmBootstrap
