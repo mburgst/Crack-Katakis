@@ -36,7 +36,7 @@ ordinary enemies, F7 pauses.
 ### New menu (v0.4.4-newmenu)
 
 `release/v0.4.4-newmenu/Katakis_Ultimate_v0.4.4-newmenu.d64` replaces the text menu
-with the shared TrainerMenuKit screen (`TrainerMenu/katakis_menu.json`). Same options,
+with the shared [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) screen (`TrainerMenu/katakis_menu.json`). Same options,
 same keys; cursor/joystick also work, trainers are greyed while the master is off.
 V/R/E/H open the score, reset, ending and help screens, RETURN goes back to the menu.
 After a completed game the ending's final fire restarts the game like the original
