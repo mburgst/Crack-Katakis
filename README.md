@@ -11,7 +11,8 @@ releases were only researched as comparison targets (`release/RELEASE-NOTES-AND-
 
 ## Release
 
-Current version: **v0.4.4** in `release/v0.4.4/`.
+Current version: **v0.4.5** in `release/v0.4.5/` (D64 only). The table lists v0.4.4, the last
+version with a D81 and the full qualification set.
 
 | File | Description |
 |------|-------------|
@@ -30,8 +31,8 @@ weak-point hit fatal. Key 8 selects the loader (AUTO = Krill native, KERNAL = RO
 loading for SD2IEC and cartridges), 9 toggles the original presentation, V shows the
 high scores, E previews the ending.
 
-In game (master on): F1 skips the level, F3 triggers the boss defeat, F5 destroys
-ordinary enemies, F7 pauses.
+In game (master on): left arrow (the top-left key; F1 up to v0.4.4) skips the level, F3
+triggers the boss defeat, F5 destroys ordinary enemies, F7 pauses.
 
 ### New menu (v0.4.4-newmenu)
 
@@ -47,6 +48,37 @@ at `$B000`, outside the ending's menu cache), all choices and scores are kept. B
 `python TrainerMenu/test_kit_menu.py` (hidden VICE, PAL and NTSC: hotkeys, scores,
 ending return to the menu and the original restart after a completed game, options in
 `$65F2-$65FE`, game start). Disk 659 blocks, 5 free.
+
+### Trainer keys in the game (v0.4.5)
+
+`release/v0.4.5/Katakis_Ultimate_v0.4.5.d64` is the new-menu version plus three keys
+that switch menu trainers while you play, and the level skip moved from F1 to the left
+arrow key. All of them work only when the master switch (menu key 1) is on:
+
+| Key | Effect |
+|-----|--------|
+| 2 | Unlimited lives on/off |
+| 3 | Collision immunity on/off |
+| 4 | Unlimited shield on/off |
+| Left arrow (top left) | Skip the level |
+| F3 / F5 | Defeat the boss / destroy ordinary enemies, as before |
+
+F1 does nothing in the game now. F7 is still the original pause.
+
+While 2, 3 or 4 is held the border is light green (now on) or grey (now off). A held key
+switches once, and joystick directions in either port cannot trigger a key.
+
+- Fixed as well: with trainers on, the port 2 direction stuck after release in team mode (F5).
+- Memory: the key code is resident at `$0799-$0826`. The zero-page backup that used
+  to live there is gone; `$90-$FF` is parked at `$0110-$017F` only while files load.
+- Known, not fixed: in alternating two-player mode the "PLAYER 1/2" prompt shows
+  garbage instead of "PL". The depacker overwrites that sprite; older versions have it too.
+- Build: `python tools/build_game_v045.py` (output `build/game-v045`). Disk 661 blocks, 3 free.
+- Test: `python tests/run_ingame_keys.py`, `python tests/ingame_keys_cpu.py` and
+  `python TrainerMenu/test_kit_menu_v045.py pal|ntsc [completed]`. Passed in hidden VICE on
+  PAL and NTSC with a 1541: all three player modes, crashes with and without immunity,
+  pause, all 12 levels by level skip, game over with score save, ending.
+- Not tested: real hardware, a 1581 version, a complete run without level skip.
 
 ### Fixes
 
@@ -134,7 +166,7 @@ V shows the ten current high scores. R restores the original default table after
 
 Each game start restores an untrained low core before applying the selected aids. The installed backend is reused while the requested loader policy stays the same. If a later AUTO/KERNAL change needs the overwritten installer, the same bootstrap is reloaded with scores, settings and boot device preserved in RAM under I/O. The warm entry uses the menu's explicit display setup; it avoids ROM IOINIT/CINT calls that would re-enable an obsolete ending IRQ handler. Krill installation releases the previous drive program and waits for reset readiness before reinstallation. Native mode-history tests cover both directions, actual game endings and subsequent exact level loading.
 
-With master enabled, F1 skips through the original level-completion path, F3 requests the current boss's original defeat sequence, and F5 explodes current ordinary enemies while preserving pickups. F7 retains the original pause. Master off leaves the original IRQ instruction and all trainer opcodes unchanged; bug fixes remain enabled.
+With master enabled, left arrow (F1 up to v0.4.4) skips through the original level-completion path, F3 requests the current boss's original defeat sequence, and F5 explodes current ordinary enemies while preserving pickups. F7 retains the original pause. Master off leaves the original IRQ instruction and all trainer opcodes unchanged; bug fixes remain enabled.
 
 High scores use preallocated file `1F` on the boot device. The native route uses Krill's official transient save plugin and restores the live game RAM it borrows. KERNAL uses the installed ROM save hook. Writes are read back and compared. A failed game save retains the wanted pending score table in RAM; a failed menu-R reset restores the previous table. Failure shows `SAVE FAILED PRESS FIRE`; release and press joystick-port-2 fire to continue. Normal name entry keeps its animated cursor. The failure-only UI is our own overlay, file `1E`. Native tests cover device9 KERNAL saving, active AR6 hooks, exact saved-file reload and protected-write recovery.
 
