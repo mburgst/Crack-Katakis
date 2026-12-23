@@ -9,9 +9,11 @@ set of independently derived bug fixes are added.
 No other group's crack, patch, trainer or asset was used as build input. Other
 releases were only researched as comparison targets (`release/RELEASE-NOTES-AND-TRAINERS.md`).
 
+![Trainer menu of the Katakis crack with some trainers switched on](docs/trainer-menu.png)
+
 ## Release
 
-Current version: **v0.4.5** in `release/v0.4.5/` (D64 only). The table lists v0.4.4, the last
+Current version: **v0.4.6** in `release/v0.4.6/` (D64 only). The table lists v0.4.4, the last
 version with a D81 and the full qualification set.
 
 | File | Description |
@@ -49,6 +51,27 @@ at `$B000`, outside the ending's menu cache), all choices and scores are kept. B
 ending return to the menu and the original restart after a completed game, options in
 `$65F2-$65FE`, game start). Disk 659 blocks, 5 free.
 
+### Game guide (v0.4.6)
+
+`release/v0.4.6/Katakis_Ultimate_v0.4.6.d64` adds a six-page guide on menu key **D**: mission,
+controls and player modes, pickups, satellite, trainer keys, loading and saving. It replaces the
+short help page on H. Left/right (keys, SPACE/B or joystick port 2) turns the page, RETURN or fire
+goes back to the menu with all choices kept. The guide is the file `1D` on the disk and is loaded on
+first use. The game and its trainers are the same as in v0.4.5. The disk is now full: 664 blocks, 0 free
+(the score file has its fixed place, saving was tested).
+
+- Trainer code, menu frontend, option tables and guide are now KickAssembler sources
+  (`src/frontend-v046.asm`, `src/docs-v046.asm`, `src/trainers/ingame_keys.asm`,
+  `src/trainers/runtime_v046.asm`); before the guide was added they gave exactly the v0.4.5 disk.
+- Build: `python tools/build_game_v046.py` (output `build/game-v046`; also needs Java and
+  KickAssembler 5, set `KICKASS` to the path of `KickAss.jar` if needed).
+- Test: `python tests/ingame_keys.py start pal` and `startoff pal` (also `ntsc`) once per disk, then
+  `python tests/run_ingame_keys.py`; `python tests/ingame_keys_cpu.py`;
+  `python TrainerMenu/test_kit_menu_v046.py pal|ntsc [completed]`; `python TrainerMenu/test_guide.py pal|ntsc`.
+  Passed in hidden VICE on PAL and NTSC with a 1541: menu, every guide page, return to the menu, game start with
+  the chosen trainers, all three player modes, all 12 levels by level skip, score save, ending.
+- Not tested: real hardware, a 1581 version, a complete run without level skip.
+
 ### Trainer keys in the game (v0.4.5)
 
 `release/v0.4.5/Katakis_Ultimate_v0.4.5.d64` is the new-menu version plus three keys
@@ -73,9 +96,7 @@ switches once, and joystick directions in either port cannot trigger a key.
   to live there is gone; `$90-$FF` is parked at `$0110-$017F` only while files load.
 - Known, not fixed: in alternating two-player mode the "PLAYER 1/2" prompt shows
   garbage instead of "PL". The depacker overwrites that sprite; older versions have it too.
-- Build: `python tools/build_game_v045.py` (output `build/game-v045`). Disk 661 blocks, 3 free.
-- Test: `python tests/run_ingame_keys.py`, `python tests/ingame_keys_cpu.py` and
-  `python TrainerMenu/test_kit_menu_v045.py pal|ntsc [completed]`. Passed in hidden VICE on
+- Disk 661 blocks, 3 free. Its build script is in the Git history. Passed in hidden VICE on
   PAL and NTSC with a 1541: all three player modes, crashes with and without immunity,
   pause, all 12 levels by level skip, game over with score save, ending.
 - Not tested: real hardware, a 1581 version, a complete run without level skip.

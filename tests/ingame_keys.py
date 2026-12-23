@@ -1,4 +1,4 @@
-"""Hidden VICE qualification of the v0.4.5 in-game switches (real key matrix).
+"""Hidden VICE qualification of the v0.4.6 in-game switches (real key matrix).
 
 python tests/ingame_keys.py start|play|crash|off|pause|skip|levels|gameover pal|ntsc [...]
 `start` boots the disk and leaves snapshots; the other parts resume from them.
@@ -12,14 +12,14 @@ from keyboard_matrix import set_keys, KEYCODE  # noqa: E402
 KEYCODE['ARROWLEFT'] = 7*8 + 1         # top-left key, not cursor left
 SKIP, BOSS, NUKE = 0x0bfd, 0x0861, 0x0870   # entries of the three one-shot trainers
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
-DISK = ROOT/'build/game-v045/katakis-auto.d64'
+DISK = ROOT/'build/game-v046/katakis-auto.d64'
 OUT = ROOT/'build/ingame-keys-tests'
-KIT = {n: int(x, 16) for n, x in re.findall(r'^(\w+)\s*=\s*\$([0-9a-fA-F]+)', (ROOT/'build/frontend-v045/kit/trainer-menu.labels').read_text(), re.M)}
+KIT = {n: int(x, 16) for n, x in re.findall(r'^(\w+)\s*=\s*\$([0-9a-fA-F]+)', (ROOT/'build/frontend-v046/kit/trainer-menu.labels').read_text(), re.M)}
 POLL = 0x108b                       # call site, once per frame
 LIVES, IMMUNE, SHIELD = 0x65f3, 0x65f4, 0x65f5
 CODE = [0x36af, 0x36d7, 0x3717, 0x3499, 0x2cd9]
-IMAGE = (ROOT/'build/frontend-v045/frontend.bin').read_bytes()
-SYM = {m[1]: int(m[2], 16) for m in re.finditer(r'^(\w+)\s+([0-9a-f]{4})\s', (ROOT/'build/frontend-v045/frontend.sym').read_text(), re.M)}
+IMAGE = (ROOT/'build/frontend-v046/frontend.bin').read_bytes()
+SYM = {m[1]: int(m[2], 16) for m in re.finditer(r'^(\w+)\s+([0-9a-f]{4})\s', (ROOT/'build/frontend-v046/frontend.sym').read_text(), re.M)}
 KEYS = IMAGE[SYM['KeysImage']-0xc000:][:SYM['KeysSize']]
 HOME = SYM['KeysTarget']             # resident switch code, below the F1/F3/F5 code at $0827
 CALL = f'20{HOME & 255:02x}{HOME >> 8:02x}'

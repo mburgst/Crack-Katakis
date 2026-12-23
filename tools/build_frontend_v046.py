@@ -1,15 +1,16 @@
-"""Build the v0.4.5 frontend with the TrainerMenuKit menu (kit binary at $B000)."""
+"""Build the v0.4.6 frontend with the TrainerMenuKit menu (kit binary at $B000)."""
 import hashlib
 import json
 from pathlib import Path
 import re
 import subprocess
 
+from kickass import JAR,assemble
+
 ROOT=Path(__file__).resolve().parents[1]
-SOURCE=ROOT/'src/frontend-v045.s'
+SOURCE=ROOT/'src/frontend-v046.asm'
 KIT=Path(r'C:\C64\Source\TrainerMenuKit')
-BUILD=ROOT/'build/frontend-v045'
-DASM=ROOT/'tests/probe-loader/toolchain/dasm.exe'
+BUILD=ROOT/'build/frontend-v046'
 ACME=Path(r'C:\C64\Tools\acme\acme.exe')
 
 
@@ -17,37 +18,12 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def symbols(path):
-    result={}
-    for line in path.read_text().splitlines():
-        match=re.match(r'^(\w+)\s+([0-9a-fA-F]{4})\s',line)
-        if match:result[match[1]]=int(match[2],16)
-    return result
-
-
-def text_layout(raw,address):
-    start=address-0xc000;stop=raw.index(0,start);payload=raw[start:stop]
-    rows=[];column=0;row=0;maximum=0
-    for value in payload:
-        if value==147:
-            row=column=0
-        elif value==13:
-            maximum=max(maximum,column);rows.append(column);row+=1;column=0
-        elif value>=32:
-            column+=1
-    rows.append(column);maximum=max(maximum,column)
-    assert maximum<40 and row<24,(maximum,row)
-    return {'rows_used':row+1,'maximum_printable_columns':maximum,'row_widths':rows}
-
-
 def build(game_symbols=None):
     BUILD.mkdir(parents=True,exist_ok=True)
     if game_symbols is None:game_symbols=ROOT/'build/game-v044/game-symbols.inc'
-    (BUILD/'game-symbols.inc').write_bytes(Path(game_symbols).read_bytes())
-    built=subprocess.run(['python',str(KIT/'tools/build_menu.py'),str(ROOT/'TrainerMenu/katakis_menu_v045.json'),str(BUILD/'kit')],capture_output=True,text=True)
+    (BUILD/'game-symbols.asm').write_text(re.sub(r'(?m)^(?=\w)','.label ',Path(game_symbols).read_text()))
+    built=subprocess.run(['python',str(KIT/'tools/build_menu.py'),str(ROOT/'TrainerMenu/katakis_menu_v046.json'),str(BUILD/'kit')],capture_output=True,text=True)
     if built.returncode:raise RuntimeError(built.stdout+built.stderr)
-    (BUILD/'trainer-menu.inc').write_bytes((BUILD/'kit/trainer-menu.inc').read_bytes())
-    (BUILD/'ingame_keys.s').write_bytes((ROOT/'src/trainers/ingame_keys.s').read_bytes())
     original=(ROOT/'analysis/vice-original-side1/files/01-HI.prg').read_bytes()
     assert len(original)==243 and original[:2]==b'\x0f\x67'
     (BUILD/'default-hi.bin').write_bytes(original[2:])
@@ -60,12 +36,12 @@ def build(game_symbols=None):
     (BUILD/'menu-decoder-wrapper.asm').write_text('* = $ceb0\n!src "menu-decoder-source.asm"\n')
     assembled=subprocess.run([str(ACME),'-f','plain','-o','menu-depacker.bin','menu-decoder-wrapper.asm'],cwd=BUILD,capture_output=True,text=True)
     if assembled.returncode:raise RuntimeError(assembled.stdout+assembled.stderr)
-    command=[str(DASM),str(SOURCE),'-f3',f'-o{BUILD/"frontend.bin"}',
-             f'-s{BUILD/"frontend.sym"}',f'-l{BUILD/"frontend.lst"}']
-    result=subprocess.run(command,cwd=BUILD,capture_output=True,text=True,timeout=30)
-    (BUILD/'assembly.log').write_text(result.stdout+result.stderr)
-    if result.returncode:raise RuntimeError(result.stdout+result.stderr)
-    raw=(BUILD/'frontend.bin').read_bytes();names=symbols(BUILD/'frontend.sym')
+    raw,names=assemble(SOURCE,BUILD/'frontend.bin',[BUILD,BUILD/'kit',ROOT/'src/trainers'])
+    # what the separately loaded guide uses
+    (BUILD/'frontend-symbols.asm').write_text(''.join(f'.label {name} = ${names[name]:04x}\n' for name in
+        ('PrintString','WaitRelease','ReadKey','ReadFire')))
+    # plain name/address list for the tests
+    (BUILD/'frontend.sym').write_text(''.join(f'{name:<24} {value:04x} \n' for name,value in sorted(names.items())))
     assert names['FrontendEntry']==0xc000 and names['FrontendReenter']==0xc003
     assert names['FrontendWarmEntry']==0xc006 and names['WarmSfxExitOperand']==0x090d
     assert names['BackupScores']==0x8f00
@@ -85,10 +61,10 @@ def build(game_symbols=None):
     preview[0x2000-0x801:0x2000-0x801+len(code)]=code
     preview[0xc000-0x801:]=raw
     (BUILD/'preview.prg').write_bytes(b'\x01\x08'+preview)
-    report={'scope':'Isolated v0.4.5 native C64 text frontend; original game trainer hooks remain separate',
+    report={'scope':'Isolated v0.4.6 native C64 text frontend; original game trainer hooks remain separate',
             'entry':0xc000,'end_exclusive':names['FrontendEnd'],'bytes':len(raw),
             'source_sha256':sha(SOURCE.read_bytes()),'binary_sha256':sha(raw),
-            'assembler_sha256':sha(DASM.read_bytes()),'command':command,'symbols':names,
+            'assembler_sha256':sha(JAR.read_bytes()),'symbols':names,
             'runtime_font_backup':dict(buffer=0xcda0,bytes=0xe7,source=0x6188,
                 scope='Preserve live Krill decompressor self-modification across Low02 restore'),
             'lazy_startup':dict(menu_precedes_disk_io=True,boot_file_id=0x1c,
@@ -107,7 +83,6 @@ def build(game_symbols=None):
                 dialogs='Help/scores keep Return; score reset keeps Y/N; added starts are main-menu only',
                 cia='No new CIA stores; SCNKEY leaves row7 selected, combined PA4/PB4 read uses existing configuration'),
             'kit_menu':json.loads((BUILD/'kit/report.json').read_text()),
-            'help_text_layout':text_layout(raw,names['HelpText']),
             'preview_path':str((BUILD/'preview.prg').relative_to(ROOT)),
             'preview_return':0x2003,'preview_done':done}
     (BUILD/'manifest.json').write_text(json.dumps(report,indent=2)+'\n')

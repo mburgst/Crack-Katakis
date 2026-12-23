@@ -82,6 +82,31 @@ def run(machine, disk=DISK, tag='', completed=False):
         v.resume_until(k['tm_frame'], timeout=60)
         frames(10)
         check('values kept after the score dialog', values() == want, values())
+        if 'FrontendDocs' in f:         # v0.4.6: guide on key D, twice (the second time from memory)
+            for visit in (1, 2):
+                key('D', until=k['tm_exit'])
+                pages = []
+                for page in range(7):
+                    if page:
+                        set_keys(v, out / 'kbd', ['SPACE'])
+                        v.resume_until(f['PrintString'], timeout=60)
+                        set_keys(v, out / 'kbd', [])
+                    v.resume_until(f['ReadKey'], timeout=120)
+                    for _ in range(3):
+                        v.run_instructions(20000)
+                    text = bytes(c & 127 for c in v.memory(0x400, 0x7e7))
+                    pages.append(text)
+                    if visit == 1:
+                        v.screenshot(out / ('docs-%d.png' % (page + 1)))
+                digits = [chr(p[23 * 40 + 32]) + chr(p[23 * 40 + 34]) for p in pages]
+                check('guide visit %d: six pages, then page 1 again' % visit,
+                      digits == ['16', '26', '36', '46', '56', '66', '16'] and pages[0] == pages[6], digits)
+                check('guide visit %d: one title per page, row 22 free' % visit,
+                      all(p[:9] == bytes([11, 1, 20, 1, 11, 9, 19, 32, 45]) and not p[22 * 40:23 * 40].strip() for p in pages))
+                key('RETURN', until=f['FrontendRender'])
+                v.resume_until(k['tm_frame'], timeout=60)
+                frames(10)
+                check('values kept after the guide', values() == want, values())
         key('E', until=k['tm_exit'])
         v.resume_until(0x73f9, timeout=180)
         for _ in range(30):

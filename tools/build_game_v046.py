@@ -14,9 +14,9 @@ import sys
 from build_krill_backend_v044 import build as build_backend
 from build_krill_save import build as build_saver
 from build_loader_probe import DASM, C1541, symbols
-from build_trainers import build as build_trainers
-from build_frontend_v045 import build as build_frontend, BUILD as FRONTEND_BUILD
-from build_options_v045 import source as option_source
+from kickass import assemble as kickass
+from build_frontend_v046 import build as build_frontend, BUILD as FRONTEND_BUILD
+from build_options_v046 import source as option_source
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src/fixes'))
@@ -28,7 +28,7 @@ from ending_v04 import build_patches as ending_menu_patches
 from intro_controls import build_patches as intro_control_patches
 from ending_controls import build_patches as ending_control_patches
 DALI=ROOT/'build/krill-dali-tool/dali-krill-r194.exe'
-BUILD=ROOT/'build/game-v045'
+BUILD=ROOT/'build/game-v046'
 CC1541=ROOT/'benchmarks/krill/toolchain/cc1541.exe'
 
 
@@ -149,34 +149,18 @@ def build(force_kernal=False,catalog_path=None,output_dir=None):
     for p in fixes['patches']:
         if p['address'] in (0xb04,0x64b9):
             patch(p['role'],p['address'],bytes.fromhex(p['after_hex']),p['reason'])
-    trainer=build_trainers()
-    # v0.4.5 fix: the F3/F5 scan saved $dc00 by reading it, which includes the
-    # port-2 stick, and wrote it back. In team mode nothing rewrites $dc00, so a
-    # direction stayed stuck after its release. Restore the game's idle $7f.
+    raw,ts=kickass(ROOT/'src/trainers/runtime_v046.asm',BUILD/'trainer-runtime.bin')
+    trainer=dict(symbols=ts,segments=[])
+    for name,first,last in (('resident','SeedZpCache','TrainerEnd'),('arrow-key','KeysArrow','KeysArrowEnd'),('level-skip','SkipLevel','SkipEnd')):
+        start,end=ts[first],ts[last];path=BUILD/f'trainer-{name}.prg'
+        path.write_bytes(start.to_bytes(2,'little')+raw[start-0x819:end-0x819])
+        trainer['segments'].append(dict(name=name,start=start,end_exclusive=end,path=str(path.relative_to(ROOT)),sha256=sha(path.read_bytes())))
+    assert ts['TrainerIRQ']==0x827 and ts['TrainerEnd']<=0x899 and ts['KeysArrow']==0xb1d and ts['SkipLevel']==0xbfd
     for segment in trainer['segments']:
-        if segment['start']<0x899:
-            path=BUILD/'trainer-low-v045.prg';data=Path(segment['path']).read_bytes()
-            # Left arrow instead of F1 skips the level: the key scan at $0799 reads row 7
-            # once per frame and leaves its bit 1 in the operand of ORA # below.
-            assert data[:2]==b'\x19\x08' and data[16:19]==bytes.fromhex('8d21d0')
-            seed,scan=data[2:16],data[16:]
-            head=scan[:0x856-0x827];tail=scan[0x871-0x827:]
-            fixed=bytes.fromhex('8d21d0 a07f a9ff 8d00dc ad01dc 8d4008 a9fe 8d00dc ad01dc 4900 2960 0900 8c00dc'
-                                'aa 4df965 8ef965 2df965 f043 8dfa65 0a0a b015 0ab003 4cfd0b')
-            assert head==bytes.fromhex('8d21d0 ac00dc a9ff 8d00dc ad01dc 8d4108 a9fe 8d00dc ad01dc 4900 2970 8c00dc'
-                                       'aa 4df965 8ef965 2df965 f045 8dfa65')
-            boss=scan[0x862-0x827:0x871-0x827]
-            new=fixed+boss+tail
-            assert len(new)==len(scan)-1
-            arrow_operand=0x827+fixed.index(b'\x09\x00')+1
-            assert fixed[0x840-0x827-1:0x840-0x827+1]==b'\x49\x00'
-            path.write_bytes(data[:2]+seed+new+b'\xea')
-            segment['path']=str(path)
-    for segment in trainer['segments']:
-        if segment['start']>=0x899:
-            patch('game-core-low',segment['start'],Path(segment['path']).read_bytes()[2:],
+        if segment['name']=='level-skip':
+            patch('game-core-low',segment['start'],(ROOT/segment['path']).read_bytes()[2:],
                   'Original-derived level-completion adapter for the optional level-skip hotkey.')
-    patch('game-core-low',0xb1b,bytes.fromhex('d00a')+bytes.fromhex('aa290249028d')+arrow_operand.to_bytes(2,'little')+bytes.fromhex('8a60'),
+    patch('game-core-low',0xb1b,b'\xd0\x0a'+raw[ts['KeysArrow']-0x819:ts['KeysArrowEnd']-0x819],
           'Skip former padding (file ID+1 is never 0); it now holds the helper that hands the left arrow key to the level skip.',b'\xea'*12)
     patch('game-core-low',0xbcc,bytes.fromhex('adfc6560'),
           'Return the status from the transient saver and its exact readback verification.')
@@ -260,8 +244,8 @@ def build(force_kernal=False,catalog_path=None,output_dir=None):
     error_data,error_symbols=assemble('src/loader/save-error.s',BUILD/'save-error.bin')
     er=pack(0x1e,'save-error-overlay',b'\x46\x73'+error_data);er['symbols']=error_symbols;auxiliary.append(er)
     frontend=build_frontend(BUILD/'game-symbols.inc')
-    options_asm,options=option_source();(BUILD/'options.s').write_text(options_asm)
-    options_bin,os=assemble(BUILD/'options.s',BUILD/'options.bin')
+    options_asm,options=option_source();(BUILD/'options.asm').write_text(options_asm)
+    options_bin,os=kickass(BUILD/'options.asm',BUILD/'options.bin')
     boot,bs=assemble('src/boot.s',BUILD/'boot-code.bin',[f'-DFORCE_KERNAL={int(force_kernal)}'])
     assert bs['BootStart']==0x80d and bs['BootCodeEnd']<=0x819
     assert syms['InitLoader']==0x9000 and syms['GameInitEnd']<0xb900
@@ -277,6 +261,13 @@ def build(force_kernal=False,catalog_path=None,output_dir=None):
     menu.update(embedded=True,storage='Bootstrap SFX and compressed cache inside ending1B; no separate menu DOS file')
     auxiliary.append(menu)
     cache=(ROOT/menu['packed']).read_bytes()[2:]
+    # The embedded menu needs no file ID; 1D is the game guide, loaded by the menu's D key.
+    kept=BUILD/'menu-overlay-packed.prg';kept.write_bytes((ROOT/menu['packed']).read_bytes())
+    menu.update(id='embedded',packed=str(kept.relative_to(ROOT)))
+    guide,guide_symbols=kickass(ROOT/'src/docs-v046.asm',BUILD/'docs.bin',[FRONTEND_BUILD])
+    assert guide_symbols['DocsEntry']==frontend['symbols']['DocsEntry']==0x2000 and guide[0]
+    auxiliary.append(pack(0x1d,'docs',b'\x00\x20'+guide))
+    assert auxiliary[-1]['dos_blocks']<=5,'The disk has room for five guide blocks'
     assert len(cache)<=0x73f9-0x6800,('Ending menu cache exceeds audited free range',len(cache))
     ending_controls=ending_control_patches(originals['ending'], bases['ending'].to_bytes(2,'little')+bytes(current['ending']))
     for p in ending_controls['patches']:
@@ -308,7 +299,7 @@ def build(force_kernal=False,catalog_path=None,output_dir=None):
         image[address-0x801:address-0x801+len(data)]=data
     put(0x801,boot)
     for segment in trainer['segments']:
-        if segment['start']<0x899:put(segment['start'],Path(segment['path']).read_bytes()[2:])
+        if segment['name']=='resident':put(segment['start'],(ROOT/segment['path']).read_bytes()[2:])
     for segment in backend['segments']:put(segment['start'],(ROOT/segment['path']).read_bytes()[2:])
     # Before the deferred native install, the already-resident adapters can
     # read persistent scores through the active ROM/cartridge hook. There is
@@ -344,7 +335,7 @@ def build(force_kernal=False,catalog_path=None,output_dir=None):
     blocks=sum(r.get('dos_blocks',0) for r in resources+auxiliary if not r.get('embedded'))+math.ceil(boot_packed.stat().st_size/254)+1
     assert blocks<=664,blocks
     report=dict(status='Krill integration candidate; native game and save qualification pending',
-        version='0.4.5',force_kernal=force_kernal,disk=str(disk.relative_to(ROOT)),disk_sha256=sha(disk.read_bytes()),
+        version='0.4.6',force_kernal=force_kernal,disk=str(disk.relative_to(ROOT)),disk_sha256=sha(disk.read_bytes()),
         d64_bytes=disk.stat().st_size,occupied_file_blocks=blocks,free_file_blocks=664-blocks,
         disk_layout='cc1541 modulo interleave4; ordinary DOS files',embedded_low_core=False,
         buffered_low_core_restore=True,boot_prg_bytes=boot_packed.stat().st_size,

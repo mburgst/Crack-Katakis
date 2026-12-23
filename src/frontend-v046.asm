@@ -1,35 +1,33 @@
-; Original-derived Katakis v0.4.5 frontend, menu replaced by the shared
-; TrainerMenuKit screen (kit binary at TM_BASE, built from TrainerMenu/).
-; All menu keyboard input is polled with IRQs off. No external crack code.
-                processor 6502
-                include "game-symbols.inc"
-                include "trainer-menu.inc"
-Master          = $65f2
-StartLevel      = $65f7
-ExtraOptions    = $65fb
-SaveResult      = $65fc
-ForceKernal     = $65fd
-SkipIntro       = $65fe
-MenuMemDepack   = $ceb0
-ApplyOptions    = $cc00
-LoaderReady     = $6703
-InitAvailable   = $6704
-ScoresLoaded    = $6705
-InstalledPolicy = $6706
-PendingAction   = $6707
-WarmScores      = $d000
-WarmOptions     = $d0f3
-WarmBootDevice  = $d100
-WarmScoresLoaded= $d101
-WarmAction      = $d102
-BackupScores    = $8f00
-                ifnconst WarmSfxExitOperand
-WarmSfxExitOperand = $090d
-                endif
-                org $c000
+.encoding "petscii_upper"
+// Original-derived Katakis v0.4.6 frontend, menu replaced by the shared
+// TrainerMenuKit screen (kit binary at TM_BASE, built from TrainerMenu/).
+// All menu keyboard input is polled with IRQs off. No external crack code.
+                #import "game-symbols.asm"
+                #import "trainer-menu-symbols.asm"
+.label Master = $65f2
+.label StartLevel = $65f7
+.label ExtraOptions = $65fb
+.label SaveResult = $65fc
+.label ForceKernal = $65fd
+.label SkipIntro = $65fe
+.label MenuMemDepack = $ceb0
+.label ApplyOptions = $cc00
+.label LoaderReady = $6703
+.label InitAvailable = $6704
+.label ScoresLoaded = $6705
+.label InstalledPolicy = $6706
+.label PendingAction = $6707
+.label WarmScores = $d000
+.label WarmOptions = $d0f3
+.label WarmBootDevice = $d100
+.label WarmScoresLoaded = $d101
+.label WarmAction = $d102
+.label BackupScores = $8f00
+.label DocsEntry = $2000        // guide, src/docs-v046.asm
+                * = $c000
 FrontendEntry:  jmp FrontendCold
-FrontendReenter:jmp FrontendReenterActual
-FrontendWarmEntry:jmp FrontendWarmActual
+FrontendReenter: jmp FrontendReenterActual
+FrontendWarmEntry: jmp FrontendWarmActual
 FrontendCold:   sei
                 cld
                 ldx #$ff
@@ -56,8 +54,8 @@ FE_Defaults:    sta Master,x
                 jsr TM_COLD
                 jmp KitDispatch
 
-; A warm SFX reload patches its own embedded exit target to this third fixed
-; entry. No random-RAM cookie is interpreted on a normal cold boot.
+// A warm SFX reload patches its own embedded exit target to this third fixed
+// entry. No random-RAM cookie is interpreted on a normal cold boot.
 FrontendWarmActual:
                 sei
                 cld
@@ -86,27 +84,27 @@ WarmRestoreOptions:
                 sta PendingAction
                 lda #0
                 sta LoaderReady
-; A warm bootstrap is loaded only after the requested policy changed.
-; New AUTO therefore follows KERNAL (no native reset to wait for); new KERNAL
-; follows AUTO (possibly native, including its uninstall/drive reset).
-; Values 1/2 both mean installer available; only 2 enables the reset poll.
+// A warm bootstrap is loaded only after the requested policy changed.
+// New AUTO therefore follows KERNAL (no native reset to wait for); new KERNAL
+// follows AUTO (possibly native, including its uninstall/drive reset).
+// Values 1/2 both mean installer available; only 2 enables the reset poll.
                 lda ForceKernal
                 clc
                 adc #1
                 sta InitAvailable
                 lda #$36
                 sta $01
-; The ending's old IRQ vector points inside its now-replaced RAM. Re-running
-; IOINIT/CINT here would enable IRQs and jump into that dead handler. Keep the
-; masked sources from MenuLock and restore text registers through MenuScreen.
+// The ending's old IRQ vector points inside its now-replaced RAM. Re-running
+// IOINIT/CINT here would enable IRQs and jump into that dead handler. Keep the
+// masked sources from MenuLock and restore text registers through MenuScreen.
                 lda #0
                 sta $9d
                 jsr MenuScreen
                 lda PendingAction
                 cmp #3
                 bne WarmNotMenu
-; After the ending the bundled kit was gone: this reload brought it back.
-; The live loader policy stays; a native drive program may still be resident.
+// After the ending the bundled kit was gone: this reload brought it back.
+// The live loader policy stays; a native drive program may still be resident.
                 lda #2
                 sec
                 sbc ForceKernal
@@ -122,11 +120,11 @@ WarmNotMenu:    jsr ShowLoading
                 jmp StartGameAction
 WarmResumeEnding:
                 jmp PreviewEndingAction
-; The ending restored only this $C000 block from its cache.
-; After a completed game, behave like the original: its final fire restarts
-; the game from side A. Here: a new game with the kept options (intro as set),
-; no menu. After the menu's E preview, return to the menu: reload the one
-; bootstrap file (scores and options kept by the warm path) for the kit.
+// The ending restored only this $C000 block from its cache.
+// After a completed game, behave like the original: its final fire restarts
+// the game from side A. Here: a new game with the kept options (intro as set),
+// no menu. After the menu's E preview, return to the menu: reload the one
+// bootstrap file (scores and options kept by the warm path) for the kit.
 FrontendReenterActual:
                 sei
                 cld
@@ -146,7 +144,7 @@ ReenterMenu:    jsr EnsureHighscores
                 sta PendingAction
                 jmp ReloadWarmBootstrap
 
-; Back from a dialog: the kit keeps its values and cursor.
+// Back from a dialog: the kit keeps its values and cursor.
 FrontendRender: sei
                 cld
                 ldx #$ff
@@ -168,11 +166,11 @@ KD_NotReset:    cmp #3
 KD_NotEnding:   cmp #4
                 bne KD_Start
                 jsr MenuScreen
-                jmp FrontendHelp
+                jmp FrontendDocs
 KD_Start:       jsr MenuScreen
                 jmp FrontendStartGame
 
-; Warm return: hand the kept options back to the kit's value bytes.
+// Warm return: hand the kept options back to the kit's value bytes.
 ImportOptions:  ldx #5
 IO_Flags:       ldy SettingOffsets,x
                 lda $6500,y
@@ -194,8 +192,8 @@ IO_Flags:       ldy SettingOffsets,x
                 lda SkipIntro
                 sta TM_VAL_INTRO
                 rts
-; Scores are the only deliberately mutable disk input. Read them on demand,
-; rather than adding another serial transfer before the trainer is visible.
+// Scores are the only deliberately mutable disk input. Read them on demand,
+// rather than adding another serial transfer before the trainer is visible.
 EnsureHighscores:
                 lda ScoresLoaded
                 bne ScoresAlreadyLoaded
@@ -218,8 +216,8 @@ ScoresAlreadyLoaded:
                 sta $01
                 rts
 
-; The bootstrap already contains the initializer. Install once, on first use;
-; Low02 preserves the live backend, so no second install is needed after it.
+// The bootstrap already contains the initializer. Install once, on first use;
+// Low02 preserves the live backend, so no second install is needed after it.
 EnsureLoader:
                 lda LoaderReady
                 beq InstallAvailableLoader
@@ -245,17 +243,17 @@ LoaderAlreadyReady:
                 sta $01
                 rts
 
-; R resets use the currently installed policy, as before. If no backend has
-; ever been installed, the pristine bootstrap initializer is still available.
+// R resets use the currently installed policy, as before. If no backend has
+// ever been installed, the pristine bootstrap initializer is still available.
 EnsureMenuLoader:
                 lda LoaderReady
                 beq InstallAvailableLoader
                 rts
 
-; Reuse the one physical bootstrap file for a later policy change. The raw
-; SFX load must end below the permanent backend/font (asserted by the builder).
-; State is stashed in RAM under I/O; both the output ending before $D000 and
-; the relocated compressed source starting at/above $D200 are build gates.
+// Reuse the one physical bootstrap file for a later policy change. The raw
+// SFX load must end below the permanent backend/font (asserted by the builder).
+// State is stashed in RAM under I/O; both the output ending before $D000 and
+// the relocated compressed source starting at/above $D200 are build gates.
 ReloadWarmBootstrap:
                 jsr ShowLoading
                 jsr MenuLock
@@ -305,8 +303,8 @@ ShowLoading:    lda #$36
 
 MenuScreen:     lda #$36
                 sta $01
-; FF81 also reinitializes CIA/IEC. After installing a fastloader, restore the
-; text display through public CHROUT clear-screen without resetting the bus.
+// FF81 also reinitializes CIA/IEC. After installing a fastloader, restore the
+// text display through public CHROUT clear-screen without resetting the bus.
                 lda #3
                 sta $9a
                 lda #0
@@ -342,9 +340,9 @@ MenuScreen:     lda #$36
                 lda #147
                 jsr $ffd2
                 rts
-; ROM screen output can re-enable IRQs. A nested ROM UDTIM while SCNKEY
-; selects all keyboard rows can latch V/N as false STOP ($91=$7F). Protect
-; both manual scan entries; the following disk operation keeps its real STOP.
+// ROM screen output can re-enable IRQs. A nested ROM UDTIM while SCNKEY
+// selects all keyboard rows can latch V/N as false STOP ($91=$7F). Protect
+// both manual scan entries; the following disk operation keeps its real STOP.
 ReadKey:        sei
                 jsr $ff9f
                 jmp $ffe4
@@ -363,12 +361,27 @@ FE_ReturnWait:  jsr ReadKey
                 cmp #13
                 bne FE_ReturnWait
                 jmp FrontendRender
-FrontendHelp:   lda #<HelpText
-                ldy #>HelpText
-                jsr PrintString
-                jmp WaitReturn
+// The guide is file 1D. It is loaded once; the boot program clears its first byte.
+FrontendDocs:   lda DocsEntry
+                bne DocsLoaded
+                jsr ShowLoading
+                jsr MenuLock
+                lda #0
+                sta $9d
+                lda #$35
+                sta $01
+                lda GameBootDevice
+                sta $ba
+                lda #$1d
+                jsr BackendLoadPacked
+                sei
+                bcc DocsLoaded
+                jmp GameLoaderFailure
+DocsLoaded:     jsr MenuScreen
+                jsr DocsEntry
+                jmp FrontendRender
 
-; Display the original ten 24-byte records in a native text panel.
+// Display the original ten 24-byte records in a native text panel.
 ShowScores:     jsr EnsureHighscores
                 lda #<ScoreText
                 ldy #>ScoreText
@@ -498,10 +511,10 @@ ResetAlreadyDefault:
                 lda #<AlreadyDefaultText
                 ldy #>AlreadyDefaultText
 ResetMessage:   jsr PrintString
-ResetStatusWait:jmp WaitReturn
+ResetStatusWait: jmp WaitReturn
 ResetCancelled: jmp FrontendRender
 
-; A preallocated save and exact readback, before any game is launched.
+// A preallocated save and exact readback, before any game is launched.
 MenuSaveScores: jsr MenuLock
                 lda #$35
                 sta $01
@@ -517,8 +530,8 @@ MenuSaveScores: jsr MenuLock
                 lda #$1f
                 jsr $8000
                 bcs MenuSaveError
-; The saver returns success only after poisoned-buffer exact readback and
-; restores all game/menu ZP and pages2/3. Retain a local factory-table guard.
+// The saver returns success only after poisoned-buffer exact readback and
+// restores all game/menu ZP and pages2/3. Retain a local factory-table guard.
                 ldx #0
                 ldy #0
 MenuVerify:     lda $670f,y
@@ -540,8 +553,8 @@ MenuSaveError:  lda #1
                 lda #1
                 rts
 
-; Restore the patched, untrained low core using a decoder outside its range.
-; The compressed source is buffered above the destination ($6800+).
+// Restore the patched, untrained low core using a decoder outside its range.
+// The compressed source is buffered above the destination ($6800+).
 LoadBaselineLow:
                 jsr MenuLock
                 lda #$35
@@ -551,7 +564,7 @@ LoadBaselineLow:
                 lda #2
                 jsr BackendLoadRaw
                 bcc MenuBufferDone
-MenuLoadFailure:jmp GameLoaderFailure
+MenuLoadFailure: jmp GameLoaderFailure
 MenuBufferDone: ldx #0
 MenuSaveFont:   lda $6188,x
                 sta RuntimeFontBackup,x
@@ -561,8 +574,8 @@ MenuSaveFont:   lda $6188,x
                 lda #$68
                 ldx #0
                 jsr MenuMemDepack
-; Exact untrained low-core checkpoint, before live decoder self-modification
-; from the preceding request is restored for loading the fresh initializer.
+// Exact untrained low-core checkpoint, before live decoder self-modification
+// from the preceding request is restored for loading the fresh initializer.
 FrontendBaselineRestored:
                 ldx #0
 MenuRestoreFont:
@@ -590,8 +603,8 @@ PreviewEndingAction:
                 jsr GameLoadPacked
                 jmp $73f9
 FrontendStartGame:
-; A held menu-start key must not immediately dismiss the original intro.
-; Render/reentry also uses this combined release wait before accepting input.
+// A held menu-start key must not immediately dismiss the original intro.
+// Render/reentry also uses this combined release wait before accepting input.
                 jsr WaitRelease
                 lda #1
                 sta PendingAction
@@ -653,58 +666,63 @@ FE_Print:       lda ($fb),y
                 inc $fc
                 jmp FE_Print
 FE_PrintDone:   rts
-SettingOffsets:dc.b $f2,$f3,$f4,$f5,$f6,$f8
-MenuIndex:      dc.b 0
-HighscoreName:  dc.b $31,$46
-LoadingText:    dc.b 159,"LOADING - PLEASE WAIT...",0
-HelpText:       dc.b 147,159,"KATAKIS - CONTROLS",13,13
-                dc.b 5,95," SKIP LEVEL  F3 DEFEAT BOSS",13
-                dc.b "F5 CLEAR ENEMIES   F7 ORIGINAL PAUSE",13,13
-                dc.b "2 LIVES  3 IMMUNITY  4 SHIELD: SWITCH",13
-                dc.b "ON (GREEN) AND OFF (GREY) WHILE PLAYING",13
-                dc.b "ALL KEYS BUT F7 NEED MASTER ON.",13
-                dc.b "SATELLITE: BASE POD AT EACH SPAWN.",13
-                dc.b "ONE-HIT: HIT THE ORIGINAL WEAK POINT.",13
-                dc.b "SHIELD: PICKUP FIRST, NO TIME LIMIT.",13
-                dc.b "MAXIMUM GEAR TAKES PRIORITY OVER POD.",13,13
-                dc.b "SCORES RESET ONLY AFTER Y CONFIRM.",13
-                dc.b "RESET WRITES THE CURRENT BOOT DEVICE.",13
-                dc.b "ENDING: SPACE OR EITHER FIRE TO MENU",13
-                dc.b "AFTER THE ORIGINAL ENDING FINISHES.",13,13
-                dc.b "LOADER BY KRILL. AUTO OR KERNAL.",13
-                dc.b "DEFAULTS: NO AIDS, LEVEL 1, SHOW INTRO.",13,13
-ReturnText:     dc.b 159,"RETURN: BACK TO THE MENU",0
-ScoreText:      dc.b 147,159,"KATAKIS - CURRENT HIGH SCORES",13,0
-ResetText:      dc.b 147,159,"RESET HIGH SCORES?",13,13
-                dc.b 5,"RESTORE ORIGINAL DEFAULT TABLE AND SAVE",13
-                dc.b "ON THE CURRENT BOOT DEVICE?",13,13
-                dc.b "Y CONFIRM    N CANCEL",0
-ResetSavedText: dc.b 147,159,"ORIGINAL HIGH SCORES RESTORED AND SAVED",13,13
-                dc.b "RETURN: BACK TO OPTIONS",0
-ResetFailedText:dc.b 147,28,"SAVE FAILED - OLD SCORES RETAINED",13,13
-                dc.b "RETURN: BACK TO OPTIONS",0
+SettingOffsets: .byte $f2, $f3, $f4, $f5, $f6, $f8
+MenuIndex:      .byte 0
+HighscoreName:  .byte $31, $46
+LoadingText:    .byte 159
+                .text "LOADING - PLEASE WAIT..."
+                .byte 0
+ReturnText:     .byte 159
+                .text "RETURN: BACK TO THE MENU"
+                .byte 0
+ScoreText:      .byte 147, 159
+                .text "KATAKIS - CURRENT HIGH SCORES"
+                .byte 13, 0
+ResetText:      .byte 147, 159
+                .text "RESET HIGH SCORES?"
+                .byte 13, 13
+                .byte 5
+                .text "RESTORE ORIGINAL DEFAULT TABLE AND SAVE"
+                .byte 13
+                .text "ON THE CURRENT BOOT DEVICE?"
+                .byte 13, 13
+                .text "Y CONFIRM    N CANCEL"
+                .byte 0
+ResetSavedText: .byte 147, 159
+                .text "ORIGINAL HIGH SCORES RESTORED AND SAVED"
+                .byte 13, 13
+                .text "RETURN: BACK TO OPTIONS"
+                .byte 0
+ResetFailedText: .byte 147, 28
+                .text "SAVE FAILED - OLD SCORES RETAINED"
+                .byte 13, 13
+                .text "RETURN: BACK TO OPTIONS"
+                .byte 0
 AlreadyDefaultText:
-                dc.b 147,159,"HIGH SCORES ALREADY AT ORIGINAL DEFAULT",13,13
-                dc.b "NO DISK WRITE NEEDED.",13,13,"RETURN: BACK TO OPTIONS",0
-DefaultScores:  incbin "default-hi.bin"
+                .byte 147, 159
+                .text "HIGH SCORES ALREADY AT ORIGINAL DEFAULT"
+                .byte 13, 13
+                .text "NO DISK WRITE NEEDED."
+                .byte 13, 13
+                .text "RETURN: BACK TO OPTIONS"
+                .byte 0
+DefaultScores:  .import binary "default-hi.bin"
 FrontendCodeEnd:
-                if FrontendCodeEnd > $cb00
-                err
-                endif
-                org $cb00
-                include "ingame_keys.s"
-                org $cda0
+                .errorif FrontendCodeEnd > $cb00, "frontend reaches the in-game keys"
+                .fill $cb00-*, $ff
+                #import "ingame_keys.asm"
+                .fill $cda0-*, $ff
 RuntimeFontBackup:
-                ds.b $e7,0
-; The font backup ends at $CE87. Input code fits in its existing 41-byte gap
-; before the fixed decoder. Keep it outside ApplyOptions and the backup.
+                .fill $e7, 0
+// The font backup ends at $CE87. Input code fits in its existing 41-byte gap
+// before the fixed decoder. Keep it outside ApplyOptions and the backup.
 ReadFire:       lda $dc00
                 and $dc01
                 and #$10
                 rts
-; Only the main menu maps Space/fire to Return. SCNKEY runs first and leaves
-; row7 selected, so PB4 is Space/port1 and PA4 is port2. Mapping after SCNKEY
-; also prevents port1 fire's phantom F1 from reaching the option dispatcher.
+// Only the main menu maps Space/fire to Return. SCNKEY runs first and leaves
+// row7 selected, so PB4 is Space/port1 and PA4 is port2. Mapping after SCNKEY
+// also prevents port1 fire's phantom F1 from reaching the option dispatcher.
 ReadMenuKey:    jsr ReadKey
                 cmp #$20
                 beq FE_MenuStart
@@ -716,12 +734,8 @@ ReadMenuKey:    jsr ReadKey
 FE_MenuStart:   lda #13
                 rts
 MenuInputCodeEnd:
-                if * > $ceb0
-                err
-                endif
-                org $ceb0
-MemoryDepacker: incbin "menu-depacker.bin"
+                .errorif * > $ceb0, "input code reaches the decoder"
+                .fill $ceb0-*, $ff
+MemoryDepacker: .import binary "menu-depacker.bin"
 FrontendEnd:
-                if FrontendEnd > $d000
-                err
-                endif
+                .errorif FrontendEnd > $d000, "frontend reaches the I/O area"
