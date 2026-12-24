@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import subprocess, sys
 HERE = Path(__file__).resolve().parent
-PARTS = [('play', 'one'), ('play', 'two'), ('play', 'team'), ('crash', 'none'), ('crash', 'lives'), ('crash', 'immunity'), ('off',), ('pause',), ('skip',), ('levels',), ('gameover',)]
+PARTS = [('play', 'one'), ('play', 'two'), ('play', 'team'), ('crash', 'none'), ('crash', 'lives'), ('crash', 'immunity'), ('off',), ('pause',), ('skip',), ('levels',), ('gameover', 'off'), ('gameover', 'master'), ('gameover', 'key'), ('gameover', 'menuflag')]
 
 
 def job(cmd):

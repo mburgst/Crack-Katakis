@@ -5,8 +5,10 @@ import struct, sys
 import test_kit_menu as t
 from hidden_vice import HiddenViceBinary
 from keyboard_matrix import set_keys
+import os
+VER = os.environ.get('KATAKIS_VERSION', 'v046')   # build folder suffix, e.g. v047
 
-FB, DISK = t.ROOT / 'build/frontend-v046', t.ROOT / 'build/game-v046/katakis-auto.d64'
+FB, DISK = t.ROOT / f'build/frontend-{VER}', t.ROOT / f'build/game-{VER}/katakis-auto.d64'
 
 
 def main(machine):

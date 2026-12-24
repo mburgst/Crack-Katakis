@@ -9,17 +9,25 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT.parent/'TrainerMenuKit/tests'))
 from hidden_vice import HiddenViceBinary  # noqa: E402
 from keyboard_matrix import set_keys, KEYCODE  # noqa: E402
+import os
+VER = os.environ.get('KATAKIS_VERSION', 'v046')   # build folder suffix, e.g. v047
 KEYCODE['ARROWLEFT'] = 7*8 + 1         # top-left key, not cursor left
-SKIP, BOSS, NUKE = 0x0bfd, 0x0861, 0x0870   # entries of the three one-shot trainers
+NEW = VER >= 'v048'                     # v0.4.8: switches on F1/F3/F5, one-shots on C=/RETURN
+K1, K2, K3 = ('F1', 'F3', 'F5') if NEW else ('2', '3', '4')
+KBOSS, KNUKE = ('C=', 'RETURN') if NEW else ('F3', 'F5')
+SKIP, BOSS, NUKE = 0x0bfd, 0x0861, 0x0870   # entries of the three one-shot trainers (v0.4.6/7)
+if NEW:
+    _rt = {m[1]: int(m[2], 16) for m in re.finditer(r'\.label (\w+)=\$([0-9a-f]+)', next((ROOT/f'build/game-{VER}').glob('runtime_v*.sym')).read_text())}
+    SKIP, BOSS, NUKE = _rt['SkipLevel'], _rt['DefeatBoss'], _rt['NukeEnemies']
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
-DISK = ROOT/'build/game-v046/katakis-auto.d64'
-OUT = ROOT/'build/ingame-keys-tests'
-KIT = {n: int(x, 16) for n, x in re.findall(r'^(\w+)\s*=\s*\$([0-9a-fA-F]+)', (ROOT/'build/frontend-v046/kit/trainer-menu.labels').read_text(), re.M)}
+DISK = ROOT/f'build/game-{VER}/katakis-auto.d64'
+OUT = ROOT/('build/ingame-keys-tests' if VER == 'v046' else f'build/ingame-keys-tests-{VER}')
+KIT = {n: int(x, 16) for n, x in re.findall(r'^(\w+)\s*=\s*\$([0-9a-fA-F]+)', (ROOT/f'build/frontend-{VER}/kit/trainer-menu.labels').read_text(), re.M)}
 POLL = 0x108b                       # call site, once per frame
 LIVES, IMMUNE, SHIELD = 0x65f3, 0x65f4, 0x65f5
 CODE = [0x36af, 0x36d7, 0x3717, 0x3499, 0x2cd9]
-IMAGE = (ROOT/'build/frontend-v046/frontend.bin').read_bytes()
-SYM = {m[1]: int(m[2], 16) for m in re.finditer(r'^(\w+)\s+([0-9a-f]{4})\s', (ROOT/'build/frontend-v046/frontend.sym').read_text(), re.M)}
+IMAGE = (ROOT/f'build/frontend-{VER}/frontend.bin').read_bytes()
+SYM = {m[1]: int(m[2], 16) for m in re.finditer(r'^(\w+)\s+([0-9a-f]{4})\s', (ROOT/f'build/frontend-{VER}/frontend.sym').read_text(), re.M)}
 KEYS = IMAGE[SYM['KeysImage']-0xc000:][:SYM['KeysSize']]
 HOME = SYM['KeysTarget']             # resident switch code, below the F1/F3/F5 code at $0827
 CALL = f'20{HOME & 255:02x}{HOME >> 8:02x}'
@@ -93,7 +101,7 @@ class Test:
     def intact(self):
         """Resident switch code unchanged, its operand and state byte excluded."""
         now = bytearray(self.v.memory(HOME, HOME+len(KEYS)-1)); want = bytearray(KEYS)
-        for i in (SYM['KeysRow7']+1, SYM['KeysLast']): now[i-HOME] = want[i-HOME] = 0
+        for i in tuple(SYM[n]+o for n, o in (('KeysRow7', 1), ('KeysLast', 0)) if n in SYM and HOME <= SYM[n]+o < HOME+len(KEYS)): now[i-HOME] = want[i-HOME] = 0
         return now == want
 
 
@@ -141,7 +149,7 @@ def play(machine, snapshot='one'):
         t.frames(3)
         base = t.code()
         t.check('all switches off at start', t.state() == [0, 0, 0] and base == 'cececea9ce', base)
-        for key, i, on in (('2', 0, 'adadada9ce'), ('3', 1, 'cecece60ce'), ('4', 2, 'cececea9ad')):
+        for key, i, on in ((K1, 0, 'adadada9ce'), (K2, 1, 'cecece60ce'), (K3, 2, 'cececea9ad')):
             c = t.tap(key); s = [0, 0, 0]; s[i] = 1
             t.check(f'key {key} on, light green border', t.state() == s and t.code() == on and c == 13, [t.state(), t.code(), c])
             t.check('border back to black', t.v.memory(0xd020, 0xd020, 'io')[0] & 15 == 0)
@@ -156,7 +164,7 @@ def play(machine, snapshot='one'):
             t.joystick(value); t.frames(4); t.joystick(0); t.frames(2)
         t.check('stick released afterwards', t.v.memory(0xdc00, 0xdc00, 'io')[0] & 31 == 31)
         t.check('joystick 2 alone toggles nothing', t.state() == [0, 0, 0], t.state())
-        for key, i in (('2', 0), ('3', 1), ('4', 2)):
+        for key, i in ((K1, 0), (K2, 1), (K3, 2)):
             before = t.state(); before[i] ^= 1
             t.keys(key); t.frames(4)
             for value in (2, 0, 2, 8, 0, 1, 4, 0):
@@ -182,27 +190,27 @@ def crash(machine, *parts):
     for what in parts or ('none', 'lives', 'immunity'):
         with Test('crash-'+what, machine, 'one') as t:
             t.frames(3); lives = t.byte(0x40d6)
-            if what != 'none': t.tap({'lives': '2', 'immunity': '3'}[what])
+            if what != 'none': t.tap({'lives': K1, 'immunity': K2}[what])
             hit, dead, respawn = deaths(t, 1500)
             now = t.byte(0x40d6); detail = dict(hits=hit, deaths=dead, respawns=respawn, lives=[lives, now])
             if what == 'none': t.check('original: deaths cost lives', dead > 0 and now < lives, detail)
             if what == 'lives': t.check('lives kept over deaths', dead > 0 and respawn > 0 and now == lives, detail)
             if what == 'immunity': t.check('hits do not kill', hit > 0 and dead == 0 and now == lives, detail)
             if what == 'immunity':
-                t.tap('3'); h, d, r = deaths(t, 1500)
+                t.tap(K2); h, d, r = deaths(t, 1500)
                 t.check('off again: hits kill', d > 0, [h, d, r])
             t.check('code image intact', t.intact()); t.v.screenshot(t.dir/'end.png')
 
 
 def off(machine):
     with Test('off', machine, 'off') as t:
-        for k in '234':
+        for k in (K1, K2, K3):
             t.keys(k); t.frames(6); t.keys(); t.frames(6)
         t.check('master off: keys do nothing', t.state() == [0, 0, 0] and t.code() == 'cececea9ce', t.code())
         ids = [t.v.checkpoint(a, stop=False) for a in (SKIP, BOSS, NUKE)]
-        for k in ('ARROWLEFT', 'F1', 'F3', 'F5'):
+        for k in ('ARROWLEFT', KBOSS, KNUKE, 'SPACE', 'C='):
             t.keys(k); t.frames(6); t.keys(); t.frames(6)
-        n = [t.v.checkpoint_info(i)['hits'] for i in ids]; t.check('master off: left arrow, F1, F3, F5 do nothing', n == [0, 0, 0], n)
+        n = [t.v.checkpoint_info(i)['hits'] for i in ids]; t.check('master off: left arrow and one-shot keys do nothing', n == [0, 0, 0], n)
         t.check('master off: call site original', bytes(t.v.memory(POLL, POLL+2)).hex() == 'ada32e')
 
 
@@ -212,17 +220,17 @@ def pause(machine):
         t.frames(150)                               # F7 is ignored during the fade-in
         t.keys('F7'); t.frames(4); t.keys(); t.frames(4)
         t.check('F7 pauses', t.byte(0x24e) == 1)
-        t.tap('4'); t.check('switch works while paused', t.state() == [0, 0, 1])
+        t.tap(K3); t.check('switch works while paused', t.state() == [0, 0, 1])
         t.joystick(16); t.frames(4); t.joystick(0); t.frames(4)
         t.check('fire resumes', t.byte(0x24e) == 0)
     with Test('shield', machine, 'one') as t:
-        t.tap('3')                                  # immunity keeps the fixture ship alive
+        t.tap(K2)                                  # immunity keeps the fixture ship alive
         def active():
             t.v.write(0x2d16, b'\1'); t.v.write(0x2d13, b'\x40'); t.v.write(0x2d14, b'\2')
         active(); i = t.v.checkpoint(0x2cd9, stop=False); t.frames(60)
         n = t.v.checkpoint_info(i)['hits']; a = t.byte(0x2d13)
         t.check('shield off: timer runs down', n > 0 and a < 0x40, [n, a])
-        t.tap('4'); active(); t.frames(3); h0 = t.v.checkpoint_info(i)['hits']; t.frames(200)
+        t.tap(K3); active(); t.frames(3); h0 = t.v.checkpoint_info(i)['hits']; t.frames(200)
         n = t.v.checkpoint_info(i)['hits']-h0; a = t.byte(0x2d13)
         t.check('shield on: timer frozen', n > 0 and a == 0x40 and t.byte(0x2d16) == 1, [n, a])
 
@@ -237,7 +245,8 @@ def skip(machine):
         def press(key, frames=6):
             before = hits(); t.keys(key); t.frames(frames); t.keys(); t.frames(4)
             return [a-b for a, b in zip(hits(), before)]
-        for key, want in (('F1', [0, 0, 0]), ('F3', [0, 1, 0]), ('F5', [0, 0, 1]), ('RETURN', [0, 0, 0]), ('SPACE', [0, 0, 0]), ('2', [0, 0, 0])):
+        for key, want in ((KBOSS, [0, 1, 0]), (KNUKE, [0, 0, 1]), ('SPACE', [0, 0, 0]), ('2', [0, 0, 0]), ('Q', [0, 0, 0])) + ((('F7', [0, 0, 0]),) if NEW else (('F1', [0, 0, 0]), ('RETURN', [0, 0, 0]))):
+            if key == 'F7': continue                 # F7 is the game's pause, tested in pause()
             n = press(key, 30); t.check(f'{key} held 30 frames', n == want, n)
         for value in (1, 2, 4, 8, 16, 10):
             t.joystick(value); t.frames(4); t.joystick(0); t.frames(2)
@@ -257,7 +266,7 @@ def levels(machine):
     with Test('levels', machine, 'one') as t:
         t.v.write(0x349e, b'\xea'*5)                # fixture: ship survives; re-applied after core reloads
         t.frames(200)
-        t.tap('2'); t.tap('4')
+        t.tap(K1); t.tap(K3)
         want, seen = [1, 0, 1], [t.byte(0x200)]
         while True:
             t.keys('ARROWLEFT'); t.frames(4); t.keys()
@@ -266,7 +275,7 @@ def levels(machine):
             t.frames(150); seen.append(t.byte(0x200))
             hook = bytes(t.v.memory(POLL, POLL+2)).hex()
             t.check(f'level {seen[-1]+1}', t.intact() and hook == CALL and t.state() == want and t.code() == 'adadada9ad', [hook, t.state()])
-            t.tap('3'); t.check('  key 3 works here', t.state() == [1, 1, 1]); t.tap('3')
+            t.tap(K2); t.check(f'  key {K2} works here', t.state() == [1, 1, 1]); t.tap(K2)
         t.check('all 12 levels visited in order', seen == list(range(12)), seen)
         t.run(1500000); t.v.screenshot(t.dir/'ending.png')
         t.v.set_registers(PC=0x83b5)                # the ending's own final-fire continuation
@@ -275,26 +284,47 @@ def levels(machine):
         t.check('call site installed again', bytes(t.v.memory(POLL, POLL+2)).hex() == CALL)
 
 
-def gameover(machine):
-    """Lose all lives, high-score entry and save, then a second game: code and switches intact."""
-    with Test('gameover', machine, 'one') as t:
-        t.frames(200); t.tap('4')
+def gameover(machine, kind='master'):
+    """Lose all lives at the title: high-score entry and save only for untrained games.
+    kind: off = trainers off in the menu, master = trainers on but none used,
+    key = in-game trainer key 4 pressed, menuflag = a menu trainer byte set (keep upgrades)."""
+    trained = kind in ('key', 'menuflag')
+    with Test('gameover' if kind == 'master' else 'gameover-'+kind, machine, 'off' if kind == 'off' else 'one') as t:
+        t.frames(200)
+        if kind == 'key': t.tap(K3)                 # shield trainer switched on in the game
+        if kind == 'menuflag': t.v.write(0x65f6, b'\1')
+        t.check('trainer use recorded' if trained else 'no trainer recorded',
+                any(t.v.memory(0x65f3, 0x65fb)) == trained, bytes(t.v.memory(0x65f3, 0x65fb)).hex())
+        table = bytes(t.v.memory(0x670f, 0x670f+0xf0))
         t.v.write(0x40d6, b'\1')
         t.v.resume_until(0x3733, timeout=100)
         t.v.resume_until(0x646c, timeout=60); t.run(100000)
-        t.joystick(16); t.v.resume_until(0x71d5, timeout=100); t.joystick(0); t.run(500000)
-        for k in ('A', 'B', 'RETURN'):              # high-score name through the KERNAL keyboard routines
-            t.keys(k); t.run(60000); t.keys(); t.run(200000)
-        name = bytes(t.v.memory(0x670f+0, 0x670f+0xf0)); t.check('name typed', b'\1\2' in name, name[:32].hex())
-        t.v.screenshot(t.dir/'name.png')
-        t.keys('F1'); t.v.resume_until(0x7271, timeout=60); t.keys()        # F1 saves to disk
-        t.v.resume_until(0x72c0, timeout=100)
-        t.v.snapshot(OUT/f'{machine}-saved.vsf'); t.v.resume_until(0x6d1d, timeout=100); t.check('score saved and verified', t.byte(0x65fc) == 0, t.byte(0x65fc))
-        t.run(1000000); t.v.screenshot(t.dir/'title.png')
+        t.joystick(16); where = t.v.resume_until_any([0x71d5, 0x6f3c], timeout=100); t.joystick(0)
+        if trained:
+            t.check('no high-score entry after a trained game', where == 0x6f3c, hex(where))
+            t.run(1000000); t.v.screenshot(t.dir/'title.png')
+            t.check('score table unchanged', bytes(t.v.memory(0x670f, 0x670f+0xf0)) == table)
+        else:
+            t.check('high-score entry after an untrained game', where == 0x71d5, hex(where))
+            t.run(500000)
+            for k in ('A', 'B', 'RETURN'):              # high-score name through the KERNAL keyboard routines
+                t.keys(k); t.run(60000); t.keys(); t.run(200000)
+            name = bytes(t.v.memory(0x670f+0, 0x670f+0xf0)); t.check('name typed', b'\1\2' in name, name[:32].hex())
+            t.v.screenshot(t.dir/'name.png')
+            t.keys('F1'); t.v.resume_until(0x7271, timeout=60); t.keys()        # F1 saves to disk
+            t.v.resume_until(0x72c0, timeout=100)
+            t.v.snapshot(OUT/f'{machine}-saved.vsf'); t.v.resume_until(0x6d1d, timeout=100); t.check('score saved and verified', t.byte(0x65fc) == 0, t.byte(0x65fc))
+            t.run(1000000); t.v.screenshot(t.dir/'title.png')
+        if kind in ('off', 'master', 'menuflag'):
+            if kind != 'off': t.check('back at the title, code intact', t.intact())
+            t.keys('F1'); t.v.resume_until(0x0942, timeout=100); t.keys()
+            t.frames(50); t.check('second game starts', True)
+            return
         t.check('back at the title, code intact', t.intact())
         t.keys('F1'); t.v.resume_until(0x0942, timeout=100); t.keys()
-        t.frames(200); t.check('second game keeps the switch', t.state() == [0, 0, 1])
-        t.tap('4'); t.check('and the key still works', t.state() == [0, 0, 0] and t.code() == 'cececea9ce')
+        t.frames(200)
+        t.check('second game keeps the switch', t.state() == [0, 0, 1], t.state())
+        t.tap(K3); t.check('and the key still works', t.state() == [0, 0, 0] and t.code() == 'cececea9ce')
 
 
 if __name__ == '__main__':

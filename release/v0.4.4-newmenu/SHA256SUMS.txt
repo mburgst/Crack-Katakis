@@ -1,3 +1,0 @@
-897d4b2dc78e3126d192e7a56f9fbf9d7e29fc3b0dfd8f5fee94759b5b6496b9 *Katakis_Ultimate_v0.4.4-newmenu.d64
-e89bed85aefaaa3a1db445ae37f5400d57c66c11cfc4d00dcf67f81b3221651d *menu-pal.png
-1c02c8ce1ca1b4e81b5dca841db4ad46cd7fa85c26d35d80caaa5d231b91fae2 *scores-pal.png

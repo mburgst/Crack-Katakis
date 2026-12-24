@@ -6,12 +6,14 @@ either port, alone and with a switch key held, must toggle exactly what was pres
 from pathlib import Path
 import re
 from py65.devices.mpu6502 import MPU
+import os
+VER = os.environ.get('KATAKIS_VERSION', 'v046')   # build folder suffix, e.g. v047
 ROOT = Path(__file__).resolve().parents[1]
-RAW = (ROOT/'build/frontend-v046/frontend.bin').read_bytes()
-SYM = {m[1]: int(m[2], 16) for m in re.finditer(r'^(\w+)\s+([0-9a-f]{4})\s', (ROOT/'build/frontend-v046/frontend.sym').read_text(), re.M)}
+RAW = (ROOT/f'build/frontend-{VER}/frontend.bin').read_bytes()
+SYM = {m[1]: int(m[2], 16) for m in re.finditer(r'^(\w+)\s+([0-9a-f]{4})\s', (ROOT/f'build/frontend-{VER}/frontend.sym').read_text(), re.M)}
 HOME = SYM['KeysTarget']
 HELPER = bytes.fromhex('aa290249028d44088a60')   # $0b1d, as installed by build_game_v046.py
-LOW = (ROOT/'build/game-v046/trainer-resident.prg').read_bytes()[2:]
+LOW = (ROOT/f'build/game-{VER}/trainer-resident.prg').read_bytes()[2:]
 KEYS = {'ARROW': (7, 1), 'F1': (0, 4), 'F3': (0, 5), 'F5': (0, 6), '2': (7, 3), '3': (1, 0), '4': (1, 3)}
 OPS = {0x36af: 0xce, 0x36d7: 0xce, 0x3717: 0xce, 0x3499: 0xa9, 0x2cd9: 0xce}
 
@@ -35,7 +37,7 @@ def machine():
     for a, x in OPS.items(): m[a] = x
     m[0xdc00] = 0x7f; m[0x2ea3] = 0x80
     m[0xb1d:0xb1d+len(HELPER)] = list(HELPER); m[0x827:0x827+len(LOW)-14] = list(LOW[14:]); m[0xbfd] = 0x60
-    core = (ROOT/'build/game-v046/resources/02-game-core-low.prg').read_bytes()[2:]
+    core = (ROOT/f'build/game-{VER}/resources/02-game-core-low.prg').read_bytes()[2:]
     assert core[0xb1d-0x899:0xb27-0x899] == HELPER
     cpu = MPU(memory=m); call(cpu, SYM['InstallKeys'])
     assert m[0x108b:0x108e] == [0x20, HOME & 255, HOME >> 8] and m[0xf61:0xf64] == [0x20, 0x27, 0x08]

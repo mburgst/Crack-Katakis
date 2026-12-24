@@ -13,14 +13,9 @@ releases were only researched as comparison targets (`release/RELEASE-NOTES-AND-
 
 ## Release
 
-Current version: **v0.4.6** in `release/v0.4.6/` (D64 only). The table lists v0.4.4, the last
-version with a D81 and the full qualification set.
-
-| File | Description |
-|------|-------------|
-| `release/v0.4.4/Katakis_Ultimate_v0.4.4-preview.d64` | One-side 1541 disk: 32 DOS files, 655 blocks used |
-| `release/v0.4.4/Katakis_Ultimate_v0.4.4-preview.d81` | 1581 version |
-| `release/v0.4.4/QUALIFICATION.json` | Native VICE qualification summary |
+Current version: **v0.4.8** in `release/v0.4.8/`: `Katakis_Ultimate_v0.4.8.d64` (one-side
+1541 disk, 664 blocks used, 0 free) and `SHA256SUMS.txt`. Older release folders were
+removed from the repository on 2026-12-24; they are in the Git history.
 
 **Start:** `LOAD"*",8,1` and `RUN` (any device number). Joystick in port 2.
 
@@ -33,8 +28,33 @@ weak-point hit fatal. Key 8 selects the loader (AUTO = Krill native, KERNAL = RO
 loading for SD2IEC and cartridges), 9 toggles the original presentation, V shows the
 high scores, E previews the ending.
 
-In game (master on): left arrow (the top-left key; F1 up to v0.4.4) skips the level, F3
-triggers the boss defeat, F5 destroys ordinary enemies, F7 pauses.
+In game (master on, since v0.4.8):
+
+| Key | Effect |
+|-----|--------|
+| F1 | Unlimited lives on/off |
+| F3 | Collision immunity on/off |
+| F5 | Unlimited shield on/off |
+| C= | Defeat the boss |
+| RETURN | Destroy ordinary enemies |
+| Left arrow (top left) | Skip the level |
+
+F7 stays the original pause and SPACE the satellite key. While F1, F3 or F5 is held the
+border is light green (now on) or grey (now off).
+
+### Easier trainer keys (v0.4.8)
+
+The in-game keys follow the rule of all these cracks: the switchable trainers sit on F1, F3
+and F5 (up to v0.4.7 on 2, 3 and 4), the two one-shot trainers on C= and RETURN (before F3
+and F5), the level skip stays on the left arrow key. The one-shot code no longer reads the
+keyboard itself: the in-game key scan reads rows 0 and 7 once per frame, only when no
+joystick line is low, and hands the two rows over. The guide page "Trainer keys" lists the
+new keys. Build: `python tools/build_game_v048.py`. Tests: `KATAKIS_VERSION=v048`, then
+`python tests/ingame_keys.py start pal|ntsc` and `python tests/run_ingame_keys.py`; all 30
+parts passed in hidden VICE on PAL and NTSC with a 1541 (player modes, every key, joystick
+cross-talk, crashes, pause, shield, all 12 levels, the ending, four game-over cases with and
+without trainers). Not tested: real hardware.
+
 
 ### New menu (v0.4.4-newmenu)
 
@@ -50,6 +70,23 @@ at `$B000`, outside the ending's menu cache), all choices and scores are kept. B
 `python TrainerMenu/test_kit_menu.py` (hidden VICE, PAL and NTSC: hotkeys, scores,
 ending return to the menu and the original restart after a completed game, options in
 `$65F2-$65FE`, game start). Disk 659 blocks, 5 free.
+
+### High scores only without trainers, PLAYER prompt fixed (v0.4.7)
+
+`release/v0.4.7/Katakis_Ultimate_v0.4.7.d64` changes two things against v0.4.6:
+
+- A high score counts only in a game without trainers. If any trainer was set in the menu,
+  or a trainer key (since v0.4.8 F1, F3, F5, C=, RETURN, left arrow) was pressed during the game, the game ends
+  without name entry and the table on disk stays as it was. Menu key R still resets the table.
+  The check sits in front of the game's own qualification routine (`src/fixes/score_gate.asm`).
+- The "PLAYER 1/2" prompt in alternating two-player mode is readable again. Its sprite source
+  lay under the Dali depacker; it is now rebuilt from a compact copy before the prompt is shown
+  (`src/fixes/player_prompt.asm`), byte-identical to the original sprite.
+- The guide page "Loading and saving" says so. The disk is still full (664 blocks, 0 free).
+- Build: `python tools/build_game_v047.py`. Tests: as for v0.4.6 with `KATAKIS_VERSION=v047`;
+  `tests/run_ingame_keys.py` now also plays four game-over cases per system (no trainers,
+  menu trainer, trainer key in the game, menu flag) and checks name entry and the score file.
+  Passed in hidden VICE on PAL and NTSC with a 1541. Not tested: real hardware.
 
 ### Game guide (v0.4.6)
 
@@ -94,8 +131,8 @@ switches once, and joystick directions in either port cannot trigger a key.
 - Fixed as well: with trainers on, the port 2 direction stuck after release in team mode (F5).
 - Memory: the key code is resident at `$0799-$0826`. The zero-page backup that used
   to live there is gone; `$90-$FF` is parked at `$0110-$017F` only while files load.
-- Known, not fixed: in alternating two-player mode the "PLAYER 1/2" prompt shows
-  garbage instead of "PL". The depacker overwrites that sprite; older versions have it too.
+- Known, not fixed here: in alternating two-player mode the "PLAYER 1/2" prompt shows
+  garbage instead of "PL". The depacker overwrites that sprite (fixed in v0.4.7).
 - Disk 661 blocks, 3 free. Its build script is in the Git history. Passed in hidden VICE on
   PAL and NTSC with a 1541: all three player modes, crashes with and without immunity,
   pause, all 12 levels by level skip, game over with score save, ending.
