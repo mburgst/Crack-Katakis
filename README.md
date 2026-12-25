@@ -27,6 +27,7 @@ loader. No other group's crack, patch, trainer or asset was used as build input.
 | File in `release/v0.4.9/` | Content |
 |------|---------|
 | `Katakis_Ultimate_v0.4.9.d64` | One side for a 1541 (664 blocks, disk full) |
+| `Katakis_Ultimate_v0.4.9.d81` | The same for a 1581 |
 | `SHA256SUMS.txt` | Checksums |
 
 `LOAD"*",8,1` and `RUN`, joystick in port 2.
@@ -80,8 +81,9 @@ Hidden VICE 3.10, PAL and NTSC, 1541: menu, every guide page, all three
 player modes, every trainer key with joystick cross-talk, crashes with and without
 immunity, pause, shield, all 12 levels by level skip, the ending, four game-over cases
 with and without trainers including the saved high score. Not tested: real hardware,
-a complete playthrough without level skip. There is no 1581 version: on an emulated
-1581 the loader of this build stops at the second level (see the changelog).
+a complete playthrough without level skip. 1581 (`tests/drive_1581.py`, without
+snapshots, which a true-drive 1581 does not survive): all 12 levels, the ending, a new
+game, a high score saved and read back after a cold start, PAL and NTSC.
 
 ## Building
 

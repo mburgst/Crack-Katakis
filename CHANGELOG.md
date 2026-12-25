@@ -11,10 +11,13 @@ Newest first. Each version is a new release folder; older folders are in the Git
 - Build: `python tools/build_game_v049.py`. Tests: `KATAKIS_VERSION=v049`, then
   `tests/ingame_keys.py start pal|ntsc`, `tests/run_ingame_keys.py` (30 parts) and
   `TrainerMenu/test_guide.py pal|ntsc`.
-- A D81 made from this D64 was tried on an emulated 1581: the menu and the first level
-  load, but the next level does not (Krill's drive code in this build stops with a load
-  error). So there is still no 1581 version; `KATAKIS_DRIVE=1581` in the tests runs such
-  a D81.
+- **1581 version** `Katakis_Ultimate_v0.4.9.d81`: the same files as the D64, made by
+  `tools/d64_to_d81.py`. The loader already supports the 1581. An earlier test that
+  stopped at the second level was wrong: VICE snapshots do not restore a true-drive 1581
+  in a usable state, so the snapshot-based tests cannot run on it. `tests/drive_1581.py`
+  boots the D81 and plays straight through instead: all 12 levels by level skip, the
+  ending, a new game, a high score saved and read back after a cold start, PAL and NTSC,
+  all passed.
 
 ## v0.4.8: easier trainer keys
 
