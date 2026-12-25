@@ -85,6 +85,8 @@ a complete playthrough without level skip. 1581 (`tests/drive_1581.py`, without
 snapshots, which a true-drive 1581 does not survive): all 12 levels, the ending, a new
 game, a high score saved and read back after a cold start, PAL and NTSC.
 
+A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
+
 ## Building
 
 ```bat
