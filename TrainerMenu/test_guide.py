@@ -44,7 +44,7 @@ def main(machine):
         values = lambda: list(v.memory(k['tm_values'], k['tm_values'] + 17))
         v.resume_until(0xa474, timeout=60); v.key_buffer(b'LOAD"*",8,1\rRUN\r')
         v.resume_until(k['tm_frame'], timeout=180); device(0); frames(20)
-        for name in ('1', '3', '8', '9'): key(name)
+        for name in (('T', '2', 'L', 'I') if VER >= 'v049' else ('1', '3', '8', '9')): key(name)
         want = values()
         key('R', until=k['tm_exit']); v.resume_until(f['ResetConfirm'], timeout=120)
         for _ in range(5): v.run_instructions(20000)

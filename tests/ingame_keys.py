@@ -15,13 +15,17 @@ KEYCODE['ARROWLEFT'] = 7*8 + 1         # top-left key, not cursor left
 NEW = VER >= 'v048'                     # v0.4.8: switches on F1/F3/F5, one-shots on C=/RETURN
 K1, K2, K3 = ('F1', 'F3', 'F5') if NEW else ('2', '3', '4')
 KBOSS, KNUKE = ('C=', 'RETURN') if NEW else ('F3', 'F5')
+ON_COL, OFF_COL, ON_NAME, OFF_NAME = (5, 2, 'green', 'red') if VER >= 'v049' else (13, 12, 'light green', 'grey')
+MK_MASTER, MK_INTRO = ('T', 'I') if VER >= 'v049' else ('1', '9')   # menu keys
 SKIP, BOSS, NUKE = 0x0bfd, 0x0861, 0x0870   # entries of the three one-shot trainers (v0.4.6/7)
 if NEW:
     _rt = {m[1]: int(m[2], 16) for m in re.finditer(r'\.label (\w+)=\$([0-9a-f]+)', next((ROOT/f'build/game-{VER}').glob('runtime_v*.sym')).read_text())}
     SKIP, BOSS, NUKE = _rt['SkipLevel'], _rt['DefeatBoss'], _rt['NukeEnemies']
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
-DISK = ROOT/f'build/game-{VER}/katakis-auto.d64'
-OUT = ROOT/('build/ingame-keys-tests' if VER == 'v046' else f'build/ingame-keys-tests-{VER}')
+DRIVE = os.environ.get('KATAKIS_DRIVE', '1541')   # 1581: the D81 made by tools/d64_to_d81.py
+EXT = 'd81' if DRIVE == '1581' else 'd64'
+DISK = ROOT/f'build/game-{VER}/katakis-auto.{EXT}'
+OUT = ROOT/('build/ingame-keys-tests' if VER == 'v046' else f'build/ingame-keys-tests-{VER}' + ('-1581' if DRIVE == '1581' else ''))
 KIT = {n: int(x, 16) for n, x in re.findall(r'^(\w+)\s*=\s*\$([0-9a-fA-F]+)', (ROOT/f'build/frontend-{VER}/kit/trainer-menu.labels').read_text(), re.M)}
 POLL = 0x108b                       # call site, once per frame
 LIVES, IMMUNE, SHIELD = 0x65f3, 0x65f4, 0x65f5
@@ -38,11 +42,11 @@ class Test:
         self.name, self.machine = f'{machine}-{part}', machine
         self.dir = OUT/self.name
         self.dir.mkdir(parents=True, exist_ok=True)
-        disk = self.dir/'working.d64'
+        disk = self.dir/f'working.{EXT}'
         shutil.copyfile(DISK, disk)
         self.checks, self.snapshot = [], snapshot
         self.v = HiddenViceBinary(VICE, self.dir/'vice.log', machine=machine, extra_cli=[
-            '-speed', '0', '-drive8type', '1541', '-drive8truedrive', '+autostart-handle-tde', '-8', str(disk)])
+            '-speed', '0', '-drive8type', DRIVE, '-drive8truedrive', '+autostart-handle-tde', '-8', str(disk)])
 
     def __enter__(self):
         self.v.__enter__()
@@ -121,7 +125,7 @@ def start(machine):
     for master in (True, False):
         with Test('start' if master else 'startoff', machine) as t:
             v = t.v
-            f = menu(t, ('1', '9') if master else ('9',))
+            f = menu(t, (MK_MASTER, MK_INTRO) if master else (MK_INTRO,))
             if master: v.screenshot(t.dir/'menu.png')
             t.keys('RETURN'); v.resume_until(KIT['tm_exit'], timeout=60); t.keys()
             v.resume_until(0x64c7, timeout=60)
@@ -151,10 +155,10 @@ def play(machine, snapshot='one'):
         t.check('all switches off at start', t.state() == [0, 0, 0] and base == 'cececea9ce', base)
         for key, i, on in ((K1, 0, 'adadada9ce'), (K2, 1, 'cecece60ce'), (K3, 2, 'cececea9ad')):
             c = t.tap(key); s = [0, 0, 0]; s[i] = 1
-            t.check(f'key {key} on, light green border', t.state() == s and t.code() == on and c == 13, [t.state(), t.code(), c])
+            t.check(f'key {key} on, {ON_NAME} border', t.state() == s and t.code() == on and c == ON_COL, [t.state(), t.code(), c])
             t.check('border back to black', t.v.memory(0xd020, 0xd020, 'io')[0] & 15 == 0)
             c = t.tap(key)
-            t.check(f'key {key} off, grey border', t.state() == [0, 0, 0] and t.code() == base and c == 12, [t.code(), c])
+            t.check(f'key {key} off, {OFF_NAME} border', t.state() == [0, 0, 0] and t.code() == base and c == OFF_COL, [t.code(), c])
             t.tap(key, hold=60)
             t.check(f'key {key} held 60 frames toggles once', t.state() == s, t.state())
             t.tap(key)
